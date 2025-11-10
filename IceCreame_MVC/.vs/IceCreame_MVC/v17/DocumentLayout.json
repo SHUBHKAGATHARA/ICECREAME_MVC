@@ -1,0 +1,1058 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|c:\\users\\kagat\\onedrive\\desktop\\sem 5\\.net project\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|solutionrelative:views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|c:\\users\\kagat\\onedrive\\desktop\\sem 5\\.net project\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\views\\home\\accessdenied.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|solutionrelative:views\\home\\accessdenied.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|c:\\users\\kagat\\onedrive\\desktop\\sem 5\\.net project\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\views\\home\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|solutionrelative:views\\home\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|c:\\users\\kagat\\onedrive\\desktop\\sem 5\\.net project\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|solutionrelative:controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|c:\\users\\kagat\\onedrive\\desktop\\sem 5\\.net project\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\models\\cart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|solutionrelative:models\\cart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|c:\\users\\kagat\\onedrive\\desktop\\sem 5\\.net project\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\views\\category\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|solutionrelative:views\\category\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|c:\\users\\kagat\\onedrive\\desktop\\sem 5\\.net project\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\views\\product\\addedit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|solutionrelative:views\\product\\addedit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|c:\\users\\kagat\\onedrive\\desktop\\sem 5\\.net project\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\views\\login\\logout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|solutionrelative:views\\login\\logout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|c:\\users\\kagat\\onedrive\\desktop\\sem 5\\.net project\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\views\\login\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|solutionrelative:views\\login\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|c:\\users\\kagat\\onedrive\\desktop\\sem 5\\.net project\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\views\\user\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|solutionrelative:views\\user\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|c:\\users\\kagat\\onedrive\\desktop\\sem 5\\.net project\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|c:\\users\\kagat\\onedrive\\desktop\\sem 5\\.net project\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|c:\\users\\kagat\\onedrive\\desktop\\sem 5\\.net project\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\controllers\\brandcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|solutionrelative:controllers\\brandcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|c:\\users\\kagat\\onedrive\\desktop\\sem 5\\.net project\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|solutionrelative:controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|c:\\users\\kagat\\onedrive\\desktop\\sem 5\\.net project\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\models\\ordermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|solutionrelative:models\\ordermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|c:\\users\\kagat\\onedrive\\desktop\\sem 5\\.net project\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\views\\brand\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|solutionrelative:views\\brand\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|c:\\users\\kagat\\onedrive\\desktop\\sem 5\\.net project\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\views\\wishlist\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|solutionrelative:views\\wishlist\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|c:\\users\\kagat\\onedrive\\desktop\\sem 5\\.net project\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|solutionrelative:models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|c:\\users\\kagat\\onedrive\\desktop\\sem 5\\.net project\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|solutionrelative:controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|c:\\users\\kagat\\onedrive\\desktop\\sem 5\\.net project\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\views\\home\\enhanceddashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|solutionrelative:views\\home\\enhanceddashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|c:\\users\\kagat\\onedrive\\desktop\\sem 5\\.net project\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\views\\home\\profilesetting.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|solutionrelative:views\\home\\profilesetting.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\kagat\\AppData\\Local\\Temp\\.vsdbgsrc\\407568d10c153a1e8795b38783e3792125d0f91f5904e5758bab476e7d6b2b61\\SslStream.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|c:\\users\\kagat\\onedrive\\desktop\\sem 5\\.net project\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\views\\order\\addedit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|solutionrelative:views\\order\\addedit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|c:\\users\\kagat\\onedrive\\desktop\\sem 5\\.net project\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\controllers\\contactmessagecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|solutionrelative:controllers\\contactmessagecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|c:\\users\\kagat\\onedrive\\desktop\\sem 5\\.net project\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|c:\\users\\kagat\\onedrive\\desktop\\sem 5\\.net project\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|solutionrelative:controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|c:\\users\\kagat\\onedrive\\desktop\\sem 5\\.net project\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\controllers\\wishlistcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|solutionrelative:controllers\\wishlistcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|c:\\users\\kagat\\onedrive\\desktop\\sem 5\\.net project\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|c:\\users\\kagat\\onedrive\\desktop\\sem 5\\.net project\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\views\\brand\\addedit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|solutionrelative:views\\brand\\addedit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|c:\\users\\kagat\\onedrive\\desktop\\sem 5\\.net project\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\views\\brand\\_brandlist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|solutionrelative:views\\brand\\_brandlist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\kagat\\OneDrive\\Desktop\\Sem 5 .Net Project\\Final Project\\IceCreame_MVC\\Views\\OrderItem\\AddEdit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|c:\\users\\kagat\\onedrive\\desktop\\sem 5\\.net project\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\models\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|solutionrelative:models\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|c:\\users\\kagat\\onedrive\\desktop\\sem 5\\.net project\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|solutionrelative:controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|c:\\users\\kagat\\onedrive\\desktop\\sem 5\\.net project\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\views\\cart\\addedit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|solutionrelative:views\\cart\\addedit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|c:\\users\\kagat\\onedrive\\desktop\\sem 5\\.net project\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\views\\shared\\_loginlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|solutionrelative:views\\shared\\_loginlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|c:\\users\\kagat\\onedrive\\desktop\\sem 5\\.net project\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|solutionrelative:views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|c:\\users\\kagat\\onedrive\\desktop\\sem 5\\.net project\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\views\\order\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|solutionrelative:views\\order\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|c:\\users\\kagat\\onedrive\\desktop\\sem 5\\.net project\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|solutionrelative:services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|c:\\users\\kagat\\onedrive\\desktop\\sem 5\\.net project\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|solutionrelative:controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|c:\\users\\kagat\\onedrive\\desktop\\sem 5\\.net project\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|solutionrelative:models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|c:\\users\\kagat\\onedrive\\desktop\\sem 5\\.net project\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\models\\pagedresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|solutionrelative:models\\pagedresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|c:\\users\\kagat\\onedrive\\desktop\\sem 5\\.net project\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|solutionrelative:views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|c:\\users\\kagat\\onedrive\\desktop\\sem 5\\.net project\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\views\\order\\orderfromcart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|solutionrelative:views\\order\\orderfromcart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|c:\\users\\kagat\\onedrive\\desktop\\sem 5\\.net project\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\views\\contactmessage\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|solutionrelative:views\\contactmessage\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|c:\\users\\kagat\\onedrive\\desktop\\sem 5\\.net project\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|solutionrelative:views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|c:\\users\\kagat\\onedrive\\desktop\\sem 5\\.net project\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\views\\wishlist\\addfromcart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|solutionrelative:views\\wishlist\\addfromcart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|c:\\users\\kagat\\onedrive\\desktop\\sem 5\\.net project\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|solutionrelative:views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|c:\\users\\kagat\\onedrive\\desktop\\sem 5\\.net project\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|solutionrelative:views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|c:\\users\\kagat\\onedrive\\desktop\\sem 5\\.net project\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|solutionrelative:wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\kagat\\AppData\\Local\\Temp\\0478c24d-03cd-4cc1-9010-46558bfda509_ICECREAMEAPI_API1.zip.509\\ICECREAMEAPI_API1\\Controllers\\UserController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|c:\\users\\kagat\\onedrive\\desktop\\sem 5\\.net project\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\models\\wishlistmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|solutionrelative:models\\wishlistmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|c:\\users\\kagat\\onedrive\\desktop\\sem 5\\.net project\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\views\\contactmessage\\addedit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|solutionrelative:views\\contactmessage\\addedit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|c:\\users\\kagat\\onedrive\\desktop\\sem 5\\.net project\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\views\\category\\addedit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|solutionrelative:views\\category\\addedit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|c:\\users\\kagat\\onedrive\\desktop\\sem 5\\.net project\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\views\\user\\addedit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|solutionrelative:views\\user\\addedit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|c:\\users\\kagat\\onedrive\\desktop\\sem 5\\.net project\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\models\\brand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|solutionrelative:models\\brand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|c:\\users\\kagat\\onedrive\\desktop\\sem 5\\.net project\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\models\\dashboardviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|solutionrelative:models\\dashboardviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|c:\\users\\kagat\\onedrive\\desktop\\sem 5\\.net project\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|c:\\users\\kagat\\onedrive\\desktop\\sem 5\\.net project\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|solutionrelative:models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|c:\\users\\kagat\\onedrive\\desktop\\sem 5\\.net project\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\models\\contactmessagemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|solutionrelative:models\\contactmessagemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|c:\\users\\kagat\\onedrive\\desktop\\sem 5\\.net project\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|solutionrelative:models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|c:\\users\\kagat\\onedrive\\desktop\\sem 5\\.net project\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\icecreame_mvc\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2AAF2DEC-6515-4396-AA05-28979CFE434A}|IceCreame_MVC.csproj|solutionrelative:views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\kagat\\OneDrive\\Desktop\\Sem 5 .Net Project\\Final Project\\IceCreame_MVC\\Controllers\\OrderItemController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\kagat\\OneDrive\\Desktop\\Sem 5 .Net Project\\Final Project\\IceCreame_MVC\\Models\\OrderItemModel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\kagat\\OneDrive\\Desktop\\Sem 5 .Net Project\\Final Project\\IceCreame_MVC\\Views\\OrderItem\\Index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\kagat\\OneDrive\\Desktop\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Views\\WishList\\AddEdit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAADMCAAAAAAAAAAAgwEsCAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-16T08:50:22.215Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Views\\Product\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Product\\Index.cshtml",
+              "ToolTip": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Views\\Product\\Index.cshtml",
+              "RelativeToolTip": "Views\\Product\\Index.cshtml",
+              "ViewState": "AgIAAAABAAAAAAAAAAAswBYBAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-16T15:44:10.797Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AddEdit.cshtml",
+              "DocumentMoniker": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Views\\Product\\AddEdit.cshtml",
+              "RelativeDocumentMoniker": "Views\\Product\\AddEdit.cshtml",
+              "ToolTip": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Views\\Product\\AddEdit.cshtml",
+              "RelativeToolTip": "Views\\Product\\AddEdit.cshtml",
+              "ViewState": "AgIAACcAAAAAAAAAAAAwwDUAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-17T14:49:45.037Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Views\\Category\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Category\\Index.cshtml",
+              "ToolTip": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Views\\Category\\Index.cshtml",
+              "RelativeToolTip": "Views\\Category\\Index.cshtml",
+              "ViewState": "AgIAANABAAAAAAAAAAAAAB0AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-17T14:30:06.338Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Cart.cs",
+              "DocumentMoniker": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Models\\Cart.cs",
+              "RelativeDocumentMoniker": "Models\\Cart.cs",
+              "ToolTip": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Models\\Cart.cs",
+              "RelativeToolTip": "Models\\Cart.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-17T14:26:27.564Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CategoryController.cs",
+              "DocumentMoniker": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Controllers\\CategoryController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CategoryController.cs",
+              "ToolTip": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Controllers\\CategoryController.cs",
+              "RelativeToolTip": "Controllers\\CategoryController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-17T14:29:50.433Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Dashboard.cshtml",
+              "DocumentMoniker": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Views\\Home\\Dashboard.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Dashboard.cshtml",
+              "ToolTip": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Views\\Home\\Dashboard.cshtml",
+              "RelativeToolTip": "Views\\Home\\Dashboard.cshtml",
+              "ViewState": "AgIAAG8GAAAAAAAAAAAswJAGAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-06T15:12:21.549Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AccessDenied.cshtml",
+              "DocumentMoniker": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Views\\Home\\AccessDenied.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\AccessDenied.cshtml",
+              "ToolTip": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Views\\Home\\AccessDenied.cshtml",
+              "RelativeToolTip": "Views\\Home\\AccessDenied.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-19T12:05:50.278Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Views\\User\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\User\\Index.cshtml",
+              "ToolTip": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Views\\User\\Index.cshtml",
+              "RelativeToolTip": "Views\\User\\Index.cshtml",
+              "ViewState": "AgIAAAsBAAAAAAAAAAAEwBcBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-16T08:49:00.429Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "BrandController.cs",
+              "DocumentMoniker": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Controllers\\BrandController.cs",
+              "RelativeDocumentMoniker": "Controllers\\BrandController.cs",
+              "ToolTip": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Controllers\\BrandController.cs",
+              "RelativeToolTip": "Controllers\\BrandController.cs",
+              "ViewState": "AgIAAIQAAAAAAAAAAAAYwMUAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-16T15:39:34.771Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAADUBAAAAAAAAAAAUwDYBAACUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-16T08:59:18.834Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "OrderModel.cs",
+              "DocumentMoniker": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Models\\OrderModel.cs",
+              "RelativeDocumentMoniker": "Models\\OrderModel.cs",
+              "ToolTip": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Models\\OrderModel.cs",
+              "RelativeToolTip": "Models\\OrderModel.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAqwCYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-17T14:43:25.773Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Logout.cshtml",
+              "DocumentMoniker": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Views\\Login\\Logout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Login\\Logout.cshtml",
+              "ToolTip": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Views\\Login\\Logout.cshtml",
+              "RelativeToolTip": "Views\\Login\\Logout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAB5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-05T07:29:33.41Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Views\\Brand\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Brand\\Index.cshtml",
+              "ToolTip": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Views\\Brand\\Index.cshtml",
+              "RelativeToolTip": "Views\\Brand\\Index.cshtml",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAUwFMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-16T15:42:27.255Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Views\\Login\\Login.cshtml",
+              "RelativeDocumentMoniker": "Views\\Login\\Login.cshtml",
+              "ToolTip": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Views\\Login\\Login.cshtml",
+              "RelativeToolTip": "Views\\Login\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-22T08:05:13.852Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "EnhancedDashboard.cshtml",
+              "DocumentMoniker": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Views\\Home\\EnhancedDashboard.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\EnhancedDashboard.cshtml",
+              "ToolTip": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Views\\Home\\EnhancedDashboard.cshtml",
+              "RelativeToolTip": "Views\\Home\\EnhancedDashboard.cshtml",
+              "ViewState": "AgIAAF4AAAAAAAAAAAAAAHgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-10T04:49:36.773Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Views\\WishList\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\WishList\\Index.cshtml",
+              "ToolTip": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Views\\WishList\\Index.cshtml",
+              "RelativeToolTip": "Views\\WishList\\Index.cshtml",
+              "ViewState": "AgIAAGwAAAAAAAAAAAAAAHAAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-17T14:47:48.555Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CartController.cs",
+              "DocumentMoniker": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Controllers\\CartController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CartController.cs",
+              "ToolTip": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Controllers\\CartController.cs",
+              "RelativeToolTip": "Controllers\\CartController.cs",
+              "ViewState": "AgIAAKMAAAAAAAAAAADgv5wAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-17T14:26:59.474Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "SslStream.cs",
+              "DocumentMoniker": "C:\\Users\\kagat\\AppData\\Local\\Temp\\.vsdbgsrc\\407568d10c153a1e8795b38783e3792125d0f91f5904e5758bab476e7d6b2b61\\SslStream.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\..\\..\\..\\AppData\\Local\\Temp\\.vsdbgsrc\\407568d10c153a1e8795b38783e3792125d0f91f5904e5758bab476e7d6b2b61\\SslStream.cs",
+              "ToolTip": "C:\\Users\\kagat\\AppData\\Local\\Temp\\.vsdbgsrc\\407568d10c153a1e8795b38783e3792125d0f91f5904e5758bab476e7d6b2b61\\SslStream.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\..\\..\\AppData\\Local\\Temp\\.vsdbgsrc\\407568d10c153a1e8795b38783e3792125d0f91f5904e5758bab476e7d6b2b61\\SslStream.cs",
+              "ViewState": "AgIAAOUBAAAAAAAAAAAAwA8FAABOAAAAAQAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T09:40:46.486Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "Models\\Product.cs",
+              "ToolTip": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Models\\Product.cs",
+              "RelativeToolTip": "Models\\Product.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAqwCEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-16T15:36:33.779Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "Controllers\\ProductController.cs",
+              "ViewState": "AgIAAMoBAAAAAAAAAAAuwOQBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-16T15:43:25.424Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ProfileSetting.cshtml",
+              "DocumentMoniker": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Views\\Home\\ProfileSetting.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\ProfileSetting.cshtml",
+              "ToolTip": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Views\\Home\\ProfileSetting.cshtml",
+              "RelativeToolTip": "Views\\Home\\ProfileSetting.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-25T03:47:16.186Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "AddEdit.cshtml",
+              "DocumentMoniker": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Views\\Order\\AddEdit.cshtml",
+              "RelativeDocumentMoniker": "Views\\Order\\AddEdit.cshtml",
+              "ToolTip": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Views\\Order\\AddEdit.cshtml",
+              "RelativeToolTip": "Views\\Order\\AddEdit.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAADAAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-17T14:44:34.768Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "AddEdit.cshtml",
+              "DocumentMoniker": "C:\\Users\\kagat\\OneDrive\\Desktop\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Views\\WishList\\AddEdit.cshtml",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\..\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Views\\WishList\\AddEdit.cshtml",
+              "ToolTip": "C:\\Users\\kagat\\OneDrive\\Desktop\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Views\\WishList\\AddEdit.cshtml",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Views\\WishList\\AddEdit.cshtml",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAiwFYAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-17T14:48:31.718Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ContactMessageController.cs",
+              "DocumentMoniker": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Controllers\\ContactMessageController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ContactMessageController.cs",
+              "ToolTip": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Controllers\\ContactMessageController.cs",
+              "RelativeToolTip": "Controllers\\ContactMessageController.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAgwJ8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-17T14:41:21.362Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAgwEIAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-16T08:47:14.154Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "OrderController.cs",
+              "DocumentMoniker": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Controllers\\OrderController.cs",
+              "RelativeDocumentMoniker": "Controllers\\OrderController.cs",
+              "ToolTip": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Controllers\\OrderController.cs",
+              "RelativeToolTip": "Controllers\\OrderController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAMYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-17T14:43:47.257Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "WishListController.cs",
+              "DocumentMoniker": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Controllers\\WishListController.cs",
+              "RelativeDocumentMoniker": "Controllers\\WishListController.cs",
+              "ToolTip": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Controllers\\WishListController.cs",
+              "RelativeToolTip": "Controllers\\WishListController.cs",
+              "ViewState": "AgIAAHUCAAAAAAAAAADgv3oCAABvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-17T14:47:29.282Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAAK4AAAAAAAAAAAASwLEAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-16T08:46:12.699Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "AddEdit.cshtml",
+              "DocumentMoniker": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Views\\Brand\\AddEdit.cshtml",
+              "RelativeDocumentMoniker": "Views\\Brand\\AddEdit.cshtml",
+              "ToolTip": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Views\\Brand\\AddEdit.cshtml",
+              "RelativeToolTip": "Views\\Brand\\AddEdit.cshtml",
+              "ViewState": "AgIAABYAAAAAAAAAAAAqwBAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-18T02:24:43.791Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "OrderItemController.cs",
+              "DocumentMoniker": "C:\\Users\\kagat\\OneDrive\\Desktop\\Sem 5 .Net Project\\Final Project\\IceCreame_MVC\\Controllers\\OrderItemController.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\..\\Sem 5 .Net Project\\Final Project\\IceCreame_MVC\\Controllers\\OrderItemController.cs",
+              "ToolTip": "C:\\Users\\kagat\\OneDrive\\Desktop\\Sem 5 .Net Project\\Final Project\\IceCreame_MVC\\Controllers\\OrderItemController.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\Sem 5 .Net Project\\Final Project\\IceCreame_MVC\\Controllers\\OrderItemController.cs",
+              "ViewState": "AgIAAK8AAAAAAAAAAAAYwGsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-17T14:45:45.743Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "AddEdit.cshtml",
+              "DocumentMoniker": "C:\\Users\\kagat\\OneDrive\\Desktop\\Sem 5 .Net Project\\Final Project\\IceCreame_MVC\\Views\\OrderItem\\AddEdit.cshtml",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\..\\Sem 5 .Net Project\\Final Project\\IceCreame_MVC\\Views\\OrderItem\\AddEdit.cshtml",
+              "ToolTip": "C:\\Users\\kagat\\OneDrive\\Desktop\\Sem 5 .Net Project\\Final Project\\IceCreame_MVC\\Views\\OrderItem\\AddEdit.cshtml",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\Sem 5 .Net Project\\Final Project\\IceCreame_MVC\\Views\\OrderItem\\AddEdit.cshtml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-17T14:46:30.344Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "_BrandList.cshtml",
+              "DocumentMoniker": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Views\\Brand\\_BrandList.cshtml",
+              "RelativeDocumentMoniker": "Views\\Brand\\_BrandList.cshtml",
+              "ToolTip": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Views\\Brand\\_BrandList.cshtml",
+              "RelativeToolTip": "Views\\Brand\\_BrandList.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-08T05:01:33.486Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "OrderItemModel.cs",
+              "DocumentMoniker": "C:\\Users\\kagat\\OneDrive\\Desktop\\Sem 5 .Net Project\\Final Project\\IceCreame_MVC\\Models\\OrderItemModel.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\..\\Sem 5 .Net Project\\Final Project\\IceCreame_MVC\\Models\\OrderItemModel.cs",
+              "ToolTip": "C:\\Users\\kagat\\OneDrive\\Desktop\\Sem 5 .Net Project\\Final Project\\IceCreame_MVC\\Models\\OrderItemModel.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\Sem 5 .Net Project\\Final Project\\IceCreame_MVC\\Models\\OrderItemModel.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAYwB4AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-17T14:45:23.155Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-25T03:05:06.402Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "_LoginLayout.cshtml",
+              "DocumentMoniker": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Views\\Shared\\_LoginLayout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_LoginLayout.cshtml",
+              "ToolTip": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Views\\Shared\\_LoginLayout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_LoginLayout.cshtml",
+              "ViewState": "AgIAACAAAAAAAAAAAAAgwEUAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-22T08:09:55.582Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "LoginController.cs",
+              "DocumentMoniker": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Controllers\\LoginController.cs",
+              "RelativeDocumentMoniker": "Controllers\\LoginController.cs",
+              "ToolTip": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Controllers\\LoginController.cs",
+              "RelativeToolTip": "Controllers\\LoginController.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAmwCgAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-22T08:03:14.873Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "LoginViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Models\\LoginViewModel.cs",
+              "RelativeDocumentMoniker": "Models\\LoginViewModel.cs",
+              "ToolTip": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Models\\LoginViewModel.cs",
+              "RelativeToolTip": "Models\\LoginViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T02:25:33.927Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "AddEdit.cshtml",
+              "DocumentMoniker": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Views\\Cart\\AddEdit.cshtml",
+              "RelativeDocumentMoniker": "Views\\Cart\\AddEdit.cshtml",
+              "ToolTip": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Views\\Cart\\AddEdit.cshtml",
+              "RelativeToolTip": "Views\\Cart\\AddEdit.cshtml",
+              "ViewState": "AgIAABEAAAAAAAAAAAAiwDEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-17T14:27:58.128Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Views\\Order\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Order\\Index.cshtml",
+              "ToolTip": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Views\\Order\\Index.cshtml",
+              "RelativeToolTip": "Views\\Order\\Index.cshtml",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAwwD0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-17T14:44:08.191Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "Services\\AuthService.cs",
+              "ToolTip": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Services\\AuthService.cs",
+              "RelativeToolTip": "Services\\AuthService.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAwDcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T07:24:07.792Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Controllers\\UserController.cs",
+              "RelativeToolTip": "Controllers\\UserController.cs",
+              "ViewState": "AgIAAIYAAAAAAAAAAAAswMIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-16T08:46:11.553Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Models\\User.cs",
+              "ToolTip": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Models\\User.cs",
+              "RelativeToolTip": "Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-16T08:40:32.87Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "PagedResult.cs",
+              "DocumentMoniker": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Models\\PagedResult.cs",
+              "RelativeDocumentMoniker": "Models\\PagedResult.cs",
+              "ToolTip": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Models\\PagedResult.cs",
+              "RelativeToolTip": "Models\\PagedResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-20T05:12:53.558Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Privacy.cshtml",
+              "ToolTip": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAAAGoAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-18T03:28:15.428Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "OrderFromCart.cshtml",
+              "DocumentMoniker": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Views\\Order\\OrderFromCart.cshtml",
+              "RelativeDocumentMoniker": "Views\\Order\\OrderFromCart.cshtml",
+              "ToolTip": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Views\\Order\\OrderFromCart.cshtml",
+              "RelativeToolTip": "Views\\Order\\OrderFromCart.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAACEAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-20T04:50:43.447Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Views\\ContactMessage\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\ContactMessage\\Index.cshtml",
+              "ToolTip": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Views\\ContactMessage\\Index.cshtml",
+              "RelativeToolTip": "Views\\ContactMessage\\Index.cshtml",
+              "ViewState": "AgIAAMIAAAAAAAAAAAAmwN4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-17T14:41:47.803Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\kagat\\OneDrive\\Desktop\\Sem 5 .Net Project\\Final Project\\IceCreame_MVC\\Views\\OrderItem\\Index.cshtml",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\..\\Sem 5 .Net Project\\Final Project\\IceCreame_MVC\\Views\\OrderItem\\Index.cshtml",
+              "ToolTip": "C:\\Users\\kagat\\OneDrive\\Desktop\\Sem 5 .Net Project\\Final Project\\IceCreame_MVC\\Views\\OrderItem\\Index.cshtml",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\Sem 5 .Net Project\\Final Project\\IceCreame_MVC\\Views\\OrderItem\\Index.cshtml",
+              "ViewState": "AgIAAOIBAAAAAAAAAAAuwPwBAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-17T14:46:04.151Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "AddFromCart.cshtml",
+              "DocumentMoniker": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Views\\WishList\\AddFromCart.cshtml",
+              "RelativeDocumentMoniker": "Views\\WishList\\AddFromCart.cshtml",
+              "ToolTip": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Views\\WishList\\AddFromCart.cshtml",
+              "RelativeToolTip": "Views\\WishList\\AddFromCart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-20T04:51:26.76Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Views\\Cart\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Cart\\Index.cshtml",
+              "ToolTip": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Views\\Cart\\Index.cshtml",
+              "RelativeToolTip": "Views\\Cart\\Index.cshtml",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAuwGgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-17T14:27:32.093Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "wwwroot\\css\\site.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-07-29T07:09:26.587Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-29T07:40:44.59Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-18T02:51:32.88Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\kagat\\AppData\\Local\\Temp\\0478c24d-03cd-4cc1-9010-46558bfda509_ICECREAMEAPI_API1.zip.509\\ICECREAMEAPI_API1\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\..\\..\\..\\AppData\\Local\\Temp\\0478c24d-03cd-4cc1-9010-46558bfda509_ICECREAMEAPI_API1.zip.509\\ICECREAMEAPI_API1\\Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\kagat\\AppData\\Local\\Temp\\0478c24d-03cd-4cc1-9010-46558bfda509_ICECREAMEAPI_API1.zip.509\\ICECREAMEAPI_API1\\Controllers\\UserController.cs [Read Only]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\..\\..\\AppData\\Local\\Temp\\0478c24d-03cd-4cc1-9010-46558bfda509_ICECREAMEAPI_API1.zip.509\\ICECREAMEAPI_API1\\Controllers\\UserController.cs [Read Only]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T03:29:51.315Z",
+              "EditorCaption": " [Read Only]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "WishListModel.cs",
+              "DocumentMoniker": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Models\\WishListModel.cs",
+              "RelativeDocumentMoniker": "Models\\WishListModel.cs",
+              "ToolTip": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Models\\WishListModel.cs",
+              "RelativeToolTip": "Models\\WishListModel.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA0AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-17T14:47:10.587Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "AddEdit.cshtml",
+              "DocumentMoniker": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Views\\ContactMessage\\AddEdit.cshtml",
+              "RelativeDocumentMoniker": "Views\\ContactMessage\\AddEdit.cshtml",
+              "ToolTip": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Views\\ContactMessage\\AddEdit.cshtml",
+              "RelativeToolTip": "Views\\ContactMessage\\AddEdit.cshtml",
+              "ViewState": "AgIAADQAAAAAAAAAAAAAAFAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-17T14:42:13.179Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "AddEdit.cshtml",
+              "DocumentMoniker": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Views\\Category\\AddEdit.cshtml",
+              "RelativeDocumentMoniker": "Views\\Category\\AddEdit.cshtml",
+              "ToolTip": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Views\\Category\\AddEdit.cshtml",
+              "RelativeToolTip": "Views\\Category\\AddEdit.cshtml",
+              "ViewState": "AgIAABEAAAAAAAAAAAAwwDMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-17T14:30:39.698Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "AddEdit.cshtml",
+              "DocumentMoniker": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Views\\User\\AddEdit.cshtml",
+              "RelativeDocumentMoniker": "Views\\User\\AddEdit.cshtml",
+              "ToolTip": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Views\\User\\AddEdit.cshtml",
+              "RelativeToolTip": "Views\\User\\AddEdit.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAAFAAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-16T08:49:39.171Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "Brand.cs",
+              "DocumentMoniker": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Models\\Brand.cs",
+              "RelativeDocumentMoniker": "Models\\Brand.cs",
+              "ToolTip": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Models\\Brand.cs",
+              "RelativeToolTip": "Models\\Brand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-16T15:35:23.064Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "DashboardViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Models\\DashboardViewModel.cs",
+              "RelativeDocumentMoniker": "Models\\DashboardViewModel.cs",
+              "ToolTip": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Models\\DashboardViewModel.cs",
+              "RelativeToolTip": "Models\\DashboardViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-18T03:25:17.183Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-16T09:35:16.565Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-16T08:47:12.65Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "ContactMessageModel.cs",
+              "DocumentMoniker": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Models\\ContactMessageModel.cs",
+              "RelativeDocumentMoniker": "Models\\ContactMessageModel.cs",
+              "ToolTip": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Models\\ContactMessageModel.cs",
+              "RelativeToolTip": "Models\\ContactMessageModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-17T14:41:03.83Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "Models\\Category.cs",
+              "ToolTip": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Models\\Category.cs",
+              "RelativeToolTip": "Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-17T14:28:56.449Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\Error.cshtml",
+              "ToolTip": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "Views\\Shared\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAABtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-16T09:44:07.985Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

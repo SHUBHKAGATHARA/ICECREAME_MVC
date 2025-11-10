@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "dgSpecHash": "W1ur3uWjr5w=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\kagat\\OneDrive\\Desktop\\SEM 5\\.NET Project\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC\\IceCreame_MVC.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\kagat\\.nuget\\packages\\microsoft.identitymodel.abstractions\\7.4.0\\microsoft.identitymodel.abstractions.7.4.0.nupkg.sha512",
+    "C:\\Users\\kagat\\.nuget\\packages\\microsoft.identitymodel.jsonwebtokens\\7.4.0\\microsoft.identitymodel.jsonwebtokens.7.4.0.nupkg.sha512",
+    "C:\\Users\\kagat\\.nuget\\packages\\microsoft.identitymodel.logging\\7.4.0\\microsoft.identitymodel.logging.7.4.0.nupkg.sha512",
+    "C:\\Users\\kagat\\.nuget\\packages\\microsoft.identitymodel.tokens\\7.4.0\\microsoft.identitymodel.tokens.7.4.0.nupkg.sha512",
+    "C:\\Users\\kagat\\.nuget\\packages\\newtonsoft.json\\13.0.3\\newtonsoft.json.13.0.3.nupkg.sha512",
+    "C:\\Users\\kagat\\.nuget\\packages\\system.identitymodel.tokens.jwt\\7.4.0\\system.identitymodel.tokens.jwt.7.4.0.nupkg.sha512"
+  ],
+  "logs": []
+}

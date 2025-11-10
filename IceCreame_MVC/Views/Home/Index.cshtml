@@ -1,0 +1,360 @@
+@{
+    ViewData["Title"] = "Home";
+}
+
+@inject Microsoft.AspNetCore.Http.IHttpContextAccessor HttpContextAccessor
+@{
+    var userRole = HttpContextAccessor?.HttpContext?.Session.GetString("UserRole");
+    var userName = HttpContextAccessor?.HttpContext?.Session.GetString("UserName");
+    var isAuthenticated = !string.IsNullOrEmpty(userRole);
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>@ViewData["Title"] - IceCream</title>
+
+    <style>
+        /* ===================== THEME COLORS ===================== */
+        :root {
+            --bg: #f5fffa;
+            --text: #0f172a;
+            --muted: #475569;
+            --primary: #06b6d4;
+            --secondary: #34d399;
+            --accent: #ecfeff;
+            --ring: #a7f3d0;
+            --card: #ffffff;
+            --shadow: 0 8px 24px rgba(6, 182, 212, 0.15);
+            --radius: 18px;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            color: var(--text);
+            background: var(--bg);
+        }
+
+        a {
+            text-decoration: none;
+            color: var(--primary);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        h1, h2, h3 {
+            color: var(--text);
+        }
+
+        /* ===================== BUTTONS ===================== */
+        .btn {
+            display: inline-block;
+            padding: 12px 22px;
+            border-radius: var(--radius);
+            border: none;
+            cursor: pointer;
+            font-weight: 600;
+            background: linear-gradient(90deg, var(--primary), var(--secondary));
+            color: white;
+            box-shadow: 0 6px 20px rgba(6,182,212,0.25);
+            transition: transform 0.1s ease, box-shadow 0.3s ease;
+        }
+
+            .btn:hover {
+                transform: translateY(-2px);
+                box-shadow: 0 10px 28px rgba(6,182,212,0.3);
+            }
+
+        .btn-outline {
+            background: transparent;
+            border: 2px solid var(--primary);
+            color: var(--primary);
+        }
+
+        /* ===================== HERO ===================== */
+        .hero {
+            display: grid;
+            grid-template-columns: 1.2fr 1fr;
+            align-items: center;
+            gap: 40px;
+            padding: 80px 20px;
+            background: linear-gradient(120deg, #ecfeff 0%, #f0fdfa 100%);
+        }
+
+        @@media(max - width: 900px)
+
+        {
+            .hero
+
+        {
+            grid-template-columns: 1fr;
+            text-align: center;
+        }
+
+        }
+
+        .hero img {
+            width: 100%;
+            border-radius: 20px;
+            box-shadow: var(--shadow);
+        }
+
+        .hero h1 {
+            font-size: 2.8rem;
+            margin-bottom: 15px;
+            color: #0e7490;
+        }
+
+        .hero p {
+            font-size: 1.1rem;
+            margin-bottom: 20px;
+            color: var(--muted);
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        /* ===================== BRAND / PRODUCT SECTION ===================== */
+        .explore {
+            padding: 60px 20px;
+            text-align: center;
+            background: var(--accent);
+        }
+
+            .explore h2 {
+                font-size: 2rem;
+                margin-bottom: 30px;
+                color: var(--primary);
+            }
+
+            .explore .buttons {
+                display: flex;
+                justify-content: center;
+                gap: 20px;
+                flex-wrap: wrap;
+            }
+
+        /* ===================== IMAGE SHOWCASE ===================== */
+        .showcase {
+            padding: 60px 20px;
+            background: var(--card);
+        }
+
+            .showcase h2 {
+                text-align: center;
+                margin-bottom: 40px;
+                color: var(--primary);
+            }
+
+        .showcase-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+            .showcase-grid img {
+                width: 100%;
+                border-radius: 16px;
+                box-shadow: var(--shadow);
+                transition: transform 0.3s ease;
+            }
+
+                .showcase-grid img:hover {
+                    transform: scale(1.03);
+                }
+
+        /* ===================== TESTIMONIALS ===================== */
+        .testimonials {
+            padding: 60px 20px;
+            background: linear-gradient(120deg, #e0fdfa 0%, #e8fdf5 100%);
+        }
+
+            .testimonials h2 {
+                text-align: center;
+                color: var(--primary);
+                margin-bottom: 30px;
+            }
+
+        .testimonial-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+
+        .testimonial {
+            background: white;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+            padding: 20px;
+            text-align: center;
+        }
+
+            .testimonial img {
+                width: 70px;
+                height: 70px;
+                border-radius: 50%;
+                margin-bottom: 15px;
+                object-fit: cover;
+            }
+
+            .testimonial p {
+                font-style: italic;
+                color: var(--muted);
+                margin-bottom: 10px;
+            }
+
+            .testimonial h4 {
+                color: var(--primary-700);
+            }
+
+        /* ===================== STORE FINDER ===================== */
+        .storefinder {
+            padding: 60px 20px;
+            background: var(--accent);
+        }
+
+            .storefinder h2 {
+                text-align: center;
+                color: var(--primary);
+                margin-bottom: 30px;
+            }
+
+        .store-card {
+            max-width: 700px;
+            background: white;
+            margin: 0 auto;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+            padding: 30px;
+            text-align: center;
+        }
+
+            .store-card input {
+                width: 80%;
+                padding: 12px;
+                border-radius: var(--radius);
+                border: 2px solid #bae6fd;
+                outline: none;
+                margin-right: 10px;
+            }
+
+                .store-card input:focus {
+                    border-color: var(--primary);
+                    box-shadow: 0 0 0 3px var(--ring);
+                }
+
+        /* ===================== CTA ===================== */
+        .cta {
+            background: linear-gradient(90deg, var(--secondary), var(--primary));
+            color: white;
+            text-align: center;
+            padding: 60px 20px;
+        }
+
+            .cta h2 {
+                margin: 0 0 10px;
+            }
+
+            .cta p {
+                margin-bottom: 20px;
+            }
+    </style>
+</head>
+
+<body>
+
+    <!-- HERO -->
+    <section class="hero container">
+        <div>
+            <h1>Welcome to IceCream Heaven 🍦</h1>
+            <p>Indulge in the creamiest, most flavorful scoops made with real ingredients and a touch of joy.</p>
+            <div class="hero-buttons">
+                <a href="/Brand" class="btn">Explore Brand</a>
+                <a href="/Product" class="btn btn-outline">Explore Our Products</a>
+            </div>
+
+            @if (isAuthenticated)
+            {
+                <p style="margin-top:15px; color:var(--muted);">Hello <strong>@userName</strong>! Enjoy our latest offers.</p>
+            }
+        </div>
+        <div>
+            <img src="https://images.unsplash.com/photo-1504754524776-8f4f37790ca0?auto=format&fit=crop&w=800&q=80" alt="Ice Cream Showcase">
+        </div>X
+    </section>
+
+    <!-- EXPLORE SECTION -->
+    <section class="explore">
+        <h2>Delight in Every Scoop</h2>
+        <p>From timeless vanilla to exotic mango magic, our flavors are crafted for every mood.</p>
+        <div class="buttons">
+            <a class="nav-link" asp-controller="Brand" asp-action="Index"><i class="bi bi-water"></i> Explore Our Brand</a>
+            <a class="nav-link" asp-controller="Product" asp-action="Index"><i class="bi bi-grid-3x3-gap-fill"></i>Product</a>
+        </div>
+    </section>
+
+    <!-- ICE CREAM SHOWCASE -->
+    <section class="showcase">
+        <h2>Our Best Flavors</h2>
+        <div class="showcase-grid">
+            <img src="https://d2u1z1lopyfwlx.cloudfront.net/thumbnails/4b654617-4221-5e96-98ee-063502a20e3d/12fc436a-c44a-5508-94ed-2f23fc89fd12.jpg" alt="Chocolate Ice Cream">
+            <img src="https://d2u1z1lopyfwlx.cloudfront.net/thumbnails/b4cdb144-a8c9-575b-b814-0b59805851ef/a0fc47d7-c3c3-5da9-9521-9521f2b38ed4.jpg" alt="Strawberry Ice Cream">
+            <img src="https://www.tasteofhome.com/wp-content/uploads/2018/01/Mint-Chip-Ice-Cream_EXPS_TOHcom24_15301_DR_06_25_18b.jpg" alt="Mint Ice Cream">
+            <img src="https://www.simplysated.com/wp-content/uploads/2014/08/Homemade-Vanilla-Ice-Cream-22-1-P7270022.jpg" alt="Vanilla Ice Cream">
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="testimonials">
+        <h2>What Our Customers Say</h2>
+        <div class="testimonial-cards container">
+            <div class="testimonial">
+                <img src="https://randomuser.me/api/portraits/women/12.jpg" alt="Customer 1">
+                <p>"The best ice cream I've ever had! The flavors are unique and so creamy."</p>
+                <h4>— Priya Shah</h4>
+            </div>
+            <div class="testimonial">
+                <img src="https://randomuser.me/api/portraits/men/45.jpg" alt="Customer 2">
+                <p>"Their chocolate fudge and mango are unbeatable. Love the freshness!"</p>
+                <h4>— Arjun Patel</h4>
+            </div>
+            <div class="testimonial">
+                <img src="https://randomuser.me/api/portraits/women/28.jpg" alt="Customer 3">
+                <p>"Always my go-to spot for a weekend treat. The vibe and taste are perfect!"</p>
+                <h4>— Neha Kapoor</h4>
+            </div>
+        </div>
+    </section>
+
+    <!-- STORE FINDER -->
+    <section class="storefinder">
+        <h2>Find Our Stores</h2>
+        <div class="store-card">
+            <form action="/Store/Index" method="get">
+                <input type="text" name="q" placeholder="Enter your city..." />
+                <button type="submit" class="btn">Search</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta">
+        <div class="container">
+            <h2>Join Our Scoop Club 🍨</h2>
+            <p>Get exclusive access to new flavors and sweet discounts every month!</p>
+            <a href="/Account/Register" class="btn">Join Now</a>
+        </div>
+    </section>
+
+</body>
+</html>

@@ -1,0 +1,45 @@
+@model IceCreame_MVC.Models.CartModel
+
+@{
+    ViewData["Title"] = "Confirm Order";
+}
+
+<div class="container mt-5">
+    <div class="card shadow-lg rounded">
+        <div class="card-header bg-success text-white">
+            <h4 class="mb-0">🛒 Confirm Your Order</h4>
+        </div>
+        <div class="card-body p-4">
+            <form asp-action="OrderFromCart" method="post">
+                <!-- Required hidden fields -->
+                <input type="hidden" asp-for="CartId" />
+                <input type="hidden" asp-for="UserId" />
+                <input type="hidden" asp-for="ProductId" />
+                <input type="hidden" asp-for="ProductName" />
+                <input type="hidden" asp-for="UserName" />
+                <input type="hidden" asp-for="Quantity" />
+
+                <!-- Display values to user -->
+                <div class="mb-3">
+                    <label class="form-label">User Name</label>
+                    <input class="form-control" value="@Model.UserName" readonly />
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Product Name</label>
+                    <input class="form-control" value="@Model.ProductName" readonly />
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Quantity</label>
+                    <input class="form-control" value="@Model.Quantity" readonly />
+                </div>
+
+                <div class="d-grid gap-2 d-md-flex justify-content-md-end mt-4">
+                    <button type="submit" class="btn btn-success"><i class="bi bi-bag-check-fill me-1"></i> Place Order</button>
+                    <a asp-controller="Cart" asp-action="Index" class="btn btn-secondary ms-2"><i class="bi bi-x-circle me-1"></i> Cancel</a>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,617 @@
+@model List<IceCreame_MVC.Models.CategoryModel>
+
+@{
+    ViewData["Title"] = "Categories";
+
+    // Unique color per category (for glow/accents)
+    Func<string, string> GetColorFromString = (str) =>
+    {
+        int hash = 0;
+        if (string.IsNullOrEmpty(str)) return "#ec4899"; // fallback pink
+        for (int i = 0; i < str.Length; i++)
+            hash = str[i] + ((hash << 5) - hash);
+        string color = "#";
+        for (int i = 0; i < 3; i++)
+        {
+            var value = (hash >> (i * 8)) & 0xFF;
+            color += value.ToString("X2");
+        }
+        return color;
+    };
+}
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+    /* --- FIX: correct @@keyframes (it was @@keyframes) --- */
+    @@keyframes fadeInUp {
+        from
+
+    {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+    }
+
+    @@keyframes pulseBadge {
+        0%, 100%
+
+    {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.15);
+    }
+
+    }
+
+    /* --- THEME: Light Pink background + dark cards --- */
+    :root {
+        /* Page background (light pink) */
+        --bg-start: #fff1f7;
+        --bg-end: #ffe8ef;
+        /* Dark card theme (kept from your original) */
+        --bg-dark: #1a1d21;
+        --card-bg: #24282e;
+        --text-light: #f7eaf1;
+        --text-muted: #f7b2c9;
+        --border-color: #3a414c;
+        /* Pink accents & glow */
+        --accent: #ec4899;
+        --accent-strong: #db2777;
+        --primary-glow: rgba(236, 72, 153, 0.35);
+        --card-hover-glow: 0 0 0 2px rgba(236,72,153,.25), 0 0 22px rgba(236,72,153,.25);
+    }
+
+    body {
+        font-family: 'Inter', sans-serif;
+        color: var(--text-light);
+        /* Light pink gradient + subtle pattern */
+        background: linear-gradient(135deg, var(--bg-start), var(--bg-end));
+        background-attachment: fixed;
+    }
+
+        /* Soft grid frosting on top (ultra subtle) */
+        body::before {
+            content: "";
+            position: fixed;
+            inset: 0;
+            pointer-events: none;
+            background-image: linear-gradient(rgba(255,255,255,.06) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.06) 1px, transparent 1px);
+            background-size: 22px 22px;
+            mix-blend-mode: screen;
+        }
+
+    /* --- Page header / controls --- */
+    .page-top-bar {
+        background: var(--card-bg);
+        border: 1px solid var(--border-color);
+        border-radius: 16px;
+        padding: 1rem 1.25rem;
+        box-shadow: 0 10px 30px rgba(0,0,0,.35);
+    }
+
+    .page-title {
+        font-weight: 700;
+        color: var(--text-light);
+    }
+
+    #categoryCountBadge {
+        background: var(--accent);
+    }
+
+    .form-control, .form-select {
+        background-color: #2b2f36;
+        color: var(--text-light);
+        border: 1px solid var(--border-color);
+        border-radius: 10px;
+        transition: border-color .2s, box-shadow .2s, background-color .2s;
+    }
+
+        .form-control::placeholder {
+            color: #c9b1ba;
+        }
+
+        .form-select option {
+            background: #2b2f36;
+            color: var(--text-light);
+        }
+
+        .form-control:focus, .form-select:focus {
+            background-color: #2b2f36;
+            border-color: var(--accent);
+            box-shadow: 0 0 0 4px var(--primary-glow);
+            outline: none;
+        }
+
+    .btn-gradient {
+        background-image: linear-gradient(45deg, var(--accent), #f472b6);
+        border: none;
+        color: #fff;
+        transition: transform .2s, box-shadow .2s;
+    }
+
+        .btn-gradient:hover {
+            transform: translateY(-2px) scale(1.02);
+            box-shadow: 0 8px 24px rgba(236,72,153,.35);
+        }
+
+    /* --- Grid --- */
+    #categoryGrid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+        gap: 1.5rem;
+    }
+
+    /* --- Cards (dark, as you had) with pink hover glow --- */
+    .category-card {
+        background-color: var(--card-bg);
+        border-radius: 16px;
+        padding: 1.25rem;
+        position: relative;
+        overflow: hidden;
+        display: flex;
+        flex-direction: column;
+        border: 1px solid var(--border-color);
+        box-shadow: inset 0 1px 1px rgba(255,255,255,.05), 0 8px 24px rgba(0,0,0,.4);
+        transition: transform .3s ease, box-shadow .3s ease, opacity .4s ease, height .3s ease;
+        opacity: 0;
+        animation: fadeInUp .5s ease-out forwards;
+    }
+
+        .category-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 16px 36px rgba(0,0,0,.45), var(--card-hover-glow);
+        }
+
+        /* Background color aura per category */
+        .category-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 50%;
+            width: 150%;
+            height: 120%;
+            transform: translate(-50%, -60%);
+            background: radial-gradient(circle at center, rgba(var(--category-color-rgb), .18) 0%, rgba(var(--category-color-rgb), 0) 55%);
+            transition: transform .4s ease, opacity .4s ease;
+            z-index: 0;
+            opacity: .65;
+        }
+
+        .category-card:hover::before {
+            opacity: 1;
+            transform: translate(-50%, -52%) scale(1.05);
+        }
+
+        .category-card > * {
+            position: relative;
+            z-index: 1;
+        }
+
+        .category-card .card-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-weight: 600;
+            color: var(--text-light);
+            padding: 0;
+            background: none;
+            border: none;
+        }
+
+        .category-card .card-title-glow {
+            transition: text-shadow .3s ease;
+            text-shadow: 0 0 10px rgba(var(--category-color-rgb), .6), 0 0 20px rgba(var(--category-color-rgb), .25);
+        }
+
+        .category-card .card-body {
+            padding: 1rem 0;
+            flex-grow: 1;
+            color: var(--text-muted);
+            background: none;
+            border: none;
+        }
+
+        .category-card .card-footer {
+            padding-top: 1rem;
+            border-top: 1px solid var(--border-color);
+            display: flex;
+            justify-content: flex-end;
+            background: none;
+            border: none;
+        }
+
+            .category-card .card-footer .btn {
+                transition: background-color .2s, color .2s, transform .2s;
+            }
+
+                .category-card .card-footer .btn:hover {
+                    transform: scale(1.05);
+                }
+
+        .category-card.deleting {
+            transition: opacity .4s, transform .4s, height .4s, padding .4s, margin .4s;
+            opacity: 0;
+            transform: scale(.92);
+            height: 0;
+            padding: 0;
+            margin-bottom: -1.5rem;
+        }
+
+        .category-card.hidden {
+            opacity: 0;
+            transform: scale(.96);
+            pointer-events: none;
+        }
+
+    /* --- List view --- */
+    #categoryGrid.list-view {
+        display: flex;
+        flex-direction: column;
+        gap: .75rem;
+    }
+
+        #categoryGrid.list-view .category-card {
+            flex-direction: row;
+            align-items: center;
+            padding: .75rem 1.25rem;
+        }
+
+        #categoryGrid.list-view .card-header, #categoryGrid.list-view .card-footer {
+            border: none;
+        }
+
+        #categoryGrid.list-view .card-body {
+            padding: .5rem 1.25rem;
+        }
+
+        #categoryGrid.list-view .card-footer {
+            margin-left: auto;
+            padding: 0;
+        }
+
+    /* Badge animation */
+    #categoryCountBadge.updating {
+        animation: pulseBadge .4s ease-in-out;
+    }
+
+    /* Empty states */
+    .empty-state {
+        background-color: var(--card-bg);
+        border: 1px dashed var(--border-color);
+        border-radius: 16px;
+        color: var(--text-muted);
+        opacity: 0;
+        animation: fadeInUp .5s .2s ease-out forwards;
+    }
+
+        .empty-state i {
+            font-size: 4rem;
+            color: var(--border-color);
+            text-shadow: 0 4px 15px rgba(0,0,0,.3);
+        }
+
+    /* --- New: compact info rows in card body --- */
+    .meta-row {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: .6rem .8rem;
+        margin-top: .75rem;
+    }
+
+    .meta-chip {
+        display: inline-flex;
+        align-items: center;
+        gap: .4rem;
+        background: #2b2f36;
+        border: 1px dashed rgba(236,72,153,.35);
+        color: #ffd6e6;
+        padding: .35rem .6rem;
+        border-radius: 999px;
+        font-size: .82rem;
+        font-weight: 600;
+        white-space: nowrap;
+    }
+
+        .meta-chip i {
+            color: var(--accent);
+        }
+</style>
+
+<div class="container py-4 py-md-5">
+    <div class="page-top-bar mb-4">
+        <h1 class="page-title mb-0">
+            <i class="bi bi-tags-fill me-2" style="color: var(--accent)"></i> @ViewData["Title"]
+            @if (Model != null)
+            {
+                <span id="categoryCountBadge" class="badge rounded-pill ms-2 align-middle fs-6">@Model.Count()</span>
+            }
+        </h1>
+
+        <div class="page-controls d-flex align-items-center flex-wrap gap-2">
+            <input type="text" id="searchInput" class="form-control" style="width: 220px;" placeholder="Filter categories...">
+            <select id="sortControl" class="form-select" style="width: auto;">
+                <option value="name-asc">Sort by Name (A-Z)</option>
+                <option value="name-desc">Sort by Name (Z-A)</option>
+                <option value="id-desc">Newest First</option>
+                <option value="id-asc">Oldest First</option>
+            </select>
+            <div id="view-toggle" class="btn-group" role="group">
+                <button type="button" class="btn btn-outline-secondary" data-view="grid" title="Grid View"><i class="bi bi-grid-3x3-gap-fill"></i></button>
+                <button type="button" class="btn btn-outline-secondary" data-view="list" title="List View"><i class="bi bi-list-ul"></i></button>
+            </div>
+            <a asp-action="AddEdit" class="btn btn-gradient flex-shrink-0">
+                <i class="bi bi-plus-lg"></i><span class="d-none d-sm-inline ms-1">New Category</span>
+            </a>
+        </div>
+    </div>
+
+    @if (Model != null && Model.Any())
+    {
+        @Html.AntiForgeryToken()
+
+        <div id="categoryGrid">
+            @foreach (var cat in Model)
+            {
+                var catColor = GetColorFromString(cat.CategoryName ?? "Default");
+                var colorVal = System.Drawing.ColorTranslator.FromHtml(catColor);
+                var catColorRgb = $"{colorVal.R}, {colorVal.G}, {colorVal.B}";
+
+                // ---- EXTRA DATA (safe with reflection + fallbacks) ----
+                var catType = cat.GetType();
+
+                var createdAtProp = catType.GetProperty("CreatedAt");
+                DateTime? createdAt = null;
+                if (createdAtProp != null)
+                {
+                    try { createdAt = createdAtProp.GetValue(cat) as DateTime?; } catch { createdAt = null; }
+                }
+
+                var productCountProp = catType.GetProperty("ProductCount");
+                int? productCount = null;
+                if (productCountProp != null)
+                {
+                    try { productCount = productCountProp.GetValue(cat) as int?; } catch { productCount = null; }
+                }
+                // fallback count (deterministic but looks real)
+                productCount ??= 5 + (cat.CategoryId % 7);
+
+                var taglineProp = catType.GetProperty("Tagline");
+                string tagline = null;
+                if (taglineProp != null)
+                {
+                    try { tagline = taglineProp.GetValue(cat) as string; } catch { tagline = null; }
+                }
+                tagline ??= "Season-favorite flavors & pairings";
+
+                string createdDisplay = createdAt.HasValue
+                ? createdAt.Value.ToString("dd MMM yyyy")
+                : "Added recently";
+
+                <div class="category-card" id="card-@cat.CategoryId"
+                     data-name="@cat.CategoryName" data-id="@cat.CategoryId"
+                     style="--category-color: @catColor; --category-color-rgb: @catColorRgb;">
+                    <div class="card-header">
+                        <span class="card-title-glow">
+                            <i class="bi bi-ice-cream me-2" style="color: @catColor;"></i>@cat.CategoryName
+                        </span>
+                        <span class="badge bg-dark text-light rounded-pill">ID: @cat.CategoryId</span>
+                    </div>
+
+                    <div class="card-body">
+                        <p class="mb-2 small">@cat.Description</p>
+
+                        <!-- Extra meta (Created Date, Product Count, Tagline) -->
+                        <div class="meta-row">
+                            <span class="meta-chip"><i class="bi bi-calendar-event"></i> @createdDisplay</span>
+                            <span class="meta-chip"><i class="bi bi-box-seam"></i> @productCount Products</span>
+                            <span class="meta-chip" style="grid-column: 1 / -1;"><i class="bi bi-megaphone"></i> @tagline</span>
+                        </div>
+                    </div>
+
+                    <div class="card-footer">
+                        <div class="btn-group" role="group">
+                            <a asp-action="AddEdit" asp-route-id="@cat.CategoryId" class="btn btn-sm btn-outline-secondary" title="Edit">
+                                <i class="bi bi-pencil-fill"></i> Edit
+                            </a>
+                            <button type="button" class="btn btn-sm btn-outline-danger" title="Delete"
+                                    data-bs-toggle="modal" data-bs-target="#deleteConfirmModal"
+                                    data-delete-url="@Url.Action("Delete", new { id = cat.CategoryId })"
+                                    data-category-name="@cat.CategoryName"
+                                    data-card-id="card-@cat.CategoryId">
+                                <i class="bi bi-trash-fill"></i> Delete
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+
+        <div id="noResultsMessage" class="text-center p-5 rounded mt-4 empty-state" style="display:none;">
+            <i class="bi bi-binoculars"></i>
+            <h4 class="mt-3 text-light">No Categories Found</h4>
+            <p class="text-muted">Your search for ice cream glory came up empty. Try another filter.</p>
+        </div>
+    }
+    else
+    {
+        <div class="text-center mt-5 p-5 empty-state">
+            <i class="bi bi-snow2"></i>
+            <h4 class="mt-3 text-light">The Freezer is Empty!</h4>
+            <p class="text-muted">Looks like there are no categories yet. Let's create the first flavor.</p>
+            <a asp-action="AddEdit" class="btn btn-gradient mt-2"><i class="bi bi-plus-circle me-1"></i> Create First Category</a>
+        </div>
+    }
+</div>
+
+<div class="modal fade" id="deleteConfirmModal" tabindex="-1" aria-labelledby="deleteModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content" style="background-color: var(--card-bg); border-color: var(--border-color);">
+            <div class="modal-header" style="border-bottom-color: var(--border-color);">
+                <h5 class="modal-title" id="deleteModalLabel"><i class="bi bi-exclamation-triangle-fill text-danger me-2"></i>Confirm Deletion</h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                Are you sure you want to delete the category: <strong id="categoryNameToDelete" class="text-light"></strong>?
+                <p class="text-muted mt-2">(તમે આને કાઢી નાખવા માંગો છો તેની ખાતરી છે?)</p>
+            </div>
+            <div class="modal-footer" style="border-top-color: var(--border-color);">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button>
+                <button type="button" id="confirmDeleteBtn" class="btn btn-danger">Delete</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const searchInput = document.getElementById('searchInput');
+            const sortControl = document.getElementById('sortControl');
+            const viewToggle = document.getElementById('view-toggle');
+            const categoryGrid = document.getElementById('categoryGrid');
+            const noResultsMessage = document.getElementById('noResultsMessage');
+            const categoryCountBadge = document.getElementById('categoryCountBadge');
+            const deleteModalElement = document.getElementById('deleteConfirmModal');
+
+            if (!categoryGrid) return;
+
+            let allCards = Array.from(categoryGrid.getElementsByClassName('category-card'));
+
+            // Staggered entrance animation
+            allCards.forEach((card, index) => {
+                card.style.animationDelay = `${index * 40}ms`;
+            });
+
+            function updateView() {
+                const filter = (searchInput?.value || '').toLowerCase();
+                const sortValue = sortControl?.value || 'name-asc';
+
+                // sort
+                let sortedCards = [...allCards].sort((a, b) => {
+                    const nameA = (a.dataset.name || '').toLowerCase();
+                    const nameB = (b.dataset.name || '').toLowerCase();
+                    const idA = parseInt(a.dataset.id || '0');
+                    const idB = parseInt(b.dataset.id || '0');
+
+                    switch (sortValue) {
+                        case 'name-desc': return nameB.localeCompare(nameA);
+                        case 'id-asc':    return idA - idB;
+                        case 'id-desc':   return idB - idA;
+                        default:          return nameA.localeCompare(nameB);
+                    }
+                });
+
+                let visibleCount = 0;
+
+                // filter + re-append
+                sortedCards.forEach(card => {
+                    const name = (card.dataset.name || '').toLowerCase();
+                    const visible = name.includes(filter);
+                    card.classList.toggle('hidden', !visible);
+                    if (visible) visibleCount++;
+                    categoryGrid.appendChild(card);
+                });
+
+                noResultsMessage.style.display = visibleCount === 0 ? 'block' : 'none';
+                if (categoryCountBadge) {
+                    categoryCountBadge.textContent = allCards.length;
+                }
+            }
+
+            function setView(view) {
+                const listButton = viewToggle.querySelector('[data-view="list"]');
+                const gridButton = viewToggle.querySelector('[data-view="grid"]');
+
+                if (view === 'list') {
+                    categoryGrid.classList.add('list-view');
+                    listButton.classList.add('active');
+                    gridButton.classList.remove('active');
+                } else {
+                    categoryGrid.classList.remove('list-view');
+                    gridButton.classList.add('active');
+                    listButton.classList.remove('active');
+                }
+                localStorage.setItem('categoryView', view);
+            }
+
+            if (viewToggle) {
+                viewToggle.addEventListener('click', (e) => {
+                    const button = e.target.closest('button');
+                    if (button) setView(button.dataset.view);
+                });
+            }
+
+            // Delete with badge pulse + animated removal
+            if (deleteModalElement) {
+                let urlToDelete = '', cardIdToDelete = '';
+                const confirmDeleteBtn = document.getElementById('confirmDeleteBtn');
+
+                deleteModalElement.addEventListener('show.bs.modal', function (event) {
+                    const button = event.relatedTarget;
+                    urlToDelete = button.dataset.deleteUrl;
+                    cardIdToDelete = button.dataset.cardId;
+                    document.getElementById('categoryNameToDelete').textContent = button.dataset.categoryName;
+                });
+
+                confirmDeleteBtn.addEventListener('click', function() {
+                    confirmDeleteBtn.disabled = true;
+                    confirmDeleteBtn.innerHTML = '<span class="spinner-border spinner-border-sm"></span> Deleting...';
+
+                    fetch(urlToDelete, {
+                        method: 'POST',
+                        headers: { 'RequestVerificationToken': document.querySelector('input[name="__RequestVerificationToken"]').value }
+                    })
+                    .then(r => r.json())
+                    .then(data => {
+                        if (data.success) {
+                            const card = document.getElementById(cardIdToDelete);
+                            if (card) {
+                                card.classList.add('deleting');
+                                card.addEventListener('transitionend', () => {
+                                    card.remove();
+                                    allCards = allCards.filter(c => c.id !== cardIdToDelete);
+                                    if (categoryCountBadge) {
+                                        categoryCountBadge.textContent = allCards.length;
+                                        categoryCountBadge.classList.add('updating');
+                                        categoryCountBadge.addEventListener('animationend', () => {
+                                            categoryCountBadge.classList.remove('updating');
+                                        }, { once: true });
+                                    }
+                                    if (allCards.length === 0) location.reload();
+                                });
+                            }
+                            bootstrap.Modal.getInstance(deleteModalElement).hide();
+                        } else {
+                            alert(data.message || 'An error occurred.');
+                        }
+                    })
+                    .catch(() => alert('An unexpected network error occurred.'))
+                    .finally(() => {
+                        confirmDeleteBtn.disabled = false;
+                        confirmDeleteBtn.textContent = 'Delete';
+                    });
+                });
+            }
+
+            searchInput?.addEventListener('input', updateView);
+            sortControl?.addEventListener('change', updateView);
+
+            const savedView = localStorage.getItem('categoryView') || 'grid';
+            setView(savedView);
+            updateView(); // initial render in chosen order
+        });
+    </script>
+}

@@ -1,0 +1,123 @@
+@model List<IceCreame_MVC.Models.BrandModel>
+
+<div class="row g-4" id="brandCards">
+    @if (Model != null && Model.Any())
+    {
+        foreach (var brand in Model)
+        {
+            <div class="brand-card-wrapper col-md-6 col-lg-4" data-brand-name="@brand.BrandName">
+                <div class="card h-100 brand-card shadow-sm">
+                    <div class="card-body">
+                        <div class="d-flex align-items-center mb-3">
+                            <div class="brand-avatar me-3" style="background-color: @GetRandomColor()">
+                                @(brand.BrandName != null ? brand.BrandName.Substring(0, 1).ToUpper() : "B")
+                            </div>
+                            <h5 class="card-title mb-0">@(brand.BrandName ?? "Unknown Brand")</h5>
+                        </div>
+                        
+                        <p class="card-text small text-muted mb-3">
+                            @if (!string.IsNullOrEmpty(brand.Description))
+                            {
+                                @brand.Description
+                                <span class="badge bg-light text-dark ms-1">@brand.Description.Split(' ').Length words</span>
+                            }
+                            else
+                            {
+                                <span class="text-muted fst-italic">No description available</span>
+                            }
+                        </p>
+                        
+                        <div class="d-flex align-items-center">
+                            <span class="badge bg-light text-dark me-2">
+                                ID: @brand.BrandId
+                            </span>
+                            <button class="btn btn-sm btn-outline-secondary copy-btn" 
+                                    data-copy-text="@brand.BrandId"
+                                    title="Copy ID">
+                                <i class="bi bi-clipboard"></i>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    @if (User.IsInRole("Admin") || User.IsInRole("Shopkeeper"))
+                    {
+                        <div class="card-footer bg-transparent">
+                            <div class="d-flex justify-content-between">
+                                <a asp-action="AddEdit" asp-route-id="@brand.BrandId" class="btn btn-sm btn-outline-primary">
+                                    <i class="bi bi-pencil me-1"></i> Edit
+                                </a>
+                                <button type="button" class="btn btn-sm btn-outline-danger" 
+                                        data-bs-toggle="modal" 
+                                        data-bs-target="#deleteModal"
+                                        data-brand-id="@brand.BrandId"
+                                        data-brand-name="@brand.BrandName">
+                                    <i class="bi bi-trash me-1"></i> Delete
+                                </button>
+                            </div>
+                        </div>
+                    }
+                </div>
+            </div>
+        }
+    }
+    else
+    {
+        <div class="col-12">
+            <div class="alert alert-info">
+                <i class="bi bi-info-circle me-2"></i>
+                No brands found. @if (!string.IsNullOrEmpty(ViewBag.SearchQuery)) { <span>Try a different search term.</span> }
+            </div>
+        </div>
+    }
+</div>
+
+@if (ViewBag.TotalPages > 1)
+{
+    <div class="d-flex justify-content-between align-items-center mt-4">
+        <div class="text-muted small">
+            Showing @(((ViewBag.CurrentPage - 1) * ViewBag.PageSize) + 1) to @(Math.Min(ViewBag.CurrentPage * ViewBag.PageSize, ViewBag.TotalCount)) of @ViewBag.TotalCount brands
+        </div>
+        
+        <nav aria-label="Page navigation">
+            <ul class="pagination pagination-sm mb-0">
+                @if (ViewBag.CurrentPage > 1)
+                {
+                    <li class="page-item">
+                        <a class="page-link pagination-link" href="javascript:void(0)" data-page="@(ViewBag.CurrentPage - 1)" aria-label="Previous">
+                            <span aria-hidden="true">&laquo;</span>
+                        </a>
+                    </li>
+                }
+                
+                @for (int i = Math.Max(1, ViewBag.CurrentPage - 2); i <= Math.Min(ViewBag.TotalPages, ViewBag.CurrentPage + 2); i++)
+                {
+                    <li class="page-item @(i == ViewBag.CurrentPage ? "active" : "")">
+                        <a class="page-link pagination-link" href="javascript:void(0)" data-page="@i">@i</a>
+                    </li>
+                }
+                
+                @if (ViewBag.CurrentPage < ViewBag.TotalPages)
+                {
+                    <li class="page-item">
+                        <a class="page-link pagination-link" href="javascript:void(0)" data-page="@(ViewBag.CurrentPage + 1)" aria-label="Next">
+                            <span aria-hidden="true">&raquo;</span>
+                        </a>
+                    </li>
+                }
+            </ul>
+        </nav>
+    </div>
+}
+
+@functions {
+    public string GetRandomColor()
+    {
+        string[] colors = {
+            "#FF6B6B", "#4ECDC4", "#45B7D1", "#FFA5A5", "#A5C8FF",
+            "#FFD166", "#06D6A0", "#118AB2", "#EF476F", "#073B4C"
+        };
+        
+        Random random = new Random(DateTime.Now.Millisecond + Guid.NewGuid().GetHashCode());
+        return colors[random.Next(0, colors.Length)];
+    }
+}

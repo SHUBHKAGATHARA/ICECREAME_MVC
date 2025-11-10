@@ -1,0 +1,1680 @@
+@using Microsoft.AspNetCore.Http
+@inject IHttpContextAccessor HttpContextAccessor
+@model DashboardViewModel
+
+@{
+    ViewData["Title"] = "Admin Dashboard";
+    var userRole = HttpContextAccessor.HttpContext?.Session.GetString("UserRole");
+    var userName = HttpContextAccessor.HttpContext?.Session.GetString("UserName");
+    var isAuthenticated = !string.IsNullOrEmpty(userRole);
+    var isAdminOrShopkeeper = userRole == "Admin" || userRole == "Shopkeeper";
+    
+    if (!isAdminOrShopkeeper)
+    {
+        Context.Response.Redirect("/Home/Index");
+        // Don't use return in Razor views
+        // Instead, we'll use a conditional to render the rest of the page
+    }
+}
+
+@if (isAdminOrShopkeeper)
+{
+    <!-- Additional styles for dashboard -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" rel="stylesheet" />
+    <style>
+        /* Real-time indicator styling */
+        .real-time-indicator {
+            display: inline-block;
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background-color: #28a745;
+            position: relative;
+            margin-left: 5px;
+        }
+        
+        .real-time-indicator:before {
+            content: '';
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            border-radius: 50%;
+            background-color: rgba(40, 167, 69, 0.5);
+            animation: pulse 2s infinite;
+            transform-origin: center;
+        }
+        
+        .real-time-indicator.active:before {
+            animation: pulse-active 1s;
+        }
+        
+        @@keyframes pulse {
+            0% { transform: scale(1); opacity: 1; }
+            50% { transform: scale(1.5); opacity: 0.5; }
+            100% { transform: scale(1); opacity: 1; }
+        }
+        
+        @@keyframes pulse-active {
+            0% { transform: scale(1); opacity: 1; }
+            50% { transform: scale(2.5); opacity: 0.5; }
+            100% { transform: scale(1); opacity: 1; }
+        }
+    </style>
+}
+
+<div class="dashboard-container">
+    <!-- Dashboard Header -->
+    <div class="dashboard-header bg-gradient-primary shadow-sm mb-4">
+        <div class="container-fluid py-3">
+            <div class="row align-items-center dashboard-responsive-large">
+                <div class="col-md-6">
+                    <h1 class="dashboard-title fw-bold text-white mb-0">
+                        <i class="bi bi-speedometer2 me-2"></i>Admin Dashboard
+                        <span class="badge bg-success bg-opacity-75 fs-6 ms-2">Live <span class="real-time-indicator"></span></span>
+                    </h1>
+                    <p class="dashboard-subtitle text-white-50 mb-0">Welcome back, <span class="user-name fw-bold text-white">@userName</span>!</p>
+                    <small class="text-white-50"><i class="bi bi-arrow-repeat"></i> Data updates automatically every 30 seconds</small>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <div class="dashboard-actions d-flex justify-content-md-end align-items-center gap-3">
+                        <div class="date-display bg-white bg-opacity-25 rounded-pill px-3 py-1 text-white">
+                            <i class="bi bi-calendar3 me-1"></i>
+                            <span id="current-date">Loading...</span>
+                        </div>
+                        <div class="role-badge @(userRole?.ToLower()) bg-white text-primary fw-bold rounded-pill px-3 py-1 shadow-sm">
+                            <i class="bi bi-person-badge me-1"></i>
+                            @userRole
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Dashboard Stats -->
+    <div class="dashboard-stats">
+        <div class="container-fluid">
+            <div class="row">
+                <!-- Products Stat -->
+                <div class="col-md-6 col-lg-3 mb-4">
+                    <div class="stat-card products shadow-sm rounded-3 border-start border-5 border-primary p-3 h-100 position-relative overflow-hidden">
+                        <div class="stat-icon bg-primary bg-opacity-10 rounded-circle p-3 d-inline-flex align-items-center justify-content-center">
+                            <i class="bi bi-box-seam fs-3 text-primary"></i>
+                        </div>
+                        <div class="stat-details mt-3">
+                            <h3 class="stat-value fw-bold mb-0">@Model.TotalProducts</h3>
+                            <p class="stat-label text-muted mb-0">Total Products</p>
+                        </div>
+                        <div class="stat-chart mt-3">
+                            <canvas id="productsChart" width="100" height="50"></canvas>
+                        </div>
+                        <div class="stat-icon-bg position-absolute text-primary opacity-10" style="right: -20px; bottom: -20px; font-size: 6rem;">
+                            <i class="bi bi-box-seam"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Orders Stat -->
+                <div class="col-md-6 col-lg-3 mb-4">
+                    <div class="stat-card orders shadow-sm rounded-3 border-start border-5 border-success p-3 h-100 position-relative overflow-hidden">
+                        <div class="stat-icon bg-success bg-opacity-10 rounded-circle p-3 d-inline-flex align-items-center justify-content-center">
+                            <i class="bi bi-bag-check fs-3 text-success"></i>
+                        </div>
+                        <div class="stat-details mt-3">
+                            <h3 class="stat-value fw-bold mb-0">@Model.TotalOrders</h3>
+                            <p class="stat-label text-muted mb-0">Total Orders</p>
+                        </div>
+                        <div class="stat-chart mt-3">
+                            <canvas id="ordersChart" width="100" height="50"></canvas>
+                        </div>
+                        <div class="stat-icon-bg position-absolute text-success opacity-10" style="right: -20px; bottom: -20px; font-size: 6rem;">
+                            <i class="bi bi-bag-check"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Users Stat -->
+                <div class="col-md-6 col-lg-3 mb-4">
+                    <div class="stat-card users shadow-sm rounded-3 border-start border-5 border-info p-3 h-100 position-relative overflow-hidden">
+                        <div class="stat-icon bg-info bg-opacity-10 rounded-circle p-3 d-inline-flex align-items-center justify-content-center">
+                            <i class="bi bi-people fs-3 text-info"></i>
+                        </div>
+                        <div class="stat-details mt-3">
+                            <h3 class="stat-value fw-bold mb-0">@Model.TotalUsers</h3>
+                            <p class="stat-label text-muted mb-0">Total Users</p>
+                        </div>
+                        <div class="stat-chart mt-3">
+                            <canvas id="usersChart" width="100" height="50"></canvas>
+                        </div>
+                        <div class="stat-icon-bg position-absolute text-info opacity-10" style="right: -20px; bottom: -20px; font-size: 6rem;">
+                            <i class="bi bi-people"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Revenue Stat -->
+                <div class="col-md-6 col-lg-3 mb-4">
+                    <div class="stat-card revenue shadow-sm rounded-3 border-start border-5 border-warning p-3 h-100 position-relative overflow-hidden">
+                        <div class="stat-icon bg-warning bg-opacity-10 rounded-circle p-3 d-inline-flex align-items-center justify-content-center">
+                            <i class="bi bi-currency-dollar fs-3 text-warning"></i>
+                        </div>
+                        <div class="stat-details mt-3">
+                            <h3 class="stat-value fw-bold mb-0">$@(Model.TotalRevenue?.ToString("N2") ?? "0.00")</h3>
+                            <p class="stat-label text-muted mb-0">Total Revenue</p>
+                        </div>
+                        <div class="stat-chart mt-3">
+                            <canvas id="revenueChart" width="100" height="50"></canvas>
+                        </div>
+                        <div class="stat-icon-bg position-absolute text-warning opacity-10" style="right: -20px; bottom: -20px; font-size: 6rem;">
+                            <i class="bi bi-currency-dollar"></i>
+                        </div>
+                    </div>
+                </div>
+            
+            <!-- User Revenue Order Count Section -->
+            <div class="row mt-4">
+                <div class="col-12">
+                    <div class="content-card shadow-sm rounded-3 p-3">
+                        <div class="card-header dashboard-responsive-small">
+                            <h2 class="card-title">Real-Time User Revenue & Order Count</h2>
+                        </div>
+                        <div class="card-body">
+                            <div class="table-responsive">
+                                <table class="table table-hover table-striped">
+                                    <thead class="table-primary">
+                                        <tr>
+                                            <th>User</th>
+                                            <th>Order Count</th>
+                                            <th>Total Revenue</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        @if (Model.UserRevenueOrderCount != null && Model.UserRevenueOrderCount.Any())
+                                        {
+                                            foreach (var item in Model.UserRevenueOrderCount)
+                                            {
+                                                <tr>
+                                                    <td>@item.UserName</td>
+                                                    <td>@item.OrderCount</td>
+                                                    <td>$@item.TotalRevenue.ToString("N2")</td>
+                                                </tr>
+                                            }
+                                        }
+                                        else
+                                        {
+                                            <tr>
+                                                <td colspan="3" class="text-center">No data available</td>
+                                            </tr>
+                                        }
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Dashboard Charts -->
+    <div class="dashboard-charts">
+        <div class="container-fluid">
+            <div class="row">
+                <!-- Monthly Sales Chart -->
+                <div class="col-md-12 col-lg-8 mb-4">
+                    <div class="content-card">
+                        <div class="card-header dashboard-responsive-small">
+                            <h2 class="card-title">Monthly Sales</h2>
+                        </div>
+                        <div class="card-body chart-container">
+                            <canvas id="monthlySalesChart"></canvas>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product Categories Chart -->
+                <div class="col-md-12 col-lg-4 mb-4">
+                    <div class="content-card">
+                        <div class="card-header dashboard-responsive-small">
+                            <h2 class="card-title">Products by Category</h2>
+                        </div>
+                        <div class="card-body chart-container">
+                            <canvas id="categoryChart"></canvas>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- User Activity Chart -->
+                <div class="col-lg-12 mb-4">
+                    <div class="content-card">
+                        <div class="card-header dashboard-responsive-small">
+                            <h2 class="card-title">User Activity (Last 7 Days)</h2>
+                        </div>
+                        <div class="card-body chart-container">
+                            <canvas id="userActivityChart"></canvas>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Dashboard Content -->
+    <div class="dashboard-content">
+        <div class="container-fluid">
+            <div class="row">
+                <!-- Recent Orders -->
+                <div class="col-lg-8 mb-4">
+                    <div class="content-card">
+                        <div class="card-header dashboard-responsive-small">
+                            <h2 class="card-title">Recent Orders</h2>
+                            <div class="card-actions">
+                                <button class="btn btn-sm btn-outline-primary">
+                                    <i class="bi bi-arrow-repeat"></i> Refresh
+                                </button>
+                                <a href="#" class="btn btn-sm btn-primary">
+                                    <i class="bi bi-eye"></i> View All
+                                </a>
+                            </div>
+                        </div>
+                        <div class="card-body p-0">
+                            <div class="table-responsive">
+                                <table class="table table-hover align-middle">
+                                    <thead>
+                                        <tr>
+                                            <th>Order ID</th>
+                                            <th>Customer</th>
+                                            <th>Product</th>
+                                            <th>Date</th>
+                                            <th>Amount</th>
+                                            <th>Status</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td>#ORD-001</td>
+                                            <td>John Doe</td>
+                                            <td>Vanilla Ice Cream</td>
+                                            <td>May 12, 2023</td>
+                                            <td>$18.99</td>
+                                            <td><span class="status-badge completed">Completed</span></td>
+                                        </tr>
+                                        <tr>
+                                            <td>#ORD-002</td>
+                                            <td>Jane Smith</td>
+                                            <td>Chocolate Sundae</td>
+                                            <td>May 11, 2023</td>
+                                            <td>$24.50</td>
+                                            <td><span class="status-badge processing">Processing</span></td>
+                                        </tr>
+                                        <tr>
+                                            <td>#ORD-003</td>
+                                            <td>Robert Johnson</td>
+                                            <td>Strawberry Delight</td>
+                                            <td>May 10, 2023</td>
+                                            <td>$32.75</td>
+                                            <td><span class="status-badge completed">Completed</span></td>
+                                        </tr>
+                                        <tr>
+                                            <td>#ORD-004</td>
+                                            <td>Emily Davis</td>
+                                            <td>Mango Tango</td>
+                                            <td>May 9, 2023</td>
+                                            <td>$15.25</td>
+                                            <td><span class="status-badge pending">Pending</span></td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Quick Actions -->
+                <div class="col-lg-4 mb-4">
+                    <div class="content-card">
+                        <div class="card-header">
+                            <h2 class="card-title">Quick Actions</h2>
+                        </div>
+                        <div class="card-body">
+                            <div class="quick-actions">
+                                <a href="@Url.Action("Index", "Product")" class="action-item">
+                                    <div class="action-icon products">
+                                        <i class="bi bi-box-seam"></i>
+                                    </div>
+                                    <div class="action-details">
+                                        <h4>Manage Products</h4>
+                                        <p>Add, edit or remove products</p>
+                                    </div>
+                                    <i class="bi bi-chevron-right action-arrow"></i>
+                                </a>
+                                <a href="@Url.Action("Index", "Order")" class="action-item">
+                                    <div class="action-icon orders">
+                                        <i class="bi bi-bag-check"></i>
+                                    </div>
+                                    <div class="action-details">
+                                        <h4>Process Orders</h4>
+                                        <p>View and update order status</p>
+                                    </div>
+                                    <i class="bi bi-chevron-right action-arrow"></i>
+                                </a>
+                                <a href="@Url.Action("Index", "User")" class="action-item">
+                                    <div class="action-icon users">
+                                        <i class="bi bi-people"></i>
+                                    </div>
+                                    <div class="action-details">
+                                        <h4>Manage Users</h4>
+                                        <p>Add or edit user accounts</p>
+                                    </div>
+                                    <i class="bi bi-chevron-right action-arrow"></i>
+                                </a>
+                                <a href="@Url.Action("Index", "Category")" class="action-item">
+                                    <div class="action-icon categories">
+                                        <i class="bi bi-tags"></i>
+                                    </div>
+                                    <div class="action-details">
+                                        <h4>Categories</h4>
+                                        <p>Manage product categories</p>
+                                    </div>
+                                    <i class="bi bi-chevron-right action-arrow"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Recent Activity & Notifications -->
+            <div class="row">
+                <!-- Recent Activity -->
+                <div class="col-lg-6 mb-4">
+                    <div class="content-card">
+                        <div class="card-header dashboard-responsive-small">
+                            <h2 class="card-title">Recent Activity</h2>
+                        </div>
+                        <div class="card-body p-0">
+                            <div class="activity-timeline dashboard-responsive-small">
+                                <div class="timeline-item">
+                                    <div class="timeline-icon bg-primary">
+                                        <i class="bi bi-plus-lg"></i>
+                                    </div>
+                                    <div class="timeline-content">
+                                        <h4>New product added</h4>
+                                        <p>Strawberry Cheesecake Ice Cream was added to inventory</p>
+                                        <span class="timeline-time">2 hours ago</span>
+                                    </div>
+                                </div>
+                                <div class="timeline-item">
+                                    <div class="timeline-icon bg-success">
+                                        <i class="bi bi-check-lg"></i>
+                                    </div>
+                                    <div class="timeline-content">
+                                        <h4>Order completed</h4>
+                                        <p>Order #ORD-001 has been fulfilled and shipped</p>
+                                        <span class="timeline-time">5 hours ago</span>
+                                    </div>
+                                </div>
+                                <div class="timeline-item">
+                                    <div class="timeline-icon bg-warning">
+                                        <i class="bi bi-exclamation-lg"></i>
+                                    </div>
+                                    <div class="timeline-content">
+                                        <h4>Low stock alert</h4>
+                                        <p>Chocolate Fudge Brownie is running low on stock</p>
+                                        <span class="timeline-time">Yesterday</span>
+                                    </div>
+                                </div>
+                                <div class="timeline-item">
+                                    <div class="timeline-icon bg-info">
+                                        <i class="bi bi-person-plus"></i>
+                                    </div>
+                                    <div class="timeline-content">
+                                        <h4>New user registered</h4>
+                                        <p>Sarah Johnson created a new account</p>
+                                        <span class="timeline-time">2 days ago</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Notifications -->
+                <div class="col-lg-6 mb-4">
+                    <div class="content-card">
+                        <div class="card-header dashboard-responsive-small">
+                            <h2 class="card-title">Notifications</h2>
+                            <div class="card-actions">
+                                <button class="btn btn-sm btn-outline-primary">
+                                    <i class="bi bi-check2-all"></i> Mark All Read
+                                </button>
+                            </div>
+                        </div>
+                        <div class="card-body p-0">
+                            <div class="notification-list">
+                                <div class="notification-item unread">
+                                    <div class="notification-icon bg-danger">
+                                        <i class="bi bi-exclamation-circle"></i>
+                                    </div>
+                                    <div class="notification-content">
+                                        <h4>Payment Failed</h4>
+                                        <p>Customer payment for order #ORD-005 has failed</p>
+                                        <span class="notification-time">30 minutes ago</span>
+                                    </div>
+                                    <div class="notification-actions">
+                                        <button class="btn btn-sm btn-link"><i class="bi bi-check2"></i></button>
+                                    </div>
+                                </div>
+                                <div class="notification-item unread">
+                                    <div class="notification-icon bg-success">
+                                        <i class="bi bi-star"></i>
+                                    </div>
+                                    <div class="notification-content">
+                                        <h4>New Review</h4>
+                                        <p>A customer left a 5-star review for Vanilla Bean</p>
+                                        <span class="notification-time">2 hours ago</span>
+                                    </div>
+                                    <div class="notification-actions">
+                                        <button class="btn btn-sm btn-link"><i class="bi bi-check2"></i></button>
+                                    </div>
+                                </div>
+                                <div class="notification-item">
+                                    <div class="notification-icon bg-primary">
+                                        <i class="bi bi-bell"></i>
+                                    </div>
+                                    <div class="notification-content">
+                                        <h4>Reminder</h4>
+                                        <p>Weekly inventory check scheduled for tomorrow</p>
+                                        <span class="notification-time">Yesterday</span>
+                                    </div>
+                                    <div class="notification-actions">
+                                        <button class="btn btn-sm btn-link"><i class="bi bi-check2"></i></button>
+                                    </div>
+                                </div>
+                                <div class="notification-item">
+                                    <div class="notification-icon bg-info">
+                                        <i class="bi bi-info-circle"></i>
+                                    </div>
+                                    <div class="notification-content">
+                                        <h4>System Update</h4>
+                                        <p>The system will undergo maintenance tonight</p>
+                                        <span class="notification-time">2 days ago</span>
+                                    </div>
+                                    <div class="notification-actions">
+                                        <button class="btn btn-sm btn-link"><i class="bi bi-check2"></i></button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Styles {
+    <style>
+        /* Dashboard Styles */
+        /* Animation for real-time data updates */
+        .stat-value {
+            transition: all 0.3s ease-in-out;
+        }
+        
+        .stat-value.animate__pulse {
+            animation-duration: 0.8s;
+            color: var(--primary-color);
+        }
+        
+        /* Real-time indicator */
+        .real-time-indicator {
+            display: inline-block;
+            width: 8px;
+            height: 8px;
+            background-color: #4CAF50;
+            border-radius: 50%;
+            margin-left: 5px;
+            animation: pulse-animation 2s infinite;
+        }
+        
+        @@keyframes pulse-animation {
+            0% {
+                box-shadow: 0 0 0 0 rgba(76, 175, 80, 0.7);
+            }
+            70% {
+                box-shadow: 0 0 0 10px rgba(76, 175, 80, 0);
+            }
+            100% {
+                box-shadow: 0 0 0 0 rgba(76, 175, 80, 0);
+            }
+        }
+        
+        :root {
+            --primary-color: #ff85a2;
+            --primary-light: #ffd0da;
+            --primary-dark: #e5698a;
+            --secondary-color: #8a5fff;
+            --secondary-light: #d0c5ff;
+            --secondary-dark: #6a3dd9;
+            --success-color: #28a745;
+            --warning-color: #ffc107;
+            --danger-color: #dc3545;
+            --info-color: #17a2b8;
+            --light-color: #f8f9fa;
+            --dark-color: #343a40;
+            --gray-100: #f8f9fa;
+            --gray-200: #e9ecef;
+            --gray-300: #dee2e6;
+            --gray-400: #ced4da;
+            --gray-500: #adb5bd;
+            --gray-600: #6c757d;
+            --gray-700: #495057;
+            --gray-800: #343a40;
+            --gray-900: #212529;
+            --border-radius: 0.75rem;
+            --box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.08);
+            --transition: all 0.3s ease;
+        }
+
+        body {
+            background-color: #f8f9fa;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        /* Dashboard Container */
+        .dashboard-container {
+            padding-bottom: 2rem;
+        }
+
+        /* Dashboard Header */
+        .dashboard-header {
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            color: white;
+            padding: 2rem 0;
+            margin-bottom: 2rem;
+            border-radius: 0 0 var(--border-radius) var(--border-radius);
+            box-shadow: var(--box-shadow);
+        }
+
+        .dashboard-title {
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+            font-size: 2rem;
+        }
+
+        .dashboard-subtitle {
+            opacity: 0.9;
+            margin-bottom: 0;
+            font-size: 1.1rem;
+        }
+
+        .user-name {
+            font-weight: 600;
+        }
+
+        .dashboard-actions {
+            display: flex;
+            align-items: center;
+            justify-content: flex-end;
+            gap: 1rem;
+        }
+
+        .date-display {
+            background-color: rgba(255, 255, 255, 0.2);
+            padding: 0.5rem 1rem;
+            border-radius: 2rem;
+            font-size: 0.9rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .role-badge {
+            background-color: rgba(255, 255, 255, 0.2);
+            padding: 0.5rem 1rem;
+            border-radius: 2rem;
+            font-size: 0.9rem;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .role-badge.admin {
+            background-color: rgba(220, 53, 69, 0.2);
+            color: #fff;
+        }
+
+        .role-badge.shopkeeper {
+            background-color: rgba(40, 167, 69, 0.2);
+            color: #fff;
+        }
+
+        /* Dashboard Stats */
+        .dashboard-stats {
+            margin-bottom: 2rem;
+        }
+
+        .stat-card {
+            background-color: white;
+            border-radius: var(--border-radius);
+            padding: 1.5rem;
+            box-shadow: var(--box-shadow);
+            display: flex;
+            position: relative;
+            overflow: hidden;
+            transition: var(--transition);
+            height: 100%;
+        }
+
+        .stat-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 1rem 2rem rgba(0, 0, 0, 0.1);
+        }
+
+        .stat-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: linear-gradient(90deg, var(--primary-color), var(--secondary-color));
+        }
+
+        .stat-card.products::before {
+            background: linear-gradient(90deg, #ff85a2, #ff9a8b);
+        }
+
+        .stat-card.orders::before {
+            background: linear-gradient(90deg, #8a5fff, #a78bfa);
+        }
+
+        .stat-card.revenue::before {
+            background: linear-gradient(90deg, #28a745, #20c997);
+        }
+
+        .stat-card.users::before {
+            background: linear-gradient(90deg, #17a2b8, #0dcaf0);
+        }
+
+        .stat-icon {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 3.5rem;
+            height: 3.5rem;
+            border-radius: 50%;
+            margin-right: 1rem;
+            font-size: 1.5rem;
+        }
+
+        .stat-card.products .stat-icon {
+            background-color: var(--primary-light);
+            color: var(--primary-dark);
+        }
+
+        .stat-card.orders .stat-icon {
+            background-color: var(--secondary-light);
+            color: var(--secondary-dark);
+        }
+
+        .stat-card.revenue .stat-icon {
+            background-color: rgba(40, 167, 69, 0.2);
+            color: var(--success-color);
+        }
+
+        .stat-card.users .stat-icon {
+            background-color: rgba(23, 162, 184, 0.2);
+            color: var(--info-color);
+        }
+
+        .stat-details {
+            flex: 1;
+        }
+
+        .stat-value {
+            font-size: 1.75rem;
+            font-weight: 700;
+            margin-bottom: 0.25rem;
+            color: var(--gray-800);
+        }
+
+        .stat-label {
+            color: var(--gray-600);
+            margin-bottom: 0;
+            font-size: 0.9rem;
+        }
+
+        .stat-chart {
+            position: absolute;
+            bottom: 0;
+            right: 0;
+            width: 100px;
+            height: 40px;
+            opacity: 0.2;
+        }
+
+        /* Dashboard Content */
+        .content-card {
+            background-color: white;
+            border-radius: var(--border-radius);
+            box-shadow: var(--box-shadow);
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .card-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1.25rem 1.5rem;
+            border-bottom: 1px solid var(--gray-200);
+        }
+
+        .card-title {
+            font-size: 1.25rem;
+            font-weight: 600;
+            margin-bottom: 0;
+            color: var(--gray-800);
+        }
+
+        .card-actions {
+            display: flex;
+            gap: 0.5rem;
+        }
+
+        .card-body {
+            padding: 1.5rem;
+            flex: 1;
+        }
+
+        /* Chart container styles for responsiveness */
+        .chart-container {
+            position: relative;
+            height: 0;
+            width: 100%;
+            padding-bottom: 56.25%; /* 16:9 Aspect Ratio */
+            overflow: hidden;
+        }
+
+        .chart-container canvas {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100% !important;
+            height: 100% !important;
+        }
+
+        /* Table Styles */
+        .table {
+            margin-bottom: 0;
+        }
+
+        .table th {
+            font-weight: 600;
+            color: var(--gray-700);
+            border-top: none;
+            background-color: var(--gray-100);
+        }
+
+        .status-badge {
+            padding: 0.35rem 0.75rem;
+            border-radius: 2rem;
+            font-size: 0.75rem;
+            font-weight: 600;
+        }
+
+        .status-badge.completed {
+            background-color: rgba(40, 167, 69, 0.1);
+            color: var(--success-color);
+        }
+
+        .status-badge.processing {
+            background-color: rgba(255, 193, 7, 0.1);
+            color: var(--warning-color);
+        }
+
+        .status-badge.pending {
+            background-color: rgba(23, 162, 184, 0.1);
+            color: var(--info-color);
+        }
+
+        /* Quick Actions */
+        .quick-actions {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .action-item {
+            display: flex;
+            align-items: center;
+            padding: 1rem;
+            border-radius: var(--border-radius);
+            background-color: var(--gray-100);
+            transition: var(--transition);
+            text-decoration: none;
+            color: var(--gray-800);
+        }
+
+        .action-item:hover {
+            background-color: var(--gray-200);
+            transform: translateX(5px);
+        }
+
+        .action-icon {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 3rem;
+            height: 3rem;
+            border-radius: 50%;
+            margin-right: 1rem;
+            font-size: 1.25rem;
+        }
+
+        .action-icon.products {
+            background-color: var(--primary-light);
+            color: var(--primary-dark);
+        }
+
+        .action-icon.orders {
+            background-color: var(--secondary-light);
+            color: var(--secondary-dark);
+        }
+
+        .action-icon.users {
+            background-color: rgba(23, 162, 184, 0.2);
+            color: var(--info-color);
+        }
+
+        .action-icon.categories {
+            background-color: rgba(255, 193, 7, 0.2);
+            color: var(--warning-color);
+        }
+
+        .action-details {
+            flex: 1;
+        }
+
+        .action-details h4 {
+            font-size: 1rem;
+            font-weight: 600;
+            margin-bottom: 0.25rem;
+        }
+
+        .action-details p {
+            color: var(--gray-600);
+            margin-bottom: 0;
+            font-size: 0.85rem;
+        }
+
+        .action-arrow {
+            color: var(--gray-500);
+            font-size: 1.25rem;
+            transition: var(--transition);
+        }
+
+        .action-item:hover .action-arrow {
+            transform: translateX(5px);
+            color: var(--gray-700);
+        }
+
+        /* Activity Timeline */
+        .activity-timeline {
+            position: relative;
+            padding: 1.5rem;
+        }
+
+        .activity-timeline::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            left: 2.25rem;
+            width: 2px;
+            background-color: var(--gray-200);
+        }
+
+        .timeline-item {
+            position: relative;
+            padding-left: 3.5rem;
+            padding-bottom: 1.5rem;
+        }
+
+        .timeline-item:last-child {
+            padding-bottom: 0;
+        }
+
+        .timeline-icon {
+            position: absolute;
+            left: 0;
+            top: 0;
+            width: 2.5rem;
+            height: 2.5rem;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1rem;
+            z-index: 1;
+        }
+
+        .timeline-content h4 {
+            font-size: 1rem;
+            font-weight: 600;
+            margin-bottom: 0.25rem;
+        }
+
+        .timeline-content p {
+            color: var(--gray-600);
+            margin-bottom: 0.25rem;
+            font-size: 0.9rem;
+        }
+
+        .timeline-time {
+            color: var(--gray-500);
+            font-size: 0.8rem;
+        }
+
+        /* Notification List */
+        .notification-list {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .notification-item {
+            display: flex;
+            align-items: flex-start;
+            padding: 1.25rem 1.5rem;
+            border-bottom: 1px solid var(--gray-200);
+            transition: var(--transition);
+        }
+
+        .notification-item:last-child {
+            border-bottom: none;
+        }
+
+        .notification-item:hover {
+            background-color: var(--gray-100);
+        }
+
+        .notification-item.unread {
+            background-color: rgba(138, 95, 255, 0.05);
+        }
+
+        .notification-icon {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 2.5rem;
+            height: 2.5rem;
+            border-radius: 50%;
+            margin-right: 1rem;
+            color: white;
+            font-size: 1rem;
+        }
+
+        .notification-content {
+            flex: 1;
+        }
+
+        .notification-content h4 {
+            font-size: 1rem;
+            font-weight: 600;
+            margin-bottom: 0.25rem;
+        }
+
+        .notification-content p {
+            color: var(--gray-600);
+            margin-bottom: 0.25rem;
+            font-size: 0.9rem;
+        }
+
+        .notification-time {
+            color: var(--gray-500);
+            font-size: 0.8rem;
+        }
+
+        .notification-actions {
+            align-self: flex-start;
+        }
+
+        /* Responsive Adjustments */
+        .dashboard-responsive-large {
+            text-align: center;
+        }
+        
+        .dashboard-responsive-large .dashboard-actions {
+            justify-content: center;
+            margin-top: 1rem;
+        }
+        
+        .dashboard-responsive-small .card-header {
+            flex-direction: column;
+            align-items: flex-start;
+        }
+        
+        .dashboard-responsive-small .card-actions {
+            margin-top: 0.75rem;
+        }
+        
+        .dashboard-responsive-small .activity-timeline::before {
+            left: 1.75rem;
+        }
+        
+        .dashboard-responsive-small .timeline-item {
+            padding-left: 3rem;
+        }
+        
+        .dashboard-responsive-small .timeline-icon {
+            width: 2rem;
+            height: 2rem;
+            font-size: 0.85rem;
+        }
+        
+        /* Media queries for better responsiveness */
+        @@media (max-width: 768px) {
+            .dashboard-stats .col-md-6 {
+                margin-bottom: 1rem;
+            }
+            
+            .chart-container {
+                padding-bottom: 75%; /* Increase aspect ratio on smaller screens */
+            }
+        }
+    </style>
+}
+
+@section Scripts {
+    <!-- Include Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            // Set current date
+            const dateDisplay = document.getElementById('current-date');
+            const options = { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' };
+            const today = new Date();
+            dateDisplay.textContent = today.toLocaleDateString('en-US', options);
+
+            // Initialize tooltips
+            const tooltipTriggerList = [].slice.call(document.querySelectorAll('[data-bs-toggle="tooltip"]'));
+            tooltipTriggerList.map(function (tooltipTriggerEl) {
+                return new bootstrap.Tooltip(tooltipTriggerEl);
+            });
+
+            // Add animation classes
+            const statCards = document.querySelectorAll('.stat-card');
+            statCards.forEach((card, index) => {
+                card.style.animationDelay = `${index * 100}ms`;
+                card.classList.add('animate__animated', 'animate__fadeInUp');
+            });
+            
+            // Fetch data from API and initialize charts
+            fetchDataAndInitializeCharts();
+        });
+        
+        async function fetchDataAndInitializeCharts() {
+            try {
+                // Fetch data from Dashboard API endpoints
+                const [productTrends, orderTrends, userTrends, categoryData] = await Promise.all([
+                    fetch('/api/Dashboard/product-trends').then(res => res.ok ? res.json() : []),
+                    fetch('/api/Dashboard/monthly-sales').then(res => res.ok ? res.json() : []),
+                    fetch('/api/Dashboard/user-activity').then(res => res.ok ? res.json() : []),
+                    fetch('/api/Dashboard/category-products').then(res => res.ok ? res.json() : [])
+                ]);
+                
+                // Update category chart if it exists
+                if (categoryData && categoryData.length > 0) {
+                    updateCategoryChart(categoryData);
+                }
+                
+                // Initialize charts with dynamic data
+                initializeCharts(productTrends, orderTrends, userTrends);
+                
+                // Start real-time data updates
+                startRealTimeUpdates();
+            } catch (error) {
+                console.error('Error fetching chart data:', error);
+                // Initialize charts with static data if API fails
+                initializeCharts();
+                
+                // Still try to start real-time updates
+                startRealTimeUpdates();
+            }
+        }
+        
+        // Function to start real-time data updates
+        function startRealTimeUpdates() {
+            // Update data immediately on page load
+            updateDashboardStats();
+            
+            // Then update every 30 seconds
+            setInterval(updateDashboardStats, 30000);
+        }
+        
+        // Function to update dashboard stats in real-time
+        async function updateDashboardStats() {
+            try {
+                // Fetch latest stats from API
+                const response = await fetch('/api/Dashboard/stats');
+                if (!response.ok) {
+                    throw new Error('Failed to fetch dashboard stats');
+                }
+                
+                const stats = await response.json();
+                
+                // Update the stats with animation
+                updateStatWithAnimation('TotalProducts', stats.totalProducts);
+                updateStatWithAnimation('TotalUsers', stats.totalUsers);
+                updateStatWithAnimation('TotalOrders', stats.totalOrders);
+                updateStatWithAnimation('TotalRevenue', stats.totalRevenue, true);
+                
+                // Update the last updated time
+                document.querySelector('.real-time-indicator').classList.add('active');
+                setTimeout(() => {
+                    document.querySelector('.real-time-indicator').classList.remove('active');
+                }, 1000);
+                
+                console.log('Dashboard stats updated successfully');
+            } catch (error) {
+                console.error('Error updating dashboard stats:', error);
+            }
+        }
+        
+        // Helper function to update stat with animation
+        function updateStatWithAnimation(statId, newValue, isCurrency = false) {
+            // Map the stat ID to the correct class name
+            let className = '';
+            switch(statId) {
+                case 'TotalProducts':
+                    className = 'products';
+                    break;
+                case 'TotalOrders':
+                    className = 'orders';
+                    break;
+                case 'TotalUsers':
+                    className = 'users';
+                    break;
+                case 'TotalRevenue':
+                    className = 'revenue';
+                    break;
+                default:
+                    console.error('Unknown stat ID:', statId);
+                    return;
+            }
+            
+            const statElement = document.querySelector(`.stat-card.${className} .stat-value`);
+            if (!statElement) {
+                console.error(`Element not found for stat: ${statId} with class ${className}`);
+                return;
+            }
+            
+            const currentValue = isCurrency 
+                ? parseFloat(statElement.textContent.replace(/[^0-9.-]+/g, '')) 
+                : parseInt(statElement.textContent);
+            
+            if (currentValue === newValue) return; // No change needed
+            
+            // Add animation class
+            statElement.classList.add('animate__animated', 'animate__pulse');
+            
+            // Format the value appropriately
+            const formattedValue = isCurrency ? `$${newValue.toFixed(2)}` : newValue;
+            
+            // Update the value
+            statElement.textContent = formattedValue;
+            
+            // Remove animation class after animation completes
+            setTimeout(() => {
+                statElement.classList.remove('animate__animated', 'animate__pulse');
+            }, 1000);
+        }
+        
+        // Function to update the category chart with new data
+        function updateCategoryChart(categoryData) {
+            const categoryCtx = document.getElementById('categoryChart');
+            
+            // If chart already exists, destroy it first
+            if (window.categoryChart) {
+                window.categoryChart.destroy();
+            }
+            
+            // Create new chart with the provided data
+            window.categoryChart = new Chart(categoryCtx, {
+                type: 'doughnut',
+                data: {
+                    labels: categoryData.map(item => item.categoryName),
+                    datasets: [{
+                        data: categoryData.map(item => item.productCount),
+                        backgroundColor: [
+                            'rgba(255, 99, 132, 0.7)',
+                            'rgba(54, 162, 235, 0.7)',
+                            'rgba(255, 206, 86, 0.7)',
+                            'rgba(75, 192, 192, 0.7)',
+                            'rgba(153, 102, 255, 0.7)',
+                            'rgba(255, 159, 64, 0.7)',
+                            'rgba(199, 199, 199, 0.7)'
+                        ],
+                        borderColor: [
+                            'rgba(255, 99, 132, 1)',
+                            'rgba(54, 162, 235, 1)',
+                            'rgba(255, 206, 86, 1)',
+                            'rgba(75, 192, 192, 1)',
+                            'rgba(153, 102, 255, 1)',
+                            'rgba(255, 159, 64, 1)',
+                            'rgba(199, 199, 199, 1)'
+                        ],
+                        borderWidth: 1
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: {
+                            position: 'right',
+                            labels: {
+                                boxWidth: 12,
+                                padding: 10,
+                                font: {
+                                    size: 11
+                                }
+                            }
+                        },
+                        tooltip: {
+                            callbacks: {
+                                label: function(context) {
+                                    const label = context.label || '';
+                                    const value = context.raw || 0;
+                                    const total = context.dataset.data.reduce((a, b) => a + b, 0);
+                                    const percentage = Math.round((value / total) * 100);
+                                    return `${label}: ${value} (${percentage}%)`;
+                                }
+                            }
+                        }
+                    }
+                }
+            });
+        }
+        
+        function initializeCharts(productTrends = null, orderTrends = null, userTrends = null) {
+            // Small chart in Products stat card
+            const productsCtx = document.getElementById('productsChart').getContext('2d');
+            new Chart(productsCtx, {
+                type: 'line',
+                data: {
+                    labels: ['', '', '', '', '', ''],
+                    datasets: [{
+                        data: productTrends ? productTrends.slice(0, 6).map(item => item.count || item.value) : [5, 10, 8, 15, 12, 20],
+                        borderColor: '#4CAF50',
+                        borderWidth: 2,
+                        pointRadius: 0,
+                        tension: 0.4,
+                        fill: false
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: { legend: { display: false } },
+                    scales: {
+                        x: { display: false },
+                        y: { display: false }
+                    },
+                    elements: { point: { radius: 0 } },
+                    onResize: function(chart, size) {
+                        // Adjust chart on resize for better responsiveness
+                        if (size.width < 400) {
+                            chart.options.aspectRatio = 1;
+                        } else {
+                            chart.options.aspectRatio = 2;
+                        }
+                    }
+                }
+            });
+            
+            // Small chart in Orders stat card
+            const ordersCtx = document.getElementById('ordersChart').getContext('2d');
+            new Chart(ordersCtx, {
+                type: 'line',
+                data: {
+                    labels: ['', '', '', '', '', ''],
+                    datasets: [{
+                        data: orderTrends ? orderTrends.slice(0, 6).map(item => item.count || item.value) : [8, 12, 18, 15, 22, 30],
+                        borderColor: '#FF9800',
+                        borderWidth: 2,
+                        pointRadius: 0,
+                        tension: 0.4,
+                        fill: false
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: { legend: { display: false } },
+                    scales: {
+                        x: { display: false },
+                        y: { display: false }
+                    },
+                    elements: { point: { radius: 0 } }
+                }
+            });
+            
+            // Small chart in Users stat card
+            const usersCtx = document.getElementById('usersChart').getContext('2d');
+            new Chart(usersCtx, {
+                type: 'line',
+                data: {
+                    labels: ['', '', '', '', '', ''],
+                    datasets: [{
+                        data: userTrends ? userTrends.slice(0, 6).map(item => item.count || item.value) : [3, 5, 8, 12, 10, 15],
+                        borderColor: '#2196F3',
+                        borderWidth: 2,
+                        pointRadius: 0,
+                        tension: 0.4,
+                        fill: false
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: { legend: { display: false } },
+                    scales: {
+                        x: { display: false },
+                        y: { display: false }
+                    },
+                    elements: { point: { radius: 0 } }
+                }
+            });
+            
+            // Small chart in Revenue stat card
+            const revenueCtx = document.getElementById('revenueChart').getContext('2d');
+            new Chart(revenueCtx, {
+                type: 'line',
+                data: {
+                    labels: ['', '', '', '', '', ''],
+                    datasets: [{
+                        data: orderTrends ? orderTrends.slice(0, 6).map(item => item.amount || item.value || item.count * 100) : [500, 1200, 900, 1500, 2000, 1800],
+                        borderColor: '#FFC107',
+                        borderWidth: 2,
+                        pointRadius: 0,
+                        tension: 0.4,
+                        fill: false
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: { legend: { display: false } },
+                    scales: {
+                        x: { display: false },
+                        y: { display: false }
+                    },
+                    elements: { point: { radius: 0 } }
+                }
+            });
+            
+            // Monthly Sales Chart
+            const monthlySalesCtx = document.getElementById('monthlySalesChart').getContext('2d');
+            // Get initial data from the model
+            const initialMonths = @Html.Raw(Json.Serialize(Model.MonthlySales.Select(m => m.Month).ToArray()));
+            const initialSales = @Html.Raw(Json.Serialize(Model.MonthlySales.Select(m => m.Sales).ToArray()));
+            const initialOrders = @Html.Raw(Json.Serialize(Model.MonthlySales.Select(m => m.OrderCount).ToArray()));
+            
+            // Create the chart with initial data
+            const monthlySalesChart = new Chart(monthlySalesCtx, {
+                type: 'bar',
+                data: {
+                    labels: initialMonths,
+                    datasets: [
+                        {
+                            label: 'Sales (₹)',
+                            data: initialSales,
+                            backgroundColor: 'rgba(255, 99, 132, 0.7)',
+                            borderColor: 'rgba(255, 99, 132, 1)',
+                            borderWidth: 1
+                        },
+                        {
+                            label: 'Orders',
+                            data: initialOrders,
+                            backgroundColor: 'rgba(54, 162, 235, 0.7)',
+                            borderColor: 'rgba(54, 162, 235, 1)',
+                            borderWidth: 1,
+                            type: 'line',
+                            yAxisID: 'y1'
+                        }
+                    ]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    scales: {
+                        y: {
+                            beginAtZero: true,
+                            title: {
+                                display: true,
+                                text: 'Sales (₹)'
+                            }
+                        },
+                        y1: {
+                            beginAtZero: true,
+                            position: 'right',
+                            grid: {
+                                drawOnChartArea: false
+                            },
+                            title: {
+                                display: true,
+                                text: 'Order Count'
+                            }
+                        }
+                    },
+                    plugins: {
+                        title: {
+                            display: true,
+                            text: 'Monthly Sales Performance',
+                            font: {
+                                size: 16
+                            }
+                        },
+                        tooltip: {
+                            mode: 'index',
+                            intersect: false
+                        }
+                    }
+                }
+            });
+            
+            // Fetch real-time data from API and update chart
+            fetch('/api/Order/monthly-sales')
+                .then(response => {
+                    if (!response.ok) {
+                        throw new Error('Network response was not ok');
+                    }
+                    return response.json();
+                })
+                .then(data => {
+                    if (data && data.length > 0) {
+                        // Update chart with API data
+                        monthlySalesChart.data.labels = data.map(item => item.month);
+                        monthlySalesChart.data.datasets[0].data = data.map(item => item.sales);
+                        monthlySalesChart.data.datasets[1].data = data.map(item => item.orderCount);
+                        monthlySalesChart.update();
+                    }
+                })
+                .catch(error => {
+                    console.error('Error fetching monthly sales data:', error);
+                    // Keep using the initial data from the model
+                });
+            
+            // Product Categories Chart
+            const categoryCtx = document.getElementById('categoryChart').getContext('2d');
+            const categoryChart = new Chart(categoryCtx, {
+                type: 'doughnut',
+                data: {
+                    labels: @Html.Raw(Json.Serialize(Model.ProductsByCategory.Select(c => c.CategoryName).ToArray())),
+                    datasets: [{
+                        data: @Html.Raw(Json.Serialize(Model.ProductsByCategory.Select(c => c.ProductCount).ToArray())),
+                        backgroundColor: [
+                            'rgba(255, 99, 132, 0.7)',
+                            'rgba(54, 162, 235, 0.7)',
+                            'rgba(255, 206, 86, 0.7)',
+                            'rgba(75, 192, 192, 0.7)',
+                            'rgba(153, 102, 255, 0.7)',
+                            'rgba(255, 159, 64, 0.7)'
+                        ],
+                        borderColor: [
+                            'rgba(255, 99, 132, 1)',
+                            'rgba(54, 162, 235, 1)',
+                            'rgba(255, 206, 86, 1)',
+                            'rgba(75, 192, 192, 1)',
+                            'rgba(153, 102, 255, 1)',
+                            'rgba(255, 159, 64, 1)'
+                        ],
+                        borderWidth: 1
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: {
+                            position: 'right'
+                        },
+                        title: {
+                            display: true,
+                            text: 'Product Distribution by Category',
+                            font: {
+                                size: 16
+                            }
+                        }
+                    }
+                }
+            });
+            
+            // Fetch real-time category data from API and update chart
+            fetch('/api/Category/products/count')
+                .then(response => {
+                    if (!response.ok) {
+                        throw new Error('Network response was not ok');
+                    }
+                    return response.json();
+                })
+                .then(data => {
+                    if (data && data.length > 0) {
+                        // Update chart with API data
+                        categoryChart.data.labels = data.map(item => item.categoryName);
+                        categoryChart.data.datasets[0].data = data.map(item => item.productCount);
+                        
+                        // Ensure we have enough colors
+                        const backgroundColors = categoryChart.data.datasets[0].backgroundColor;
+                        const borderColors = categoryChart.data.datasets[0].borderColor;
+                        
+                        while (backgroundColors.length < data.length) {
+                            // Generate additional colors if needed
+                            const r = Math.floor(Math.random() * 255);
+                            const g = Math.floor(Math.random() * 255);
+                            const b = Math.floor(Math.random() * 255);
+                            backgroundColors.push(`rgba(${r}, ${g}, ${b}, 0.7)`);
+                            borderColors.push(`rgba(${r}, ${g}, ${b}, 1)`);
+                        }
+                        
+                        categoryChart.update();
+                    }
+                })
+                .catch(error => {
+                    console.error('Error fetching category data:', error);
+                    // Keep using the initial data from the model
+                });
+            
+            // User Activity Chart
+            const userActivityCtx = document.getElementById('userActivityChart').getContext('2d');
+            // Get initial data from the model
+            const initialDays = @Html.Raw(Json.Serialize(Model.UserActivity.Select(u => u.Day).ToArray()));
+            const initialNewUsers = @Html.Raw(Json.Serialize(Model.UserActivity.Select(u => u.NewUsers).ToArray()));
+            const initialActiveUsers = @Html.Raw(Json.Serialize(Model.UserActivity.Select(u => u.ActiveUsers).ToArray()));
+            
+            // Create the chart with initial data
+            const userActivityChart = new Chart(userActivityCtx, {
+                type: 'line',
+                data: {
+                    labels: initialDays,
+                    datasets: [
+                        {
+                            label: 'New Users',
+                            data: initialNewUsers,
+                            backgroundColor: 'rgba(75, 192, 192, 0.2)',
+                            borderColor: 'rgba(75, 192, 192, 1)',
+                            borderWidth: 2,
+                            tension: 0.3,
+                            fill: true
+                        },
+                        {
+                            label: 'Active Users',
+                            data: initialActiveUsers,
+                            backgroundColor: 'rgba(153, 102, 255, 0.2)',
+                            borderColor: 'rgba(153, 102, 255, 1)',
+                            borderWidth: 2,
+                            tension: 0.3,
+                            fill: true
+                        }
+                    ]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    scales: {
+                        y: {
+                            beginAtZero: true,
+                            title: {
+                                display: true,
+                                text: 'User Count'
+                            }
+                        }
+                    },
+                    plugins: {
+                        title: {
+                            display: true,
+                            text: 'User Activity Trends',
+                            font: {
+                                size: 16
+                            }
+                        },
+                        tooltip: {
+                            mode: 'index',
+                            intersect: false
+                        }
+                    }
+                }
+            });
+            
+            // Fetch real-time user activity data from API and update chart
+            fetch('/api/User/activity')
+                .then(response => {
+                    if (!response.ok) {
+                        throw new Error('Network response was not ok');
+                    }
+                    return response.json();
+                })
+                .then(data => {
+                    if (data && data.length > 0) {
+                        // Update chart with API data
+                        userActivityChart.data.labels = data.map(item => item.day);
+                        userActivityChart.data.datasets[0].data = data.map(item => item.newUsers);
+                        userActivityChart.data.datasets[1].data = data.map(item => item.activeUsers);
+                        userActivityChart.update();
+                    }
+                })
+                .catch(error => {
+                    console.error('Error fetching user activity data:', error);
+                    // Keep using the initial data from the model
+                });
+        }
+    </script>
+}

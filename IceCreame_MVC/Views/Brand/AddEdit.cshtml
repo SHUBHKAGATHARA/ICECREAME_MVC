@@ -1,0 +1,46 @@
+@model IceCreame_MVC.Models.BrandModel
+@* Ensure we're using a single BrandModel, not a List<BrandModel> *@
+
+@{
+    ViewData["Title"] = Model.BrandId > 0 ? "Edit Brand" : "Add Brand";
+    var isEdit = Model.BrandId > 0;
+}
+
+<div class="container mt-5">
+    <div class="card shadow-lg border-0 rounded-3">
+        <div class="card-header bg-primary text-white">
+            <h4 class="mb-0">
+                <i class="bi bi-stars"></i> @(isEdit ? "Edit Brand" : "Add Brand")
+            </h4>
+        </div>
+        <div class="card-body">
+            <form asp-action="AddEdit" method="post">
+                @if (isEdit)
+                {
+                    <input type="hidden" asp-for="BrandId" />
+                }
+
+                <div class="mb-3">
+                    <label asp-for="BrandName" class="form-label">Brand Name</label>
+                    <input asp-for="BrandName" class="form-control" />
+                    <span asp-validation-for="BrandName" class="text-danger"></span>
+                </div>
+
+                <div class="mb-3">
+                    <label asp-for="Description" class="form-label">Description</label>
+                    <textarea asp-for="Description" class="form-control" rows="4"></textarea>
+                    <span asp-validation-for="Description" class="text-danger"></span>
+                </div>
+
+                <div class="d-flex justify-content-between">
+                    <a asp-action="Index" class="btn btn-secondary"><i class="bi bi-arrow-left"></i> Back</a>
+                    <button type="submit" class="btn btn-primary"><i class="bi bi-save"></i> @(isEdit ? "Update" : "Save")</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

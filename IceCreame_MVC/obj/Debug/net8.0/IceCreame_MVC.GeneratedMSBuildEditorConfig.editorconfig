@@ -1,0 +1,177 @@
+is_global = true
+build_property.TargetFramework = net8.0
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = IceCreame_MVC
+build_property.RootNamespace = IceCreame_MVC
+build_property.ProjectDir = C:\Users\kagat\OneDrive\Desktop\SEM 5\.NET Project\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 8.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = C:\Users\kagat\OneDrive\Desktop\SEM 5\.NET Project\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 8.0
+build_property.EnableCodeStyleSeverity = 
+
+[C:/Users/kagat/OneDrive/Desktop/SEM 5/.NET Project/IceCreame_MVC/IceCreame_MVC/IceCreame_MVC/IceCreame_MVC/Views/Brand/AddEdit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQnJhbmRcQWRkRWRpdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/kagat/OneDrive/Desktop/SEM 5/.NET Project/IceCreame_MVC/IceCreame_MVC/IceCreame_MVC/IceCreame_MVC/Views/Brand/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQnJhbmRcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/kagat/OneDrive/Desktop/SEM 5/.NET Project/IceCreame_MVC/IceCreame_MVC/IceCreame_MVC/IceCreame_MVC/Views/Brand/_BrandContent.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQnJhbmRcX0JyYW5kQ29udGVudC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/kagat/OneDrive/Desktop/SEM 5/.NET Project/IceCreame_MVC/IceCreame_MVC/IceCreame_MVC/IceCreame_MVC/Views/Brand/_BrandList.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQnJhbmRcX0JyYW5kTGlzdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/kagat/OneDrive/Desktop/SEM 5/.NET Project/IceCreame_MVC/IceCreame_MVC/IceCreame_MVC/IceCreame_MVC/Views/Cart/AddEdit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2FydFxBZGRFZGl0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/kagat/OneDrive/Desktop/SEM 5/.NET Project/IceCreame_MVC/IceCreame_MVC/IceCreame_MVC/IceCreame_MVC/Views/Cart/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2FydFxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/kagat/OneDrive/Desktop/SEM 5/.NET Project/IceCreame_MVC/IceCreame_MVC/IceCreame_MVC/IceCreame_MVC/Views/Cart/OrderFromCart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2FydFxPcmRlckZyb21DYXJ0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/kagat/OneDrive/Desktop/SEM 5/.NET Project/IceCreame_MVC/IceCreame_MVC/IceCreame_MVC/IceCreame_MVC/Views/Category/AddEdit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2F0ZWdvcnlcQWRkRWRpdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/kagat/OneDrive/Desktop/SEM 5/.NET Project/IceCreame_MVC/IceCreame_MVC/IceCreame_MVC/IceCreame_MVC/Views/Category/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2F0ZWdvcnlcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/kagat/OneDrive/Desktop/SEM 5/.NET Project/IceCreame_MVC/IceCreame_MVC/IceCreame_MVC/IceCreame_MVC/Views/ContactMessage/AddEdit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ29udGFjdE1lc3NhZ2VcQWRkRWRpdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/kagat/OneDrive/Desktop/SEM 5/.NET Project/IceCreame_MVC/IceCreame_MVC/IceCreame_MVC/IceCreame_MVC/Views/ContactMessage/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ29udGFjdE1lc3NhZ2VcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/kagat/OneDrive/Desktop/SEM 5/.NET Project/IceCreame_MVC/IceCreame_MVC/IceCreame_MVC/IceCreame_MVC/Views/Home/AccessDenied.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxBY2Nlc3NEZW5pZWQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/kagat/OneDrive/Desktop/SEM 5/.NET Project/IceCreame_MVC/IceCreame_MVC/IceCreame_MVC/IceCreame_MVC/Views/Home/Dashboard.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxEYXNoYm9hcmQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/kagat/OneDrive/Desktop/SEM 5/.NET Project/IceCreame_MVC/IceCreame_MVC/IceCreame_MVC/IceCreame_MVC/Views/Home/EnhancedDashboard.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxFbmhhbmNlZERhc2hib2FyZC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/kagat/OneDrive/Desktop/SEM 5/.NET Project/IceCreame_MVC/IceCreame_MVC/IceCreame_MVC/IceCreame_MVC/Views/Home/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/kagat/OneDrive/Desktop/SEM 5/.NET Project/IceCreame_MVC/IceCreame_MVC/IceCreame_MVC/IceCreame_MVC/Views/Home/Privacy.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxQcml2YWN5LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/kagat/OneDrive/Desktop/SEM 5/.NET Project/IceCreame_MVC/IceCreame_MVC/IceCreame_MVC/IceCreame_MVC/Views/Home/ProfileSetting.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxQcm9maWxlU2V0dGluZy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/kagat/OneDrive/Desktop/SEM 5/.NET Project/IceCreame_MVC/IceCreame_MVC/IceCreame_MVC/IceCreame_MVC/Views/Home/TestApiResponse.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxUZXN0QXBpUmVzcG9uc2UuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/kagat/OneDrive/Desktop/SEM 5/.NET Project/IceCreame_MVC/IceCreame_MVC/IceCreame_MVC/IceCreame_MVC/Views/Home/TestSession.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxUZXN0U2Vzc2lvbi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/kagat/OneDrive/Desktop/SEM 5/.NET Project/IceCreame_MVC/IceCreame_MVC/IceCreame_MVC/IceCreame_MVC/Views/Login/Login.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTG9naW5cTG9naW4uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/kagat/OneDrive/Desktop/SEM 5/.NET Project/IceCreame_MVC/IceCreame_MVC/IceCreame_MVC/IceCreame_MVC/Views/Login/Logout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTG9naW5cTG9nb3V0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/kagat/OneDrive/Desktop/SEM 5/.NET Project/IceCreame_MVC/IceCreame_MVC/IceCreame_MVC/IceCreame_MVC/Views/Order/AddEdit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcT3JkZXJcQWRkRWRpdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/kagat/OneDrive/Desktop/SEM 5/.NET Project/IceCreame_MVC/IceCreame_MVC/IceCreame_MVC/IceCreame_MVC/Views/Order/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcT3JkZXJcRGV0YWlscy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/kagat/OneDrive/Desktop/SEM 5/.NET Project/IceCreame_MVC/IceCreame_MVC/IceCreame_MVC/IceCreame_MVC/Views/Order/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcT3JkZXJcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/kagat/OneDrive/Desktop/SEM 5/.NET Project/IceCreame_MVC/IceCreame_MVC/IceCreame_MVC/IceCreame_MVC/Views/Order/OrderFromCart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcT3JkZXJcT3JkZXJGcm9tQ2FydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/kagat/OneDrive/Desktop/SEM 5/.NET Project/IceCreame_MVC/IceCreame_MVC/IceCreame_MVC/IceCreame_MVC/Views/Product/AddEdit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJvZHVjdFxBZGRFZGl0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/kagat/OneDrive/Desktop/SEM 5/.NET Project/IceCreame_MVC/IceCreame_MVC/IceCreame_MVC/IceCreame_MVC/Views/Product/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJvZHVjdFxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/kagat/OneDrive/Desktop/SEM 5/.NET Project/IceCreame_MVC/IceCreame_MVC/IceCreame_MVC/IceCreame_MVC/Views/Product/_ProductContent.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJvZHVjdFxfUHJvZHVjdENvbnRlbnQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/kagat/OneDrive/Desktop/SEM 5/.NET Project/IceCreame_MVC/IceCreame_MVC/IceCreame_MVC/IceCreame_MVC/Views/Product/_ProductList.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJvZHVjdFxfUHJvZHVjdExpc3QuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/kagat/OneDrive/Desktop/SEM 5/.NET Project/IceCreame_MVC/IceCreame_MVC/IceCreame_MVC/IceCreame_MVC/Views/Shared/Error.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXEVycm9yLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/kagat/OneDrive/Desktop/SEM 5/.NET Project/IceCreame_MVC/IceCreame_MVC/IceCreame_MVC/IceCreame_MVC/Views/Shared/_LoginLayout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9Mb2dpbkxheW91dC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/kagat/OneDrive/Desktop/SEM 5/.NET Project/IceCreame_MVC/IceCreame_MVC/IceCreame_MVC/IceCreame_MVC/Views/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/kagat/OneDrive/Desktop/SEM 5/.NET Project/IceCreame_MVC/IceCreame_MVC/IceCreame_MVC/IceCreame_MVC/Views/User/AddEdit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVXNlclxBZGRFZGl0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/kagat/OneDrive/Desktop/SEM 5/.NET Project/IceCreame_MVC/IceCreame_MVC/IceCreame_MVC/IceCreame_MVC/Views/User/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVXNlclxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/kagat/OneDrive/Desktop/SEM 5/.NET Project/IceCreame_MVC/IceCreame_MVC/IceCreame_MVC/IceCreame_MVC/Views/WishList/AddFromCart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcV2lzaExpc3RcQWRkRnJvbUNhcnQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/kagat/OneDrive/Desktop/SEM 5/.NET Project/IceCreame_MVC/IceCreame_MVC/IceCreame_MVC/IceCreame_MVC/Views/WishList/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcV2lzaExpc3RcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/kagat/OneDrive/Desktop/SEM 5/.NET Project/IceCreame_MVC/IceCreame_MVC/IceCreame_MVC/IceCreame_MVC/Views/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/kagat/OneDrive/Desktop/SEM 5/.NET Project/IceCreame_MVC/IceCreame_MVC/IceCreame_MVC/IceCreame_MVC/Views/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/kagat/OneDrive/Desktop/SEM 5/.NET Project/IceCreame_MVC/IceCreame_MVC/IceCreame_MVC/IceCreame_MVC/Views/Shared/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9MYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = b-rc7llcliqm

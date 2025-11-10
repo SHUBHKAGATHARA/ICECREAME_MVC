@@ -1,0 +1,54 @@
+@model IceCreame_MVC.Models.CartModel  
+@inject IHttpContextAccessor HttpContextAccessor
+@{  
+    ViewData["Title"] = Model.CartId == 0 ? "Add Cart" : "Edit Cart";  
+    var products = ViewBag.Products as List<IceCreame_MVC.Models.ProductModel> ?? new List<IceCreame_MVC.Models.ProductModel>();  
+}  
+
+<div class="container mt-5">  
+    <div class="card p-4 shadow-sm">  
+        <h3 class="text-primary mb-4">  
+            @(Model.CartId == 0 ? "➕ Add New Cart" : "✏️ Edit Cart")  
+        </h3>  
+
+        <form asp-action="AddEdit" method="post">  
+            @Html.HiddenFor(x => x.CartId)  
+            @Html.HiddenFor(x => x.UserId)
+            @Html.HiddenFor(x => x.ProductName)
+            @Html.HiddenFor(x => x.CreatedAt)
+
+            <div class="mb-3">  
+                <label class="form-label">👤 User</label>
+                <input type="text" class="form-control" value="@Model.UserName" readonly />
+            </div>  
+
+            <div class="mb-3">  
+                <label class="form-label">🍦 Product</label>  
+                <select class="form-select" asp-for="ProductId" required>  
+                    <option value="">-- Select Product --</option>  
+                    @foreach (var p in products)  
+                    {  
+                        <option value="@p.ProductId" selected="@(Model.ProductId.HasValue && p.ProductId == Model.ProductId.Value)">  
+                            @p.ProductName  
+                        </option>  
+                    }  
+                </select>  
+            </div>  
+
+            <div class="mb-3">  
+                <label class="form-label">📝 Cart Item Name</label>  
+                <input type="text" class="form-control" asp-for="CartItemName" placeholder="Enter custom name or leave blank to use product name" />  
+            </div>
+
+            <div class="mb-3">  
+                <label class="form-label">📦 Quantity</label>  
+                <input type="number" class="form-control" asp-for="Quantity" required />  
+            </div>
+
+            <div class="d-flex justify-content-between">  
+                <button type="submit" class="btn btn-success">💾 Save</button>  
+                <a asp-action="Index" class="btn btn-secondary">🔙 Back</a>  
+            </div>  
+        </form>  
+    </div>  
+</div>

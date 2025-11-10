@@ -1,0 +1,709 @@
+@model List<IceCreame_MVC.Models.BrandModel>
+
+@using Microsoft.AspNetCore.Http
+@inject IHttpContextAccessor HttpContextAccessor
+@{
+    ViewData["Title"] = "Brands";
+    var userRole = HttpContextAccessor.HttpContext?.Session.GetString("UserRole");
+
+    // Pagination variables
+    var currentPage = ViewBag.CurrentPage ?? 1;
+    var totalPages = ViewBag.TotalPages ?? 1;
+    var pageSize = ViewBag.PageSize ?? 5;
+    var totalCount = ViewBag.TotalCount ?? 0;
+    var searchQuery = ViewBag.SearchQuery ?? "";
+}
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet" />
+
+<style>
+    :root {
+        /* App gradient & palette */
+        --brand-primary: #6f42c1; /* purple */
+        --brand-secondary: #0d6efd; /* bootstrap primary */
+        --app-grad: linear-gradient(135deg, #6f42c1 0%, #0d6efd 100%);
+        --card-grad: linear-gradient(180deg, #ffffff 0%, #fbfbff 100%);
+        --muted: #6c757d;
+        /* Card color rings (cycled) */
+        --c0: #7c3aed;
+        --c0b: #e9d5ff;
+        --c1: #0ea5e9;
+        --c1b: #cffafe;
+        --c2: #10b981;
+        --c2b: #d1fae5;
+        --c3: #f59e0b;
+        --c3b: #fef3c7;
+        --c4: #ef4444;
+        --c4b: #fee2e2;
+        --c5: #14b8a6;
+        --c5b: #ccfbf1;
+        --c6: #8b5cf6;
+        --c6b: #ede9fe;
+        --c7: #ec4899;
+        --c7b: #fce7f3;
+    }
+
+    body {
+        background: radial-gradient(1200px 800px at 10% -10%, rgba(111,66,193,.08), transparent), radial-gradient(900px 600px at 110% 10%, rgba(13,110,253,.08), transparent), #f7f8fb;
+    }
+
+    /* ====== Header with animated logo ====== */
+    .page-header {
+        background: var(--app-grad);
+        color: #fff;
+        border-radius: 1rem;
+        padding: 1.25rem 1.25rem 1rem 1.25rem;
+        box-shadow: 0 10px 30px rgba(13,110,253,.25);
+        position: relative;
+        overflow: hidden;
+    }
+
+        .page-header::after {
+            content: "";
+            position: absolute;
+            inset: -20%;
+            background: radial-gradient(400px 400px at 80% -10%, rgba(255,255,255,.15), transparent 60%), radial-gradient(300px 300px at -10% 120%, rgba(255,255,255,.12), transparent 60%);
+            filter: blur(8px);
+            pointer-events: none;
+        }
+
+    .logo-ice {
+        width: 46px;
+        height: 46px;
+        flex: 0 0 46px;
+        margin-right: .75rem;
+        filter: drop-shadow(0 4px 8px rgba(0,0,0,.2));
+        transform-origin: center 90%;
+        animation: floatY 3.2s ease-in-out infinite;
+    }
+
+        .logo-ice:hover {
+            animation: spinWobble .8s ease both;
+        }
+    @@keyframes floatY {
+        0%,100%
+
+    {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-4px);
+    }
+
+    }
+    @@keyframes spinWobble {
+        0%
+
+    {
+        transform: rotate(0deg) scale(1);
+    }
+
+    50% {
+        transform: rotate(-12deg) scale(1.03);
+    }
+
+    100% {
+        transform: rotate(0deg) scale(1);
+    }
+
+    }
+
+    .brand-header {
+        border-bottom: 0;
+        margin: 0;
+        padding: 0;
+        line-height: 1.2;
+    }
+
+    /* ====== Controls card ====== */
+    .controls-card {
+        background: linear-gradient(180deg, rgba(255,255,255, .65), rgba(255,255,255, .85));
+        backdrop-filter: saturate(1.1) blur(6px);
+        border: 1px solid rgba(13,110,253,.12);
+        border-radius: 1rem;
+        box-shadow: 0 10px 24px rgba(16,24,40,.06);
+    }
+
+    .search-wrapper .form-control {
+        padding-left: 2.5rem;
+        padding-right: 2rem; /* space for clear button */
+        border-radius: .75rem;
+        border-color: rgba(13,110,253,.25);
+    }
+
+    .search-wrapper .search-icon {
+        position: absolute;
+        top: 50%;
+        left: 0.8rem;
+        transform: translateY(-50%);
+        color: var(--muted);
+    }
+
+    .search-wrapper .clear-search {
+        position: absolute;
+        right: .5rem;
+        top: 50%;
+        transform: translateY(-50%);
+        border: 0;
+        background: transparent;
+        font-size: 1.1rem;
+        line-height: 1;
+        opacity: .7;
+        display: none;
+    }
+
+        .search-wrapper .clear-search:hover {
+            opacity: 1;
+        }
+
+    /* ====== Brand cards ====== */
+    .brand-card-wrapper {
+        will-change: transform, opacity;
+    }
+
+    .brand-card {
+        border: 0;
+        border-radius: 1rem;
+        background: var(--card-grad);
+        box-shadow: 0 6px 20px rgba(16,24,40,.06);
+        transition: transform .2s ease, box-shadow .2s ease, background .3s ease;
+        border-top: 6px solid var(--ring, var(--c0));
+        position: relative;
+        overflow: hidden;
+    }
+
+        .brand-card::after {
+            content: "";
+            position: absolute;
+            inset: auto -30% -30% auto;
+            right: -30%;
+            width: 120px;
+            height: 120px;
+            background: radial-gradient(closest-side, var(--ring, var(--c0)) 0%, transparent 70%);
+            opacity: .09;
+            transform: rotate(25deg);
+            pointer-events: none;
+        }
+
+        .brand-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 12px 28px rgba(13,110,253,.18);
+        }
+
+    .brand-avatar {
+        width: 56px;
+        height: 56px;
+        border-radius: 14px;
+        color: white;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.35rem;
+        font-weight: 600;
+        background: linear-gradient(135deg, var(--ring, var(--c0)) 0%, var(--ringSoft, var(--c0b)) 100%);
+        position: relative;
+        isolation: isolate;
+        box-shadow: inset 0 0 0 2px rgba(255,255,255,.35), 0 6px 14px rgba(16,24,40,.12);
+        animation: avatarPulse 2.4s ease-in-out infinite;
+    }
+    @@keyframes avatarPulse {
+        0%,100%
+
+    {
+        transform: translateZ(0) scale(1);
+        filter: saturate(1);
+    }
+
+    50% {
+        transform: scale(1.03);
+        filter: saturate(1.05);
+    }
+
+    }
+
+    .brand-meta .badge {
+        background: rgba(13,110,253,.1);
+        color: #0b5ed7;
+        border: 1px solid rgba(13,110,253,.15);
+    }
+
+    /* Reveal animation on load / ajax */
+    .reveal-up {
+        opacity: 0;
+        transform: translateY(14px) scale(0.98);
+    }
+
+    .reveal-in {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+        transition: transform 480ms cubic-bezier(.2,.8,.2,1), opacity 420ms ease;
+        transition-delay: calc(var(--stagger, 0) * 22ms);
+    }
+
+    /* Buttons micro motion */
+    .btn, .brand-card {
+        transition: transform .18s ease, box-shadow .18s ease;
+    }
+
+        .btn:hover {
+            transform: translateY(-1px);
+        }
+
+    /* List View Styles */
+    #brandCards.list-view .brand-card-wrapper {
+        margin-bottom: 0.75rem;
+        width: 100%;
+    }
+
+    #brandCards.list-view .brand-card {
+        flex-direction: row;
+        border-top: 0;
+        border-left: 6px solid var(--ring, var(--c0));
+    }
+
+    #brandCards.list-view .card-body {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 1rem;
+    }
+
+    #brandCards.list-view .brand-info {
+        width: 30%;
+        padding-right: 1rem;
+    }
+
+    #brandCards.list-view .card-text {
+        width: 50%;
+        margin-bottom: 0;
+        padding: 0 1rem;
+    }
+
+    #brandCards.list-view .brand-actions {
+        width: 20%;
+        justify-content: flex-end;
+    }
+
+    .copy-btn {
+        cursor: pointer;
+    }
+
+    /* Loading overlay */
+    .loading-overlay {
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(180deg, rgba(255,255,255,.9), rgba(255,255,255,.95));
+        display: grid;
+        place-items: center;
+        z-index: 1000;
+    }
+
+        .loading-overlay .shimmer {
+            width: 100%;
+            max-width: 520px;
+            height: 82px;
+            border-radius: 1rem;
+            background: linear-gradient(90deg, #f1f3f5 0%, #f8f9fa 40%, #f1f3f5 80%);
+            background-size: 200% 100%;
+            animation: shimmer 1.25s linear infinite;
+            box-shadow: 0 12px 30px rgba(16,24,40,.06);
+        }
+    @@keyframes shimmer {
+        0%
+
+    {
+        background-position: 200% 0;
+    }
+
+    100% {
+        background-position: -200% 0;
+    }
+
+    }
+</style>
+
+<div class="container py-4">
+    <!-- Header Card -->
+    <div class="page-header mb-4">
+        <div class="d-flex justify-content-between align-items-center flex-wrap gap-3">
+            <div class="d-flex align-items-center">
+                <!-- Animated Ice Cream SVG -->
+                <svg class="logo-ice" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <defs>
+                        <linearGradient id="scoop" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" stop-color="#ffd1dc" />
+                            <stop offset="100%" stop-color="#ff8fb8" />
+                        </linearGradient>
+                        <linearGradient id="cone" x1="0%" y1="0%" x2="0%" y2="100%">
+                            <stop offset="0%" stop-color="#f7c98b" />
+                            <stop offset="100%" stop-color="#e6a455" />
+                        </linearGradient>
+                    </defs>
+                    <circle cx="32" cy="20" r="12" fill="url(#scoop)" />
+                    <path d="M20 28 L44 28 L32 58 Z" fill="url(#cone)" />
+                    <circle cx="27" cy="16" r="2" fill="#fff" opacity=".7" />
+                    <circle cx="38" cy="18" r="1.6" fill="#fff" opacity=".6" />
+                </svg>
+
+                <div>
+                    <h1 class="brand-header mb-1">Brands</h1>
+                    @{
+                        var start = (int)totalCount == 0 ? 0 : ((int)currentPage - 1) * (int)pageSize + 1;
+                        var end = Math.Min((int)totalCount, ((int)currentPage) * (int)pageSize);
+                    }
+                    <div class="d-flex flex-wrap align-items-center gap-2">
+                        <span class="badge bg-light text-dark border">
+                            Showing @start–@end of @totalCount
+                        </span>
+                        <span class="badge bg-white text-dark border">
+                            Updated @DateTime.Now.ToString("MMM d, yyyy HH:mm")
+                        </span>
+                    </div>
+                </div>
+            </div>
+
+            @if (userRole == "Admin" || userRole == "Shopkeeper")
+            {
+                <a asp-action="AddEdit" class="btn btn-light text-primary border">
+                    <i class="bi bi-plus-lg me-1"></i> Add Brand
+                </a>
+            }
+        </div>
+    </div>
+
+    <!-- Controls -->
+    <div class="row mb-4">
+        <div class="col-12">
+            <div class="card controls-card">
+                <div class="card-body">
+                    <div class="row align-items-center g-3">
+                        <div class="col-md-6">
+                            <div class="search-wrapper position-relative">
+                                <i class="bi bi-search search-icon"></i>
+                                <input type="text" id="searchInput" class="form-control" placeholder="Search brands..." value="@searchQuery" />
+                                <button type="button" id="clearSearch" class="clear-search" title="Clear search">
+                                    <i class="bi bi-x-circle"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="col-md-3">
+                            <select id="sortSelect" class="form-select">
+                                <option value="name-asc">Name (A-Z)</option>
+                                <option value="name-desc">Name (Z-A)</option>
+                            </select>
+                        </div>
+                        <div class="col-md-3 d-flex justify-content-md-end">
+                            <div class="btn-group" role="group">
+                                <button type="button" id="btn-grid-view" class="btn btn-outline-primary active" title="Grid View">
+                                    <i class="bi bi-grid-3x3-gap-fill"></i>
+                                </button>
+                                <button type="button" id="btn-list-view" class="btn btn-outline-primary" title="List View">
+                                    <i class="bi bi-list-ul"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Tiny info row -->
+                    <div class="mt-3 d-flex flex-wrap align-items-center gap-2">
+                        @if (!string.IsNullOrWhiteSpace(searchQuery))
+                        {
+                            <span class="badge bg-primary-subtle text-primary border">
+                                Search: "@searchQuery"
+                            </span>
+                        }
+                        <span class="badge bg-secondary-subtle text-secondary border d-none" id="currentSortBadge">
+                            Sort: Name (A–Z)
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Content -->
+    <div class="row">
+        <div class="col-12">
+            <div id="brandContainer" class="position-relative">
+                @await Html.PartialAsync("_BrandContent", Model)
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Delete Confirmation Modal -->
+<div class="modal fade" id="deleteConfirmModal" tabindex="-1" aria-labelledby="deleteConfirmModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="deleteConfirmModalLabel">Confirm Delete</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                Are you sure you want to delete <strong id="brandNameToDelete"></strong>? This action cannot be undone.
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button>
+                <a href="#" id="confirmDeleteButton" class="btn btn-danger">Delete</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const tooltipTriggerList = document.querySelectorAll('[data-bs-toggle="tooltip"], [title]');
+            [...tooltipTriggerList].forEach(el => new bootstrap.Tooltip(el));
+
+            const searchInput = document.getElementById("searchInput");
+            const sortSelect = document.getElementById("sortSelect");
+            const brandContainer = document.getElementById('brandContainer');
+            const btnGridView = document.getElementById('btn-grid-view');
+            const btnListView = document.getElementById('btn-list-view');
+            const sortBadge = document.getElementById('currentSortBadge');
+            let brandCardsContainer = document.getElementById("brandCards");
+
+            // Color palette to cycle through for cards
+            const rings = [
+                {ring:'var(--c0)', soft:'var(--c0b)'},
+                {ring:'var(--c1)', soft:'var(--c1b)'},
+                {ring:'var(--c2)', soft:'var(--c2b)'},
+                {ring:'var(--c3)', soft:'var(--c3b)'},
+                {ring:'var(--c4)', soft:'var(--c4b)'},
+                {ring:'var(--c5)', soft:'var(--c5b)'},
+                {ring:'var(--c6)', soft:'var(--c6b)'},
+                {ring:'var(--c7)', soft:'var(--c7b)'},
+            ];
+
+            // ====== Delete Modal ======
+            const deleteModal = document.getElementById('deleteConfirmModal');
+            if (deleteModal) {
+                deleteModal.addEventListener('show.bs.modal', function (event) {
+                    const button = event.relatedTarget;
+                    const brandName = button.getAttribute('data-brand-name');
+                    const deleteUrl = button.getAttribute('data-delete-url');
+                    deleteModal.querySelector('#brandNameToDelete').textContent = brandName;
+                    deleteModal.querySelector('#confirmDeleteButton').setAttribute('href', deleteUrl);
+                });
+            }
+
+            // ====== View Toggle ======
+            const setView = (view) => {
+                brandCardsContainer = document.getElementById("brandCards");
+                if (!brandCardsContainer) return;
+
+                if (view === 'list') {
+                    brandCardsContainer.classList.add('list-view');
+                    brandCardsContainer.classList.remove('row', 'row-cols-1', 'row-cols-md-2', 'row-cols-lg-3', 'row-cols-xl-4', 'g-4');
+                    btnListView.classList.add('active');
+                    btnGridView.classList.remove('active');
+                } else {
+                    brandCardsContainer.classList.remove('list-view');
+                    brandCardsContainer.classList.add('row', 'row-cols-1', 'row-cols-md-2', 'row-cols-lg-3', 'row-cols-xl-4', 'g-4');
+                    btnGridView.classList.add('active');
+                    btnListView.classList.remove('active');
+                }
+                localStorage.setItem('brandView', view);
+                // Re-apply animated reveal after layout change
+                applyReveal();
+            };
+
+            if (btnGridView && btnListView) {
+                btnGridView.addEventListener('click', () => setView('grid'));
+                btnListView.addEventListener('click', () => setView('list'));
+            }
+
+            // ====== Copy Buttons ======
+            function initializeCopyButtons() {
+                const copyButtons = document.querySelectorAll('.copy-btn');
+                copyButtons.forEach(btn => {
+                    const originalIcon = btn.className;
+                    const originalTitle = btn.getAttribute('title');
+                    const tooltipInstance = bootstrap.Tooltip.getInstance(btn) || new bootstrap.Tooltip(btn);
+
+                    btn.addEventListener('click', () => {
+                        const textToCopy = btn.getAttribute('data-copy-text');
+                        navigator.clipboard.writeText(textToCopy).then(() => {
+                            btn.className = 'bi bi-check-lg text-success';
+                            btn.setAttribute('title', 'Copied!');
+                            if (tooltipInstance) {
+                                tooltipInstance.setContent({ '.tooltip-inner': 'Copied!' });
+                                tooltipInstance.show();
+                            }
+                            setTimeout(() => {
+                                btn.className = originalIcon;
+                                btn.setAttribute('title', originalTitle);
+                                if (tooltipInstance) {
+                                    tooltipInstance.setContent({ '.tooltip-inner': originalTitle });
+                                    tooltipInstance.hide();
+                                }
+                            }, 1800);
+                        });
+                    });
+                });
+            }
+
+            // ====== Pagination Links ======
+            function initializePaginationLinks() {
+                const paginationLinks = document.querySelectorAll('.pagination-link');
+                paginationLinks.forEach(link => {
+                    link.addEventListener('click', function(e) {
+                        e.preventDefault();
+                        const page = this.getAttribute('data-page');
+                        const q = searchInput ? searchInput.value : '';
+                        const s = sortSelect ? sortSelect.value : 'name-asc';
+                        loadBrands(q, page, s);
+                    });
+                });
+            }
+
+            // ====== Assign pretty colors to cards & avatars ======
+            function applyBrandColors() {
+                brandCardsContainer = document.getElementById("brandCards");
+                if (!brandCardsContainer) return;
+
+                const items = brandCardsContainer.querySelectorAll('.brand-card');
+                items.forEach((card, i) => {
+                    const palette = rings[i % rings.length];
+                    card.style.setProperty('--ring', palette.ring);
+                    card.style.setProperty('--ringSoft', palette.soft);
+                });
+            }
+
+            // ====== Animated reveal for cards ======
+            function applyReveal() {
+                brandCardsContainer = document.getElementById("brandCards");
+                if (!brandCardsContainer) return;
+
+                const wrappers = brandCardsContainer.querySelectorAll('.brand-card-wrapper');
+                wrappers.forEach((el, i) => {
+                    el.classList.add('reveal-up');
+                    el.classList.remove('reveal-in');
+                    el.style.setProperty('--stagger', i);
+                });
+
+                if ('IntersectionObserver' in window) {
+                    const io = new IntersectionObserver((entries) => {
+                        entries.forEach(entry => {
+                            if (entry.isIntersecting) {
+                                entry.target.classList.add('reveal-in');
+                                io.unobserve(entry.target);
+                            }
+                        });
+                    }, { threshold: 0.12 });
+                    wrappers.forEach(w => io.observe(w));
+                } else {
+                    requestAnimationFrame(() => wrappers.forEach(w => w.classList.add('reveal-in')));
+                }
+            }
+
+            // ====== Sort badge text ======
+            function updateSortBadge(value) {
+                if (!sortBadge) return;
+                let label = 'Name (A–Z)';
+                if (value === 'name-desc') label = 'Name (Z–A)';
+                sortBadge.textContent = `Sort: ${label}`;
+                sortBadge.classList.remove('d-none');
+            }
+
+            // ====== Clear (X) for search ======
+            function initClearSearch() {
+                const clearBtn = document.getElementById('clearSearch');
+                if (!clearBtn || !searchInput) return;
+                const toggleClear = () => { clearBtn.style.display = searchInput.value ? 'block' : 'none'; };
+                toggleClear();
+                clearBtn.addEventListener('click', () => {
+                    searchInput.value = '';
+                    toggleClear();
+                    loadBrands('', 1, sortSelect ? sortSelect.value : 'name-asc');
+                    searchInput.focus();
+                });
+                searchInput.addEventListener('input', toggleClear);
+            }
+
+            // ====== AJAX Load Brands ======
+            function loadBrands(query = '', page = 1, sort = 'name-asc') {
+                // Loading overlay (shimmer)
+                const loadingOverlay = document.createElement('div');
+                loadingOverlay.className = 'loading-overlay';
+                loadingOverlay.innerHTML = '<div class="w-100 px-3"><div class="mx-auto shimmer"></div></div>';
+                brandContainer.appendChild(loadingOverlay);
+
+                // Build URL with parameters
+                const url = new URL(window.location.pathname, window.location.origin);
+                url.searchParams.append('name', query);
+                url.searchParams.append('page', page);
+                url.searchParams.append('pageSize', @pageSize);
+                url.searchParams.append('sort', sort);
+                url.searchParams.append('ajax', 'true');
+
+                fetch(url)
+                    .then(response => response.text())
+                    .then(html => {
+                        brandContainer.innerHTML = html;
+
+                        initializeCopyButtons();
+                        initializePaginationLinks();
+
+                        // Re-init tooltips
+                        const newTooltipTriggers = document.querySelectorAll('[data-bs-toggle="tooltip"], [title]');
+                        [...newTooltipTriggers].forEach(el => new bootstrap.Tooltip(el));
+
+                        // Update history (nice URL)
+                        const historyUrl = new URL(window.location.pathname, window.location.origin);
+                        if (query) historyUrl.searchParams.append('name', query);
+                        if (page !== 1) historyUrl.searchParams.append('page', page);
+                        if (sort !== 'name-asc') historyUrl.searchParams.append('sort', sort);
+                        history.pushState(null, '', historyUrl);
+
+                        // Maintain view + colors + reveal
+                        const savedView = localStorage.getItem('brandView') || 'grid';
+                        setView(savedView);
+                        updateSortBadge(sort);
+                        applyBrandColors();
+                        applyReveal();
+                    })
+                    .catch(error => {
+                        console.error('Error loading brands:', error);
+                        brandContainer.innerHTML = '<div class="alert alert-danger"><i class="bi bi-exclamation-triangle me-2"></i>Error loading brands. Please try again.</div>';
+                    });
+            }
+
+            // ====== Search debounce ======
+            let searchTimer;
+            if (searchInput) {
+                searchInput.addEventListener("input", function() {
+                    const q = this.value.trim();
+                    clearTimeout(searchTimer);
+                    searchTimer = setTimeout(() => {
+                        loadBrands(q, 1, sortSelect ? sortSelect.value : 'name-asc');
+                    }, 500);
+                });
+            }
+
+            // ====== Sort change ======
+            if (sortSelect) {
+                sortSelect.addEventListener("change", function() {
+                    const q = searchInput ? searchInput.value.trim() : '';
+                    loadBrands(q, 1, this.value);
+                    updateSortBadge(this.value);
+                });
+            }
+
+            // ====== Init ======
+            initializeCopyButtons();
+            initializePaginationLinks();
+            initClearSearch();
+
+            const savedView = localStorage.getItem('brandView') || 'grid';
+            setView(savedView);
+            updateSortBadge(sortSelect ? sortSelect.value : 'name-asc');
+            applyBrandColors();
+            applyReveal();
+        });
+    </script>
+}

@@ -1,0 +1,406 @@
+@model List<IceCreame_MVC.Models.ProductModel>
+@inject IHttpContextAccessor HttpContextAccessor
+
+@{
+
+    ViewData["Title"] = "Product Gallery";
+    var userRole = HttpContextAccessor.HttpContext?.Session.GetString("UserRole");
+
+    // Pagination setup
+    int currentPage = ViewBag.CurrentPage ?? 1;
+    int totalPages = ViewBag.TotalPages ?? 1;
+    int pageRange = 2;
+    int startPage = Math.Max(1, currentPage - pageRange);
+    int endPage = Math.Min(totalPages, currentPage + pageRange);
+
+    if (endPage - startPage < pageRange * 2)
+    {
+        if (startPage == 1)
+            endPage = Math.Min(totalPages, startPage + (pageRange * 2));
+        else if (endPage == totalPages)
+            startPage = Math.Max(1, endPage - (pageRange * 2));
+    }
+
+    Func<string, string> GetColorFromString = (str) =>
+    {
+        int hash = 0;
+        if (string.IsNullOrEmpty(str)) return "#ec4899";
+        for (int i = 0; i < str.Length; i++)
+            hash = str[i] + ((hash << 5) - hash);
+        string color = "#";
+        for (int i = 0; i < 3; i++)
+        {
+            var value = (hash >> (i * 8)) & 0xFF;
+            color += value.ToString("X2");
+        }
+        return color;
+    };
+
+    var staticImages = new List<string>
+    {
+        "https://images.pexels.com/photos/1352278/pexels-photo-1352278.jpeg",
+        "https://images.pexels.com/photos/1343504/pexels-photo-1343504.jpeg",
+        "https://images.pexels.com/photos/6114227/pexels-photo-6114227.jpeg",
+        "https://images.pexels.com/photos/2983103/pexels-photo-2983103.jpeg"
+    };
+
+}
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+<style>
+    :root {
+    --bg-light-start: #fff1f7;
+    --bg-light-end: #ffe8ef;
+    --card-bg: #1a1d21;
+    --border-color: #3a414c;
+    --text-light: #f9eaf2;
+    --text-muted: #ffb3cc;
+    --accent: #ec4899;
+    --accent-hover: #db2777;
+    --shadow: 0 8px 28px rgba(236, 72, 153, 0.3);
+    --radius: 16px;
+    }
+
+    body {
+    background: linear-gradient(135deg, var(--bg-light-start), var(--bg-light-end));
+    font-family: 'Inter', sans-serif;
+    color: var(--text-light);
+    overflow-x: hidden;
+    }
+
+    /* ---- Page Top Bar ---- */
+    .page-top-bar {
+    background-color: var(--card-bg);
+    border-radius: var(--radius);
+    padding: 1rem 1.5rem;
+    border: 1px solid var(--border-color);
+    box-shadow: var(--shadow);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-bottom: 2rem;
+    }
+
+    .page-title {
+    font-weight: 700;
+    color: var(--accent);
+    }
+
+    /* ---- Search Bar ---- */
+    .search-bar {
+    background: #2b2f36;
+    border-radius: var(--radius);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 6px 12px;
+    border: 1px solid var(--border-color);
+    transition: all 0.3s;
+    }
+
+    .search-bar input {
+    background: transparent;
+    border: none;
+    outline: none;
+    color: var(--text-light);
+    width: 180px;
+    }
+
+    .search-bar i {
+    color: var(--accent);
+    font-size: 1.1rem;
+    }
+
+    .search-bar:focus-within {
+    border-color: var(--accent);
+    box-shadow: 0 0 0 3px rgba(236, 72, 153, 0.3);
+    }
+
+    /* ---- Buttons ---- */
+    .btn-pink {
+    background: var(--accent);
+    border: none;
+    color: white;
+    border-radius: var(--radius);
+    padding: 10px 20px;
+    font-weight: 600;
+    transition: all 0.2s;
+    box-shadow: 0 4px 14px rgba(236, 72, 153, 0.3);
+    }
+
+    .btn-pink:hover {
+    background: var(--accent-hover);
+    box-shadow: 0 6px 20px rgba(236, 72, 153, 0.4);
+    transform: translateY(-2px);
+    }
+
+    .btn-outline-pink {
+    border: 2px solid var(--accent);
+    color: var(--accent);
+    border-radius: var(--radius);
+    font-weight: 600;
+    padding: 10px 20px;
+    }
+
+    .btn-outline-pink:hover {
+    background: var(--accent);
+    color: white;
+    }
+
+    /* ---- Cards ---- */
+    .product-card {
+    background-color: var(--card-bg);
+    border-radius: var(--radius);
+    border: 1px solid var(--border-color);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.4);
+    transition: all 0.3s ease;
+    }
+
+    .product-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 0 18px 3px rgba(236, 72, 153, 0.35);
+    }
+
+    .product-img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 12px 12px 0 0;
+    transition: transform 0.4s ease;
+    }
+
+    .product-card:hover .product-img {
+    transform: scale(1.05);
+    }
+
+    .card-body h5 {
+    color: var(--accent);
+    font-weight: 700;
+    }
+
+    .card-body p {
+    color: var(--text-muted);
+    }
+
+    /* ---- Buttons on Cards ---- */
+    .btn-circle {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    transition: 0.2s ease;
+    }
+
+    .btn-circle:hover {
+    transform: scale(1.15);
+    box-shadow: 0 0 14px rgba(236, 72, 153, 0.6);
+    }
+
+    .btn-cart {
+    background-color: var(--accent);
+    color: white;
+    }
+
+    .btn-heart {
+    background-color: #ff6b81;
+    color: white;
+    }
+
+    .btn-bag {
+    background-color: #db2777;
+    color: white;
+    }
+
+    /* ---- Pagination ---- */
+    .pagination .page-link {
+    background-color: #2b2f36;
+    color: var(--accent);
+    border: 1px solid var(--border-color);
+    }
+
+    .pagination .page-item.active .page-link {
+    background-color: var(--accent);
+    color: white;
+    border-color: var(--accent);
+    }
+
+    .pagination .page-link:hover {
+    background-color: #3a414c;
+    color: #fff;
+    }
+
+    /* ---- Quick View Modal ---- */
+    .modal-content {
+    background-color: var(--card-bg);
+    color: var(--text-light);
+    border: 1px solid var(--border-color);
+    }
+
+    .modal-header {
+    border-bottom: 1px solid var(--border-color);
+    }
+
+    .modal-footer {
+    border-top: 1px solid var(--border-color);
+    }
+</style>
+
+<div class="container py-5">
+    <div class="page-top-bar">
+        <h2 class="page-title mb-0">
+            <i class="bi bi-ice-cream2 me-2"></i>Product Gallery
+        </h2>
+
+        <div class="d-flex align-items-center flex-wrap gap-3">
+            <div class="search-bar">
+                <i class="bi bi-search"></i>
+                <input id="searchInput" type="text" placeholder="Search products...">
+            </div>
+
+            <a href="/Brand" class="btn-outline-pink">
+                <i class="bi bi-shop me-1"></i> Explore Brand
+            </a>
+            @if (userRole == "Admin" || userRole == "Shopkeeper")
+            {
+
+                <a href="@Url.Action("AddEdit", "Product")" class="btn-pink">
+                    <i class="bi bi-basket2 me-1"></i> Add Products
+            </a>
+            }
+            @* NEW: Add Product button only for Admin/Shopkeeper *@
+          
+        </div>
+    </div>
+
+    @if (Model != null && Model.Any())
+    {
+        <div id="product-list" class="row g-4">
+            @foreach (var product in Model)
+            {
+                string productColor = GetColorFromString(product.BrandName ?? "default");
+                string imageUrl = !string.IsNullOrEmpty(product.ProductImage)
+                ? "https://localhost:7106" + product.ProductImage
+                : staticImages[product.ProductId % staticImages.Count];
+
+                <div class="col-12 col-sm-6 col-lg-4 col-xl-3" data-name="@product.ProductName">
+                    <div class="card product-card h-100">
+                        <img src="@imageUrl" alt="@product.ProductName" class="product-img" />
+                        <div class="card-body">
+                            <h5>@product.ProductName</h5>
+                            <p class="small">@product.Description</p>
+                        </div>
+                        <div class="card-footer bg-transparent border-0 d-flex justify-content-between align-items-center">
+                            <p class="price-tag h5 mb-0 text-light">₹@product.Price?.ToString("0.00")</p>
+                            <div class="d-flex gap-2">
+                                <a href="@Url.Action("AddEdit", "Cart", new { productId = product.ProductId })" class="btn-circle btn-cart" title="Add to Cart"><i class="bi bi-cart-plus"></i></a>
+                                <a href="@Url.Action("MoveToWishList", "WishList", new { productId = product.ProductId })" class="btn-circle btn-heart" title="Add to Wishlist"><i class="bi bi-heart"></i></a>
+                                <button class="btn-circle btn-bag"
+                                        data-bs-toggle="modal"
+                                        data-bs-target="#quickViewModal"
+                                        data-qv-name="@product.ProductName"
+                                        data-qv-price="@product.Price?.ToString("0.00")"
+                                        data-qv-img="@imageUrl"
+                                        data-qv-desc="@product.Description">
+                                    <i class="bi bi-eye"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+
+        <nav class="d-flex justify-content-center mt-5">
+            <ul class="pagination">
+                <li class="page-item @(currentPage == 1 ? "disabled" : "")">
+                    <a class="page-link" asp-action="Index" asp-route-page="1">&laquo;</a>
+                </li>
+                <li class="page-item @(currentPage == 1 ? "disabled" : "")">
+                    <a class="page-link" asp-action="Index" asp-route-page="@(currentPage - 1)">&lsaquo;</a>
+                </li>
+                @for (int i = startPage; i <= endPage; i++)
+                {
+                    <li class="page-item @(i == currentPage ? "active" : "")">
+                        <a class="page-link" asp-action="Index" asp-route-page="@i">@i</a>
+                    </li>
+                }
+                <li class="page-item @(currentPage == totalPages ? "disabled" : "")">
+                    <a class="page-link" asp-action="Index" asp-route-page="@(currentPage + 1)">&rsaquo;</a>
+                </li>
+                <li class="page-item @(currentPage == totalPages ? "disabled" : "")">
+                    <a class="page-link" asp-action="Index" asp-route-page="@totalPages">&raquo;</a>
+                </li>
+            </ul>
+        </nav>
+    }
+    else
+    {
+        <div class="text-center mt-5 p-5" style="background-color: var(--card-bg); border-radius: var(--radius); box-shadow: var(--shadow);">
+            <h4 class="text-light">No Products Yet 🍨</h4>
+            @if (userRole == "Admin" || userRole == "Shopkeeper")
+            {
+                <a asp-action="AddEdit" class="btn-pink mt-3">
+                    <i class="bi bi-plus-circle me-1"></i> Add Product
+                </a>
+            }
+        </div>
+    }
+</div>
+
+<!-- Quick View Modal -->
+<div class="modal fade" id="quickViewModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title"><i class="bi bi-eye me-2 text-pink"></i>Quick View</h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body row g-4">
+                <div class="col-md-6">
+                    <img id="qv-img" src="" alt="Product Preview" class="w-100 rounded-3 shadow">
+                </div>
+                <div class="col-md-6">
+                    <h4 id="qv-name" class="mb-2 text-pink"></h4>
+                    <p id="qv-price" class="fw-bold text-light"></p>
+                    <p id="qv-desc" class="text-muted"></p>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button class="btn-outline-pink" data-bs-dismiss="modal">Close</button>
+                <button class="btn-pink">Add to Cart</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
+        const qvModal = document.getElementById("quickViewModal");
+        qvModal.addEventListener("show.bs.modal", e => {
+            const btn = e.relatedTarget;
+            document.getElementById("qv-name").textContent = btn.getAttribute("data-qv-name");
+            document.getElementById("qv-price").textContent = "₹" + btn.getAttribute("data-qv-price");
+            document.getElementById("qv-desc").textContent = btn.getAttribute("data-qv-desc");
+            document.getElementById("qv-img").src = btn.getAttribute("data-qv-img");
+        });
+
+        const searchInput = document.getElementById("searchInput");
+        const cards = document.querySelectorAll("#product-list > div");
+        searchInput.addEventListener("input", () => {
+            const term = searchInput.value.toLowerCase();
+            cards.forEach(card => {
+                const name = card.dataset.name.toLowerCase();
+                card.style.display = name.includes(term) ? "" : "none";
+            });
+        });
+    });
+</script>

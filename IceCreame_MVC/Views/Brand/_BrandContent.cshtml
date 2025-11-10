@@ -1,0 +1,136 @@
+@model List<IceCreame_MVC.Models.BrandModel>
+@inject IHttpContextAccessor HttpContextAccessor
+
+@{
+    var currentPage = ViewBag.CurrentPage ?? 1;
+    var pageSize = ViewBag.PageSize ?? 6;
+    var totalCount = ViewBag.TotalCount ?? 0;
+    var totalPages = ViewBag.TotalPages ?? 1;
+    var userRole = HttpContextAccessor.HttpContext?.Session.GetString("UserRole");
+    var isAdminOrShopkeeper = userRole == "Admin" || userRole == "Shopkeeper";
+
+    // Helper function to generate consistent colors from strings
+    string GetColorFromString(string input)
+    {
+        if (string.IsNullOrEmpty(input)) return "#6c757d";
+        
+        // Simple hash function
+        int hash = 0;
+        foreach (char c in input)
+        {
+            hash = (hash * 31) + c;
+        }
+        
+        // Generate pastel colors
+        var r = 150 + (hash & 0xFF) % 60;
+        var g = 150 + ((hash >> 8) & 0xFF) % 60;
+        var b = 150 + ((hash >> 16) & 0xFF) % 60;
+        
+        return $"#{r:X2}{g:X2}{b:X2}";
+    }
+}
+
+@if (Model != null && Model.Any())
+{
+    <div class="row" id="brandCards">
+        @foreach (var brand in Model)
+        {
+            var avatarColor = brand.BrandName != null ? GetColorFromString(brand.BrandName) : "#000000";
+            // Calculate word count from existing Description field
+            var wordCount = !string.IsNullOrWhiteSpace(brand.Description) ? brand.Description.Split(new char[] { ' ', '\r', '\n' }, StringSplitOptions.RemoveEmptyEntries).Length : 0;
+
+            <div class="col brand-card-wrapper" data-brand-name="@brand.BrandName">
+                <div class="card h-100 brand-card shadow-sm">
+                    <div class="card-body d-flex flex-column">
+                        <div class="d-flex align-items-center brand-info">
+                            <div class="brand-avatar me-3" style="background-color: @avatarColor;">
+                                @(brand.BrandName != null ? brand.BrandName.FirstOrDefault() : ' ')
+                            </div>
+                            <div class="flex-grow-1">
+                                <h5 class="card-title mb-0">@brand.BrandName</h5>
+
+                                <div>
+                                    <span class="badge bg-secondary-subtle text-secondary-emphasis fw-medium">
+                                        ID: @brand.BrandId
+                                    </span>
+                                    <i class="bi bi-clipboard-check-fill copy-btn ms-1 text-primary"
+                                       title="Copy ID"
+                                       data-copy-text="@brand.BrandId"></i>
+                                </div>
+                            </div>
+                        </div>
+
+                        <hr class="my-3">
+
+                        <div class="mb-3 flex-grow-1">
+                            <div class="d-flex justify-content-between align-items-center">
+                                <h6 class="mb-0 small text-uppercase text-muted">About</h6>
+                                <span class="badge bg-light text-dark">@wordCount words</span>
+                            </div>
+                        </div>
+                        <p class="card-text small text-secondary">
+                            @brand.Description
+                        </p>
+                    </div>
+
+                    <div class="card-footer bg-transparent border-0 mt-auto p-0">
+                        <div class="d-flex justify-content-end gap-2 brand-actions">
+                            <a href="#" class="btn btn-sm btn-outline-info" title="Share @brand.BrandName">
+                                <i class="bi bi-share-fill"></i>
+                            </a>
+                            @if (isAdminOrShopkeeper)
+                            {
+                                <a href="@Url.Action("AddEdit", "Brand", new { id = brand.BrandId })" class="btn btn-sm btn-outline-primary" title="Edit @brand.BrandName">
+                                    <i class="bi bi-pencil-square"></i>
+                                </a>
+                                <button class="btn btn-sm btn-outline-danger delete-brand-btn"
+                                        data-bs-toggle="modal" data-bs-target="#deleteConfirmModal"
+                                        data-brand-name="@brand.BrandName" data-delete-url="@Url.Action("Delete", "Brand", new { id = brand.BrandId })"
+                                        title="Delete @brand.BrandName">
+                                    <i class="bi bi-trash-fill"></i>
+                                </button>
+                            }
+                        </div>
+                    </div>
+                </div>
+            </div>
+        }
+    </div>
+
+    <!-- Pagination Controls -->
+    <div class="d-flex justify-content-between align-items-center mt-4">
+        <div class="text-muted small">
+            Showing @((currentPage - 1) * pageSize + 1)-@(Math.Min(currentPage * pageSize, totalCount)) of @totalCount items
+        </div>
+        <nav aria-label="Page navigation">
+            <ul class="pagination pagination-sm">
+                <li class="page-item @(currentPage == 1 ? "disabled" : "")">
+                    <a class="page-link pagination-link" data-page="@(currentPage - 1)" href="javascript:void(0)" aria-label="Previous">
+                        <span aria-hidden="true">&laquo;</span>
+                    </a>
+                </li>
+
+                @for (int i = 1; i <= totalPages; i++)
+                {
+                    <li class="page-item @(i == currentPage ? "active" : "")">
+                        <a class="page-link pagination-link" data-page="@i" href="javascript:void(0)">@i</a>
+                    </li>
+                }
+
+                <li class="page-item @(currentPage == totalPages ? "disabled" : "")">
+                    <a class="page-link pagination-link" data-page="@(currentPage + 1)" href="javascript:void(0)" aria-label="Next">
+                        <span aria-hidden="true">&raquo;</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </div>
+}
+else
+{
+    <div class="empty-state">
+        <i class="bi bi-emoji-frown mb-3"></i>
+        <h4>No brands found</h4>
+        <p class="text-muted">@(string.IsNullOrEmpty(ViewBag.SearchQuery) ? "There are no brands available." : "No brands match your search criteria.")</p>
+    </div>
+}

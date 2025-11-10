@@ -1,0 +1,51 @@
+@{
+    ViewData["Title"] = "API Response Test";
+}
+
+<div class="container mt-4">
+    <h2>API Response Test</h2>
+    
+    @if (ViewBag.Error != null)
+    {
+        <div class="alert alert-danger">
+            <h4>Error:</h4>
+            <p>@ViewBag.Error</p>
+        </div>
+    }
+    
+    <div class="card">
+        <div class="card-header">
+            <h4>API Response Details</h4>
+        </div>
+        <div class="card-body">
+            <table class="table">
+                <tr>
+                    <th>Status Code:</th>
+                    <td><span class="badge @(ViewBag.IsSuccess ? "bg-success" : "bg-danger")">@ViewBag.StatusCode</span></td>
+                </tr>
+                <tr>
+                    <th>Success:</th>
+                    <td>@ViewBag.IsSuccess</td>
+                </tr>
+            </table>
+            
+            @if (ViewBag.ApiResponse != null)
+            {
+                <div class="mt-3">
+                    <h5>Raw Response:</h5>
+                    <pre class="bg-light p-3 rounded"><code>@ViewBag.ApiResponse</code></pre>
+                </div>
+                
+                <div class="mt-3">
+                    <h5>Formatted JSON:</h5>
+                    <pre class="bg-light p-3 rounded"><code>@Html.Raw(Newtonsoft.Json.JsonConvert.SerializeObject(Newtonsoft.Json.JsonConvert.DeserializeObject(ViewBag.ApiResponse), Newtonsoft.Json.Formatting.Indented))</code></pre>
+                </div>
+            }
+            
+            <div class="mt-3">
+                <a href="/Home/Index" class="btn btn-primary">Back to Home</a>
+                <a href="/Home/TestSession" class="btn btn-info">Test Session</a>
+            </div>
+        </div>
+    </div>
+</div>

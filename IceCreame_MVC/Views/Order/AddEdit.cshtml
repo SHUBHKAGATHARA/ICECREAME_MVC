@@ -1,0 +1,53 @@
+@model IceCreame_MVC.Models.OrderModel
+
+@{
+    ViewData["Title"] = Model.OrderId == 0 ? "Add Order" : "Edit Order";
+}
+
+<h2>@ViewData["Title"]</h2>
+
+<form asp-action="SaveOrder" enctype="multipart/form-data" method="post">
+    @Html.AntiForgeryToken()
+    @Html.HiddenFor(m => m.OrderId)
+    @Html.HiddenFor(m => m.InvoicePath)
+
+    <div class="form-group">
+        <label asp-for="OrderName"></label>
+        <input asp-for="OrderName" class="form-control" />
+        <span asp-validation-for="OrderName" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="UserId"></label>
+        <input asp-for="UserId" class="form-control" />
+    </div>
+
+    <div class="form-group">
+        <label asp-for="OrderDate"></label>
+        <input asp-for="OrderDate" type="date" class="form-control" />
+    </div>
+
+    <div class="form-group">
+        <label asp-for="TotalAmount"></label>
+        <input asp-for="TotalAmount" class="form-control" />
+    </div>
+
+    <div class="form-group">
+        <label asp-for="Status"></label>
+        <input asp-for="Status" class="form-control" />
+    </div>
+
+    <div class="form-group">
+        <label>Invoice Upload</label>
+        <input type="file" asp-for="InvoiceFile" class="form-control" />
+        @if (!string.IsNullOrEmpty(Model.InvoicePath))
+        {
+            <p>Current File: <a href="@Model.InvoicePath" target="_blank">📄 View</a></p>
+        }
+    </div>
+
+    
+
+    <button type="submit" class="btn btn-success">💾 Save</button>
+    <a asp-action="Index" class="btn btn-secondary">↩ Back</a>
+</form>

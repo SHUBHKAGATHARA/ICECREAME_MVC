@@ -1,0 +1,816 @@
+@using Microsoft.AspNetCore.Http
+@inject IHttpContextAccessor HttpContextAccessor
+@model DashboardViewModel
+
+@{
+    ViewData["Title"] = "Admin Dashboard";
+    var userRole = HttpContextAccessor.HttpContext?.Session.GetString("UserRole");
+    var userName = HttpContextAccessor.HttpContext?.Session.GetString("UserName");
+    var isAuthenticated = !string.IsNullOrEmpty(userRole);
+    var isAdminOrShopkeeper = userRole == "Admin" || userRole == "Shopkeeper";
+    
+    if (!isAdminOrShopkeeper)
+    {
+        Context.Response.Redirect("/Home/Index");
+    }
+}
+
+@if (isAdminOrShopkeeper)
+{
+    <!-- Additional styles for dashboard -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet" />
+    <!-- Add Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <!-- Add ApexCharts for more advanced visualizations -->
+    <script src="https://cdn.jsdelivr.net/npm/apexcharts"></script>
+}
+
+<div class="dashboard-container">
+    <!-- Dashboard Header -->
+    <div class="dashboard-header bg-gradient-primary shadow-sm mb-4">
+        <div class="container-fluid py-3">
+            <div class="row align-items-center dashboard-responsive-large">
+                <div class="col-md-6">
+                    <h1 class="dashboard-title fw-bold text-white mb-0"><i class="bi bi-speedometer2 me-2"></i>Admin Dashboard</h1>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <div class="dashboard-actions d-flex justify-content-md-end align-items-center gap-3">
+                        <div class="date-display bg-white bg-opacity-25 rounded-pill px-3 py-1 text-white">
+                            <i class="bi bi-calendar3 me-1"></i>
+                            <span id="current-date">Loading...</span>
+                        </div>
+                        <div class="role-badge @(userRole?.ToLower()) bg-white text-primary fw-bold rounded-pill px-3 py-1 shadow-sm">
+                            <i class="bi bi-person-badge me-1"></i>
+                            @userRole
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Dashboard Stats -->
+    <div class="dashboard-stats">
+        <div class="container-fluid">
+            <div class="row">
+                <!-- Products Stat -->
+                <div class="col-md-6 col-lg-3 mb-4">
+                    <div class="stat-card products shadow-sm rounded-3 border-start border-5 border-primary p-3 h-100 position-relative overflow-hidden">
+                        <div class="stat-icon bg-primary bg-opacity-10 rounded-circle p-3 d-inline-flex align-items-center justify-content-center">
+                            <i class="bi bi-box-seam fs-3 text-primary"></i>
+                        </div>
+                        <div class="stat-content mt-3">
+                            <h3 class="stat-value mb-1" id="totalProducts">@Model.TotalProducts</h3>
+                            <p class="stat-label mb-0">Total Products</p>
+                        </div>
+                        <div class="stat-chart position-absolute bottom-0 end-0 pe-3 pb-2">
+                            <div id="productsSparkline"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Users Stat -->
+                <div class="col-md-6 col-lg-3 mb-4">
+                    <div class="stat-card users shadow-sm rounded-3 border-start border-5 border-success p-3 h-100 position-relative overflow-hidden">
+                        <div class="stat-icon bg-success bg-opacity-10 rounded-circle p-3 d-inline-flex align-items-center justify-content-center">
+                            <i class="bi bi-people fs-3 text-success"></i>
+                        </div>
+                        <div class="stat-content mt-3">
+                            <h3 class="stat-value mb-1" id="totalUsers">@Model.TotalUsers</h3>
+                            <p class="stat-label mb-0">Total Users</p>
+                        </div>
+                        <div class="stat-chart position-absolute bottom-0 end-0 pe-3 pb-2">
+                            <div id="usersSparkline"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Orders Stat -->
+                <div class="col-md-6 col-lg-3 mb-4">
+                    <div class="stat-card orders shadow-sm rounded-3 border-start border-5 border-warning p-3 h-100 position-relative overflow-hidden">
+                        <div class="stat-icon bg-warning bg-opacity-10 rounded-circle p-3 d-inline-flex align-items-center justify-content-center">
+                            <i class="bi bi-bag-check fs-3 text-warning"></i>
+                        </div>
+                        <div class="stat-content mt-3">
+                            <h3 class="stat-value mb-1" id="totalOrders">@Model.TotalOrders</h3>
+                            <p class="stat-label mb-0">Total Orders</p>
+                        </div>
+                        <div class="stat-chart position-absolute bottom-0 end-0 pe-3 pb-2">
+                            <div id="ordersSparkline"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Revenue Stat -->
+                <div class="col-md-6 col-lg-3 mb-4">
+                    <div class="stat-card revenue shadow-sm rounded-3 border-start border-5 border-info p-3 h-100 position-relative overflow-hidden">
+                        <div class="stat-icon bg-info bg-opacity-10 rounded-circle p-3 d-inline-flex align-items-center justify-content-center">
+                            <i class="bi bi-currency-dollar fs-3 text-info"></i>
+                        </div>
+                        <div class="stat-content mt-3">
+                            <h3 class="stat-value mb-1" id="totalRevenue">₹@Model.TotalRevenue.ToString()</h3>
+                            <p class="stat-label mb-0">Total Revenue</p>
+                        </div>
+                        <div class="stat-chart position-absolute bottom-0 end-0 pe-3 pb-2">
+                            <div id="revenueSparkline"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- Charts Row -->
+            <div class="row">
+                <!-- Sales Performance Chart -->
+                <div class="col-md-12 col-lg-8 mb-4">
+                    <div class="content-card shadow-sm rounded-3">
+                        <div class="card-header bg-white p-3 border-0">
+                            <h2 class="card-title h5 mb-0">Sales Performance</h2>
+                        </div>
+                        <div class="card-body p-3">
+                            <div class="chart-container" style="position: relative; height: 300px;">
+                                <canvas id="salesChart"></canvas>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Categories Pie Chart -->
+                <div class="col-md-12 col-lg-4 mb-4">
+                    <div class="content-card shadow-sm rounded-3">
+                        <div class="card-header bg-white p-3 border-0">
+                            <h2 class="card-title h5 mb-0">Products by Category</h2>
+                        </div>
+                        <div class="card-body p-3">
+                            <div class="chart-container" style="position: relative; height: 300px;">
+                                <canvas id="categoryPieChart"></canvas>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Additional Charts Row -->
+            <div class="row">
+                <!-- User Activity Chart -->
+                <div class="col-md-12 col-lg-6 mb-4">
+                    <div class="content-card shadow-sm rounded-3">
+                        <div class="card-header bg-white p-3 border-0">
+                            <h2 class="card-title h5 mb-0">User Activity (Last 7 Days)</h2>
+                        </div>
+                        <div class="card-body p-3">
+                            <div class="chart-container" style="position: relative; height: 300px;">
+                                <canvas id="userActivityChart"></canvas>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Top Products Donut Chart -->
+                <div class="col-md-12 col-lg-6 mb-4">
+                    <div class="content-card shadow-sm rounded-3">
+                        <div class="card-header bg-white p-3 border-0">
+                            <h2 class="card-title h5 mb-0">Top Selling Products</h2>
+                        </div>
+                        <div class="card-body p-3">
+                            <div class="chart-container" style="position: relative; height: 300px;">
+                                <canvas id="topProductsChart"></canvas>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Dashboard Content -->
+    <div class="dashboard-content">
+        <div class="container-fluid">
+            <div class="row">
+                <!-- Recent Orders -->
+                <div class="col-lg-8 mb-4">
+                    <div class="content-card shadow-sm rounded-3">
+                        <div class="card-header bg-white p-3 border-0 d-flex justify-content-between align-items-center">
+                            <h2 class="card-title h5 mb-0">Recent Orders</h2>
+                            <div class="card-actions">
+                                <button class="btn btn-sm btn-outline-primary">
+                                    <i class="bi bi-arrow-repeat"></i> Refresh
+                                </button>
+                                <a href="@Url.Action("Index", "Order")" class="btn btn-sm btn-primary">
+                                    <i class="bi bi-eye"></i> View All
+                                </a>
+                            </div>
+                        </div>
+                        <div class="card-body p-0">
+                            <div class="table-responsive">
+                                <table class="table table-hover align-middle mb-0">
+                                    <thead class="table-light">
+                                        <tr>
+                                            <th>Order ID</th>
+                                            <th>Customer</th>
+                                            <th>Product</th>
+                                            <th>Date</th>
+                                            <th>Amount</th>
+                                            <th>Status</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td>#ORD-001</td>
+                                            <td>John Doe</td>
+                                            <td>Vanilla Ice Cream</td>
+                                            <td>May 12, 2023</td>
+                                            <td>₹18.99</td>
+                                            <td><span class="badge bg-success">Completed</span></td>
+                                        </tr>
+                                        <tr>
+                                            <td>#ORD-002</td>
+                                            <td>Jane Smith</td>
+                                            <td>Chocolate Sundae</td>
+                                            <td>May 11, 2023</td>
+                                            <td>₹24.50</td>
+                                            <td><span class="badge bg-warning text-dark">Processing</span></td>
+                                        </tr>
+                                        <tr>
+                                            <td>#ORD-003</td>
+                                            <td>Robert Johnson</td>
+                                            <td>Strawberry Delight</td>
+                                            <td>May 10, 2023</td>
+                                            <td>₹32.75</td>
+                                            <td><span class="badge bg-success">Completed</span></td>
+                                        </tr>
+                                        <tr>
+                                            <td>#ORD-004</td>
+                                            <td>Emily Davis</td>
+                                            <td>Mango Tango</td>
+                                            <td>May 9, 2023</td>
+                                            <td>₹15.25</td>
+                                            <td><span class="badge bg-secondary">Pending</span></td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Quick Actions -->
+                <div class="col-lg-4 mb-4">
+                    <div class="content-card shadow-sm rounded-3">
+                        <div class="card-header bg-white p-3 border-0">
+                            <h2 class="card-title h5 mb-0">Quick Actions</h2>
+                        </div>
+                        <div class="card-body">
+                            <div class="quick-actions">
+                                <a href="@Url.Action("Index", "Product")" class="action-item d-flex align-items-center p-3 rounded-3 mb-2 bg-light text-decoration-none">
+                                    <div class="action-icon bg-primary bg-opacity-10 rounded-circle p-2 me-3">
+                                        <i class="bi bi-box-seam text-primary"></i>
+                                    </div>
+                                    <div class="action-details flex-grow-1">
+                                        <h4 class="h6 mb-1">Manage Products</h4>
+                                        <p class="mb-0 small text-muted">Add, edit or remove products</p>
+                                    </div>
+                                    <i class="bi bi-chevron-right"></i>
+                                </a>
+                                <a href="@Url.Action("Index", "Order")" class="action-item d-flex align-items-center p-3 rounded-3 mb-2 bg-light text-decoration-none">
+                                    <div class="action-icon bg-warning bg-opacity-10 rounded-circle p-2 me-3">
+                                        <i class="bi bi-bag-check text-warning"></i>
+                                    </div>
+                                    <div class="action-details flex-grow-1">
+                                        <h4 class="h6 mb-1">Process Orders</h4>
+                                        <p class="mb-0 small text-muted">View and update order status</p>
+                                    </div>
+                                    <i class="bi bi-chevron-right"></i>
+                                </a>
+                                <a href="@Url.Action("Index", "User")" class="action-item d-flex align-items-center p-3 rounded-3 mb-2 bg-light text-decoration-none">
+                                    <div class="action-icon bg-success bg-opacity-10 rounded-circle p-2 me-3">
+                                        <i class="bi bi-people text-success"></i>
+                                    </div>
+                                    <div class="action-details flex-grow-1">
+                                        <h4 class="h6 mb-1">Manage Users</h4>
+                                        <p class="mb-0 small text-muted">Add or edit user accounts</p>
+                                    </div>
+                                    <i class="bi bi-chevron-right"></i>
+                                </a>
+                                <a href="@Url.Action("Index", "Category")" class="action-item d-flex align-items-center p-3 rounded-3 mb-2 bg-light text-decoration-none">
+                                    <div class="action-icon bg-info bg-opacity-10 rounded-circle p-2 me-3">
+                                        <i class="bi bi-tags text-info"></i>
+                                    </div>
+                                    <div class="action-details flex-grow-1">
+                                        <h4 class="h6 mb-1">Categories</h4>
+                                        <p class="mb-0 small text-muted">Manage product categories</p>
+                                    </div>
+                                    <i class="bi bi-chevron-right"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        // Set current date
+        document.getElementById('current-date').textContent = new Date().toLocaleDateString('en-US', { 
+            weekday: 'long', 
+            year: 'numeric', 
+            month: 'long', 
+            day: 'numeric' 
+        });
+        
+        // Initialize media query for responsive adjustments
+        var mediaQuery = window.matchMedia('(max-width: 768px)');
+        function handleMediaChange(mediaQuery) {
+            if (mediaQuery.matches) {
+                // Mobile adjustments
+                console.log('Mobile view activated');
+            } else {
+                // Desktop adjustments
+                console.log('Desktop view activated');
+            }
+        }
+        
+        // Initial check
+        handleMediaChange(mediaQuery);
+        
+        // Add listener for changes
+        mediaQuery.addEventListener('change', handleMediaChange);
+        
+        // Initialize sparkline charts using ApexCharts
+        document.addEventListener('DOMContentLoaded', function() {
+            // Products Sparkline
+            var productsSparkline = new ApexCharts(document.querySelector('#productsSparkline'), {
+                series: [{
+                    data: [10, 15, 12, 18, 20, 25, 24]
+                }],
+                chart: {
+                    type: 'area',
+                    height: 40,
+                    width: 100,
+                    sparkline: { enabled: true },
+                    animations: { enabled: true }
+                },
+                stroke: { curve: 'smooth', width: 2 },
+                fill: {
+                    type: 'gradient',
+                    gradient: {
+                        shadeIntensity: 1,
+                        opacityFrom: 0.7,
+                        opacityTo: 0.3
+                    }
+                },
+                colors: ['#007bff']
+            });
+            productsSparkline.render();
+            
+            // Users Sparkline
+            var usersSparkline = new ApexCharts(document.querySelector('#usersSparkline'), {
+                series: [{
+                    data: [25, 30, 35, 40, 45, 50, 55]
+                }],
+                chart: {
+                    type: 'area',
+                    height: 40,
+                    width: 100,
+                    sparkline: { enabled: true },
+                    animations: { enabled: true }
+                },
+                stroke: { curve: 'smooth', width: 2 },
+                fill: {
+                    type: 'gradient',
+                    gradient: {
+                        shadeIntensity: 1,
+                        opacityFrom: 0.7,
+                        opacityTo: 0.3
+                    }
+                },
+                colors: ['#28a745']
+            });
+            usersSparkline.render();
+            
+            // Orders Sparkline
+            var ordersSparkline = new ApexCharts(document.querySelector('#ordersSparkline'), {
+                series: [{
+                    data: [5, 10, 8, 15, 12, 20, 18]
+                }],
+                chart: {
+                    type: 'area',
+                    height: 40,
+                    width: 100,
+                    sparkline: { enabled: true },
+                    animations: { enabled: true }
+                },
+                stroke: { curve: 'smooth', width: 2 },
+                fill: {
+                    type: 'gradient',
+                    gradient: {
+                        shadeIntensity: 1,
+                        opacityFrom: 0.7,
+                        opacityTo: 0.3
+                    }
+                },
+                colors: ['#ffc107']
+            });
+            ordersSparkline.render();
+            
+            // Revenue Sparkline
+            var revenueSparkline = new ApexCharts(document.querySelector('#revenueSparkline'), {
+                series: [{
+                    data: [1000, 1500, 1200, 2000, 1800, 2500, 3000]
+                }],
+                chart: {
+                    type: 'area',
+                    height: 40,
+                    width: 100,
+                    sparkline: { enabled: true },
+                    animations: { enabled: true }
+                },
+                stroke: { curve: 'smooth', width: 2 },
+                fill: {
+                    type: 'gradient',
+                    gradient: {
+                        shadeIntensity: 1,
+                        opacityFrom: 0.7,
+                        opacityTo: 0.3
+                    }
+                },
+                colors: ['#17a2b8']
+            });
+            revenueSparkline.render();
+            
+            // Sales Chart
+            var salesCtx = document.getElementById('salesChart').getContext('2d');
+            var salesChart = new Chart(salesCtx, {
+                type: 'bar',
+                data: {
+                    labels: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun'],
+                    datasets: [
+                        {
+                            label: 'Sales Revenue',
+                            data: [12000, 19000, 15000, 25000, 22000, 30000],
+                            backgroundColor: 'rgba(54, 162, 235, 0.5)',
+                            borderColor: 'rgba(54, 162, 235, 1)',
+                            borderWidth: 1,
+                            yAxisID: 'y'
+                        },
+                        {
+                            label: 'Orders',
+                            data: [50, 75, 60, 90, 80, 110],
+                            type: 'line',
+                            fill: false,
+                            borderColor: 'rgba(255, 99, 132, 1)',
+                            tension: 0.4,
+                            yAxisID: 'y1'
+                        }
+                    ]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    interaction: {
+                        mode: 'index',
+                        intersect: false,
+                    },
+                    scales: {
+                        y: {
+                            beginAtZero: true,
+                            title: {
+                                display: true,
+                                text: 'Revenue (₹)'
+                            },
+                            grid: {
+                                drawBorder: false
+                            }
+                        },
+                        y1: {
+                            beginAtZero: true,
+                            position: 'right',
+                            title: {
+                                display: true,
+                                text: 'Orders'
+                            },
+                            grid: {
+                                drawOnChartArea: false,
+                            }
+                        },
+                        x: {
+                            grid: {
+                                drawBorder: false
+                            }
+                        }
+                    },
+                    plugins: {
+                        tooltip: {
+                            mode: 'index',
+                            intersect: false
+                        },
+                        legend: {
+                            position: 'top',
+                        }
+                    }
+                }
+            });
+            
+            // Category Pie Chart
+            var categoryCtx = document.getElementById('categoryPieChart').getContext('2d');
+            var categoryChart = new Chart(categoryCtx, {
+                type: 'pie',
+                data: {
+                    labels: ['Vanilla', 'Chocolate', 'Strawberry', 'Mango', 'Butterscotch', 'Others'],
+                    datasets: [{
+                        data: [30, 25, 20, 15, 10, 5],
+                        backgroundColor: [
+                            'rgba(255, 99, 132, 0.7)',
+                            'rgba(54, 162, 235, 0.7)',
+                            'rgba(255, 206, 86, 0.7)',
+                            'rgba(75, 192, 192, 0.7)',
+                            'rgba(153, 102, 255, 0.7)',
+                            'rgba(255, 159, 64, 0.7)'
+                        ],
+                        borderColor: [
+                            'rgba(255, 99, 132, 1)',
+                            'rgba(54, 162, 235, 1)',
+                            'rgba(255, 206, 86, 1)',
+                            'rgba(75, 192, 192, 1)',
+                            'rgba(153, 102, 255, 1)',
+                            'rgba(255, 159, 64, 1)'
+                        ],
+                        borderWidth: 1
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: {
+                            position: 'right',
+                            labels: {
+                                boxWidth: 15,
+                                padding: 15
+                            }
+                        },
+                        tooltip: {
+                            callbacks: {
+                                label: function(context) {
+                                    var label = context.label || '';
+                                    var value = context.raw || 0;
+                                    var total = context.dataset.data.reduce((a, b) => a + b, 0);
+                                    var percentage = Math.round((value / total) * 100);
+                                    return `${label}: ${percentage}% (${value} products)`;
+                                }
+                            }
+                        }
+                    }
+                }
+            });
+            
+            // User Activity Chart
+            var userActivityCtx = document.getElementById('userActivityChart').getContext('2d');
+            var userActivityChart = new Chart(userActivityCtx, {
+                type: 'line',
+                data: {
+                    labels: ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'],
+                    datasets: [
+                        {
+                            label: 'New Users',
+                            data: [5, 8, 6, 9, 7, 12, 10],
+                            backgroundColor: 'rgba(255, 99, 132, 0.2)',
+                            borderColor: 'rgba(255, 99, 132, 1)',
+                            borderWidth: 2,
+                            tension: 0.3,
+                            fill: true
+                        },
+                        {
+                            label: 'Active Users',
+                            data: [20, 25, 22, 30, 28, 35, 32],
+                            backgroundColor: 'rgba(54, 162, 235, 0.2)',
+                            borderColor: 'rgba(54, 162, 235, 1)',
+                            borderWidth: 2,
+                            tension: 0.3,
+                            fill: true
+                        }
+                    ]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    scales: {
+                        y: {
+                            beginAtZero: true,
+                            grid: {
+                                drawBorder: false
+                            }
+                        },
+                        x: {
+                            grid: {
+                                display: false
+                            }
+                        }
+                    },
+                    plugins: {
+                        tooltip: {
+                            mode: 'index',
+                            intersect: false
+                        },
+                        legend: {
+                            position: 'top',
+                        }
+                    },
+                    interaction: {
+                        mode: 'nearest',
+                        axis: 'x',
+                        intersect: false
+                    }
+                }
+            });
+            
+            // Top Products Donut Chart
+            var topProductsCtx = document.getElementById('topProductsChart').getContext('2d');
+            var topProductsChart = new Chart(topProductsCtx, {
+                type: 'doughnut',
+                data: {
+                    labels: ['Vanilla Ice Cream', 'Chocolate Sundae', 'Strawberry Delight', 'Mango Tango', 'Others'],
+                    datasets: [{
+                        data: [35, 25, 20, 15, 5],
+                        backgroundColor: [
+                            'rgba(255, 99, 132, 0.7)',
+                            'rgba(54, 162, 235, 0.7)',
+                            'rgba(255, 206, 86, 0.7)',
+                            'rgba(75, 192, 192, 0.7)',
+                            'rgba(153, 102, 255, 0.7)'
+                        ],
+                        borderColor: [
+                            'rgba(255, 99, 132, 1)',
+                            'rgba(54, 162, 235, 1)',
+                            'rgba(255, 206, 86, 1)',
+                            'rgba(75, 192, 192, 1)',
+                            'rgba(153, 102, 255, 1)'
+                        ],
+                        borderWidth: 1
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    cutout: '65%',
+                    plugins: {
+                        legend: {
+                            position: 'right',
+                            labels: {
+                                boxWidth: 15,
+                                padding: 15
+                            }
+                        },
+                        tooltip: {
+                            callbacks: {
+                                label: function(context) {
+                                    var label = context.label || '';
+                                    var value = context.raw || 0;
+                                    var total = context.dataset.data.reduce((a, b) => a + b, 0);
+                                    var percentage = Math.round((value / total) * 100);
+                                    return `${label}: ${percentage}% (${value} sales)`;
+                                }
+                            }
+                        }
+                    }
+                }
+            });
+        });
+    </script>
+}
+
+<style>
+    /* Dashboard Styles */
+    :root {
+        --primary-color: #ff85a2;
+        --primary-light: #ffd0da;
+        --primary-dark: #e5698a;
+        --secondary-color: #8a5fff;
+        --success-color: #28a745;
+        --info-color: #17a2b8;
+        --warning-color: #ffc107;
+        --danger-color: #dc3545;
+        --light-color: #f8f9fa;
+        --dark-color: #343a40;
+        --border-radius: 0.5rem;
+        --box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+        --transition: all 0.3s ease;
+    }
+    
+    body {
+        background-color: #f5f7fb;
+        color: #495057;
+    }
+    
+    .dashboard-container {
+        padding-bottom: 2rem;
+    }
+    
+    /* Dashboard Header */
+    .dashboard-header {
+        background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+        color: white;
+        border-radius: 0 0 var(--border-radius) var(--border-radius);
+    }
+    
+    .dashboard-title {
+        font-size: 1.75rem;
+        font-weight: 700;
+    }
+    
+    /* Stat Cards */
+    .stat-card {
+        transition: var(--transition);
+        height: 100%;
+    }
+    
+    .stat-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+    }
+    
+    .stat-icon {
+        width: 50px;
+        height: 50px;
+    }
+    
+    .stat-value {
+        font-size: 1.75rem;
+        font-weight: 700;
+    }
+    
+    .stat-label {
+        color: #6c757d;
+        font-size: 0.875rem;
+    }
+    
+    /* Content Cards */
+    .content-card {
+        background-color: white;
+        border-radius: var(--border-radius);
+        overflow: hidden;
+        height: 100%;
+        transition: var(--transition);
+    }
+    
+    .content-card:hover {
+        box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.1);
+    }
+    
+    .card-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+    
+    .card-title {
+        margin-bottom: 0;
+        font-weight: 600;
+    }
+    
+    /* Table Styles */
+    .table th {
+        font-weight: 600;
+        text-transform: uppercase;
+        font-size: 0.75rem;
+        letter-spacing: 0.5px;
+    }
+    
+    /* Quick Actions */
+    .action-item {
+        transition: var(--transition);
+    }
+    
+    .action-item:hover {
+        background-color: rgba(0, 123, 255, 0.1) !important;
+    }
+    
+    /* Responsive Adjustments */
+    @@media (max-width: 768px) {
+        .dashboard-responsive-large {
+            flex-direction: column;
+            text-align: center;
+        }
+        
+        .dashboard-actions {
+            justify-content: center;
+            margin-top: 1rem;
+        }
+        
+        .dashboard-responsive-small {
+            flex-direction: column;
+            align-items: flex-start;
+        }
+        
+        .card-actions {
+            margin-top: 0.5rem;
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+        }
+    }
+</style>

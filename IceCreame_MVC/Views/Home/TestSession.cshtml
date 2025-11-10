@@ -1,0 +1,51 @@
+@{
+    ViewData["Title"] = "Session Test";
+}
+
+<div class="container mt-4">
+    <h2>Session Test Page</h2>
+    
+    <div class="card">
+        <div class="card-header">
+            <h4>Session Information</h4>
+        </div>
+        <div class="card-body">
+            <table class="table">
+                <tr>
+                    <th>Session ID:</th>
+                    <td>@ViewBag.SessionId</td>
+                </tr>
+                <tr>
+                    <th>User Role:</th>
+                    <td><strong>@(ViewBag.UserRole ?? "NULL")</strong></td>
+                </tr>
+                <tr>
+                    <th>User Name:</th>
+                    <td><strong>@(ViewBag.UserName ?? "NULL")</strong></td>
+                </tr>
+                <tr>
+                    <th>User ID:</th>
+                    <td>@(ViewBag.UserId ?? "NULL")</td>
+                </tr>
+                <tr>
+                    <th>Session Keys:</th>
+                    <td>
+                        @if (ViewBag.SessionKeys != null && ((List<string>)ViewBag.SessionKeys).Any())
+                        {
+                            @string.Join(", ", (List<string>)ViewBag.SessionKeys)
+                        }
+                        else
+                        {
+                            <em>No session keys found</em>
+                        }
+                    </td>
+                </tr>
+            </table>
+            
+            <div class="mt-3">
+                <a href="/Home/DebugSession" class="btn btn-info" target="_blank">View JSON Debug</a>
+                <a href="/Home/Index" class="btn btn-primary">Back to Home</a>
+            </div>
+        </div>
+    </div>
+</div>

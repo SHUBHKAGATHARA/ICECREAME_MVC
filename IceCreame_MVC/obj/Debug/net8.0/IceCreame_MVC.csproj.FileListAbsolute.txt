@@ -1,0 +1,437 @@
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\IceCreame_MVC\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\IceCreame_MVC\bin\Debug\net8.0\appsettings.json
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\IceCreame_MVC\bin\Debug\net8.0\IceCreame_MVC.staticwebassets.runtime.json
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\IceCreame_MVC\bin\Debug\net8.0\IceCreame_MVC.staticwebassets.endpoints.json
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\IceCreame_MVC\bin\Debug\net8.0\IceCreame_MVC.exe
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\IceCreame_MVC\bin\Debug\net8.0\IceCreame_MVC.deps.json
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\IceCreame_MVC\bin\Debug\net8.0\IceCreame_MVC.runtimeconfig.json
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\IceCreame_MVC\bin\Debug\net8.0\IceCreame_MVC.dll
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\IceCreame_MVC\bin\Debug\net8.0\IceCreame_MVC.pdb
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\IceCreame_MVC\bin\Debug\net8.0\Newtonsoft.Json.dll
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.csproj.AssemblyReference.cache
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.AssemblyInfoInputs.cache
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.AssemblyInfo.cs
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.csproj.CoreCompileInputs.cache
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.RazorAssemblyInfo.cache
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.RazorAssemblyInfo.cs
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\IceCreame_MVC\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\IceCreame_MVC\obj\Debug\net8.0\scopedcss\bundle\IceCreame_MVC.styles.css
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\IceCreame_MVC\obj\Debug\net8.0\scopedcss\projectbundle\IceCreame_MVC.bundle.scp.css
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\IceCreame_MVC\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\IceCreame_MVC\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\IceCreame_MVC\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\IceCreame_MVC\obj\Debug\net8.0\staticwebassets\msbuild.IceCreame_MVC.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\IceCreame_MVC\obj\Debug\net8.0\staticwebassets\msbuild.IceCreame_MVC.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\IceCreame_MVC\obj\Debug\net8.0\staticwebassets\msbuild.build.IceCreame_MVC.props
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\IceCreame_MVC\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.IceCreame_MVC.props
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\IceCreame_MVC\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.IceCreame_MVC.props
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\IceCreame_MVC\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\IceCreame_MVC\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\IceCreame_MVC\obj\Debug\net8.0\IceCream.0CF7E7EE.Up2Date
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.dll
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\IceCreame_MVC\obj\Debug\net8.0\refint\IceCreame_MVC.dll
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.pdb
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.genruntimeconfig.cache
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\IceCreame_MVC\obj\Debug\net8.0\ref\IceCreame_MVC.dll
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\IceCreame_MVC (2)\IceCreame_MVC\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\IceCreame_MVC (2)\IceCreame_MVC\bin\Debug\net8.0\appsettings.json
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\IceCreame_MVC (2)\IceCreame_MVC\bin\Debug\net8.0\IceCreame_MVC.staticwebassets.runtime.json
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\IceCreame_MVC (2)\IceCreame_MVC\bin\Debug\net8.0\IceCreame_MVC.staticwebassets.endpoints.json
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\IceCreame_MVC (2)\IceCreame_MVC\bin\Debug\net8.0\IceCreame_MVC.exe
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\IceCreame_MVC (2)\IceCreame_MVC\bin\Debug\net8.0\IceCreame_MVC.deps.json
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\IceCreame_MVC (2)\IceCreame_MVC\bin\Debug\net8.0\IceCreame_MVC.runtimeconfig.json
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\IceCreame_MVC (2)\IceCreame_MVC\bin\Debug\net8.0\IceCreame_MVC.dll
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\IceCreame_MVC (2)\IceCreame_MVC\bin\Debug\net8.0\IceCreame_MVC.pdb
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\IceCreame_MVC (2)\IceCreame_MVC\bin\Debug\net8.0\Newtonsoft.Json.dll
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\IceCreame_MVC (2)\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.csproj.AssemblyReference.cache
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\IceCreame_MVC (2)\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\IceCreame_MVC (2)\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.AssemblyInfoInputs.cache
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\IceCreame_MVC (2)\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.AssemblyInfo.cs
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\IceCreame_MVC (2)\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.csproj.CoreCompileInputs.cache
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\IceCreame_MVC (2)\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\IceCreame_MVC (2)\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.RazorAssemblyInfo.cache
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\IceCreame_MVC (2)\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.RazorAssemblyInfo.cs
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\IceCreame_MVC (2)\IceCreame_MVC\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\IceCreame_MVC (2)\IceCreame_MVC\obj\Debug\net8.0\scopedcss\bundle\IceCreame_MVC.styles.css
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\IceCreame_MVC (2)\IceCreame_MVC\obj\Debug\net8.0\scopedcss\projectbundle\IceCreame_MVC.bundle.scp.css
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\IceCreame_MVC (2)\IceCreame_MVC\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\IceCreame_MVC (2)\IceCreame_MVC\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\IceCreame_MVC (2)\IceCreame_MVC\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\IceCreame_MVC (2)\IceCreame_MVC\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\IceCreame_MVC (2)\IceCreame_MVC\obj\Debug\net8.0\IceCream.0CF7E7EE.Up2Date
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\IceCreame_MVC (2)\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.dll
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\IceCreame_MVC (2)\IceCreame_MVC\obj\Debug\net8.0\refint\IceCreame_MVC.dll
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\IceCreame_MVC (2)\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.pdb
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\IceCreame_MVC (2)\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.genruntimeconfig.cache
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\IceCreame_MVC (2)\IceCreame_MVC\obj\Debug\net8.0\ref\IceCreame_MVC.dll
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\IceCreame_MVC (2)\IceCreame_MVC\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\IceCreame_MVC (2)\IceCreame_MVC\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\IceCreame_MVC (2)\IceCreame_MVC\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\IceCreame_MVC (2)\IceCreame_MVC\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\IceCreame_MVC (2)\IceCreame_MVC\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC (2)\IceCreame_MVC\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC (2)\IceCreame_MVC\bin\Debug\net8.0\appsettings.json
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC (2)\IceCreame_MVC\bin\Debug\net8.0\IceCreame_MVC.staticwebassets.endpoints.json
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC (2)\IceCreame_MVC\bin\Debug\net8.0\IceCreame_MVC.staticwebassets.runtime.json
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC (2)\IceCreame_MVC\bin\Debug\net8.0\IceCreame_MVC.exe
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC (2)\IceCreame_MVC\bin\Debug\net8.0\IceCreame_MVC.deps.json
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC (2)\IceCreame_MVC\bin\Debug\net8.0\IceCreame_MVC.runtimeconfig.json
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC (2)\IceCreame_MVC\bin\Debug\net8.0\IceCreame_MVC.dll
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC (2)\IceCreame_MVC\bin\Debug\net8.0\IceCreame_MVC.pdb
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC (2)\IceCreame_MVC\bin\Debug\net8.0\Newtonsoft.Json.dll
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC (2)\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.csproj.AssemblyReference.cache
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC (2)\IceCreame_MVC\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC (2)\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC (2)\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.AssemblyInfoInputs.cache
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC (2)\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.AssemblyInfo.cs
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC (2)\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.csproj.CoreCompileInputs.cache
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC (2)\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC (2)\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.RazorAssemblyInfo.cache
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC (2)\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.RazorAssemblyInfo.cs
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC (2)\IceCreame_MVC\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC (2)\IceCreame_MVC\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC (2)\IceCreame_MVC\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC (2)\IceCreame_MVC\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC (2)\IceCreame_MVC\obj\Debug\net8.0\scopedcss\bundle\IceCreame_MVC.styles.css
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC (2)\IceCreame_MVC\obj\Debug\net8.0\scopedcss\projectbundle\IceCreame_MVC.bundle.scp.css
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC (2)\IceCreame_MVC\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC (2)\IceCreame_MVC\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC (2)\IceCreame_MVC\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC (2)\IceCreame_MVC\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC (2)\IceCreame_MVC\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC (2)\IceCreame_MVC\obj\Debug\net8.0\IceCream.0CF7E7EE.Up2Date
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC (2)\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.dll
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC (2)\IceCreame_MVC\obj\Debug\net8.0\refint\IceCreame_MVC.dll
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC (2)\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.pdb
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC (2)\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.genruntimeconfig.cache
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC (2)\IceCreame_MVC\obj\Debug\net8.0\ref\IceCreame_MVC.dll
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\2\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC\bin\Debug\net8.0\IceCreame_MVC.exe
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\2\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC\bin\Debug\net8.0\IceCreame_MVC.dll
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\2\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC\bin\Debug\net8.0\Newtonsoft.Json.dll
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\2\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\2\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\2\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\2\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\2\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\2\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\2\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC\bin\Debug\net8.0\appsettings.json
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\2\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC\bin\Debug\net8.0\IceCreame_MVC.staticwebassets.runtime.json
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\2\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC\bin\Debug\net8.0\IceCreame_MVC.staticwebassets.endpoints.json
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\2\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.csproj.AssemblyReference.cache
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\2\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\2\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\2\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.AssemblyInfoInputs.cache
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\2\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.AssemblyInfo.cs
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\2\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.csproj.CoreCompileInputs.cache
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\2\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\2\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.RazorAssemblyInfo.cache
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\2\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.RazorAssemblyInfo.cs
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\2\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.sourcelink.json
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\2\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\2\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\2\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\2\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\2\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC\obj\Debug\net8.0\scopedcss\bundle\IceCreame_MVC.styles.css
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\2\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC\obj\Debug\net8.0\scopedcss\projectbundle\IceCreame_MVC.bundle.scp.css
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\2\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\2\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\2\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\2\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\2\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC\obj\Debug\net8.0\IceCream.0CF7E7EE.Up2Date
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\2\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.dll
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\2\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC\obj\Debug\net8.0\refint\IceCreame_MVC.dll
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\2\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.pdb
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\2\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC\bin\Debug\net8.0\IceCreame_MVC.deps.json
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\2\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC\bin\Debug\net8.0\IceCreame_MVC.runtimeconfig.json
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\2\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC\bin\Debug\net8.0\IceCreame_MVC.pdb
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\2\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\2\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.genruntimeconfig.cache
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\2\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC\obj\Debug\net8.0\ref\IceCreame_MVC.dll
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC\bin\Debug\net8.0\appsettings.json
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC\bin\Debug\net8.0\IceCreame_MVC.staticwebassets.runtime.json
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC\bin\Debug\net8.0\IceCreame_MVC.staticwebassets.endpoints.json
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC\bin\Debug\net8.0\IceCreame_MVC.exe
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC\bin\Debug\net8.0\IceCreame_MVC.deps.json
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC\bin\Debug\net8.0\IceCreame_MVC.runtimeconfig.json
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC\bin\Debug\net8.0\IceCreame_MVC.dll
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC\bin\Debug\net8.0\IceCreame_MVC.pdb
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC\bin\Debug\net8.0\Newtonsoft.Json.dll
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.csproj.AssemblyReference.cache
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.AssemblyInfoInputs.cache
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.AssemblyInfo.cs
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.csproj.CoreCompileInputs.cache
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.RazorAssemblyInfo.cache
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.RazorAssemblyInfo.cs
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC\obj\Debug\net8.0\scopedcss\bundle\IceCreame_MVC.styles.css
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC\obj\Debug\net8.0\scopedcss\projectbundle\IceCreame_MVC.bundle.scp.css
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC\obj\Debug\net8.0\IceCream.0CF7E7EE.Up2Date
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.dll
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC\obj\Debug\net8.0\refint\IceCreame_MVC.dll
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.pdb
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.genruntimeconfig.cache
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC (2)\IceCreame_MVC\obj\Debug\net8.0\ref\IceCreame_MVC.dll
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC\bin\Debug\net8.0\appsettings.json
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC\bin\Debug\net8.0\IceCreame_MVC.staticwebassets.endpoints.json
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC\bin\Debug\net8.0\IceCreame_MVC.staticwebassets.runtime.json
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC\bin\Debug\net8.0\IceCreame_MVC.exe
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC\bin\Debug\net8.0\IceCreame_MVC.deps.json
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC\bin\Debug\net8.0\IceCreame_MVC.runtimeconfig.json
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC\bin\Debug\net8.0\IceCreame_MVC.dll
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC\bin\Debug\net8.0\IceCreame_MVC.pdb
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC\bin\Debug\net8.0\Newtonsoft.Json.dll
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.csproj.AssemblyReference.cache
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.AssemblyInfoInputs.cache
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.AssemblyInfo.cs
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.csproj.CoreCompileInputs.cache
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.RazorAssemblyInfo.cache
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.RazorAssemblyInfo.cs
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC\obj\Debug\net8.0\scopedcss\bundle\IceCreame_MVC.styles.css
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC\obj\Debug\net8.0\scopedcss\projectbundle\IceCreame_MVC.bundle.scp.css
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC\obj\Debug\net8.0\IceCream.0CF7E7EE.Up2Date
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.dll
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC\obj\Debug\net8.0\refint\IceCreame_MVC.dll
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.pdb
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.genruntimeconfig.cache
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC\obj\Debug\net8.0\ref\IceCreame_MVC.dll
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Submission\IceCreame_MVC\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Project\IceCreame_MVC\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Project\IceCreame_MVC\bin\Debug\net8.0\appsettings.json
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Project\IceCreame_MVC\bin\Debug\net8.0\IceCreame_MVC.staticwebassets.runtime.json
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Project\IceCreame_MVC\bin\Debug\net8.0\IceCreame_MVC.staticwebassets.endpoints.json
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Project\IceCreame_MVC\bin\Debug\net8.0\IceCreame_MVC.exe
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Project\IceCreame_MVC\bin\Debug\net8.0\IceCreame_MVC.deps.json
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Project\IceCreame_MVC\bin\Debug\net8.0\IceCreame_MVC.runtimeconfig.json
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Project\IceCreame_MVC\bin\Debug\net8.0\IceCreame_MVC.dll
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Project\IceCreame_MVC\bin\Debug\net8.0\IceCreame_MVC.pdb
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Project\IceCreame_MVC\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Project\IceCreame_MVC\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Project\IceCreame_MVC\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Project\IceCreame_MVC\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Project\IceCreame_MVC\bin\Debug\net8.0\Newtonsoft.Json.dll
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Project\IceCreame_MVC\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Project\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.csproj.AssemblyReference.cache
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Project\IceCreame_MVC\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Project\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Project\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.AssemblyInfoInputs.cache
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Project\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.AssemblyInfo.cs
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Project\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.csproj.CoreCompileInputs.cache
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Project\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Project\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.RazorAssemblyInfo.cache
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Project\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.RazorAssemblyInfo.cs
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Project\IceCreame_MVC\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Project\IceCreame_MVC\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Project\IceCreame_MVC\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Project\IceCreame_MVC\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Project\IceCreame_MVC\obj\Debug\net8.0\scopedcss\bundle\IceCreame_MVC.styles.css
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Project\IceCreame_MVC\obj\Debug\net8.0\scopedcss\projectbundle\IceCreame_MVC.bundle.scp.css
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Project\IceCreame_MVC\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Project\IceCreame_MVC\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Project\IceCreame_MVC\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Project\IceCreame_MVC\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Project\IceCreame_MVC\obj\Debug\net8.0\IceCream.0CF7E7EE.Up2Date
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Project\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.dll
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Project\IceCreame_MVC\obj\Debug\net8.0\refint\IceCreame_MVC.dll
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Project\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.pdb
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Project\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.genruntimeconfig.cache
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Project\IceCreame_MVC\obj\Debug\net8.0\ref\IceCreame_MVC.dll
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Project\IceCreame_MVC\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Project\IceCreame_MVC\IceCreame_MVC\bin\Debug\net8.0\IceCreame_MVC.exe
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Project\IceCreame_MVC\IceCreame_MVC\bin\Debug\net8.0\IceCreame_MVC.dll
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Project\IceCreame_MVC\IceCreame_MVC\bin\Debug\net8.0\Newtonsoft.Json.dll
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Project\IceCreame_MVC\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.csproj.AssemblyReference.cache
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Project\IceCreame_MVC\IceCreame_MVC\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Project\IceCreame_MVC\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Project\IceCreame_MVC\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.AssemblyInfoInputs.cache
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Project\IceCreame_MVC\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.AssemblyInfo.cs
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Project\IceCreame_MVC\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.csproj.CoreCompileInputs.cache
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Project\IceCreame_MVC\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Project\IceCreame_MVC\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.RazorAssemblyInfo.cache
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Project\IceCreame_MVC\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.RazorAssemblyInfo.cs
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Project\IceCreame_MVC\IceCreame_MVC\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Project\IceCreame_MVC\IceCreame_MVC\bin\Debug\net8.0\appsettings.json
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Project\IceCreame_MVC\IceCreame_MVC\bin\Debug\net8.0\IceCreame_MVC.staticwebassets.runtime.json
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Project\IceCreame_MVC\IceCreame_MVC\bin\Debug\net8.0\IceCreame_MVC.staticwebassets.endpoints.json
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Project\IceCreame_MVC\IceCreame_MVC\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Project\IceCreame_MVC\IceCreame_MVC\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Project\IceCreame_MVC\IceCreame_MVC\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Project\IceCreame_MVC\IceCreame_MVC\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Project\IceCreame_MVC\IceCreame_MVC\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Project\IceCreame_MVC\IceCreame_MVC\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Project\IceCreame_MVC\IceCreame_MVC\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Project\IceCreame_MVC\IceCreame_MVC\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Project\IceCreame_MVC\IceCreame_MVC\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Project\IceCreame_MVC\IceCreame_MVC\obj\Debug\net8.0\scopedcss\bundle\IceCreame_MVC.styles.css
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Project\IceCreame_MVC\IceCreame_MVC\obj\Debug\net8.0\scopedcss\projectbundle\IceCreame_MVC.bundle.scp.css
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Project\IceCreame_MVC\IceCreame_MVC\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Project\IceCreame_MVC\IceCreame_MVC\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Project\IceCreame_MVC\IceCreame_MVC\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Project\IceCreame_MVC\IceCreame_MVC\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Project\IceCreame_MVC\IceCreame_MVC\obj\Debug\net8.0\IceCream.0CF7E7EE.Up2Date
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Project\IceCreame_MVC\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.dll
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Project\IceCreame_MVC\IceCreame_MVC\obj\Debug\net8.0\refint\IceCreame_MVC.dll
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Project\IceCreame_MVC\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.pdb
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Project\IceCreame_MVC\IceCreame_MVC\bin\Debug\net8.0\IceCreame_MVC.deps.json
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Project\IceCreame_MVC\IceCreame_MVC\bin\Debug\net8.0\IceCreame_MVC.runtimeconfig.json
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Project\IceCreame_MVC\IceCreame_MVC\bin\Debug\net8.0\IceCreame_MVC.pdb
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Project\IceCreame_MVC\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.genruntimeconfig.cache
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Project\IceCreame_MVC\IceCreame_MVC\obj\Debug\net8.0\ref\IceCreame_MVC.dll
+C:\Users\kagat\OneDrive\Desktop\Sem 5 .Net Project\Final Project\IceCreame_MVC\IceCreame_MVC\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\kagat\OneDrive\Desktop\BackUp\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\kagat\OneDrive\Desktop\BackUp\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\bin\Debug\net8.0\appsettings.json
+C:\Users\kagat\OneDrive\Desktop\BackUp\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\bin\Debug\net8.0\IceCreame_MVC.staticwebassets.runtime.json
+C:\Users\kagat\OneDrive\Desktop\BackUp\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\bin\Debug\net8.0\IceCreame_MVC.staticwebassets.endpoints.json
+C:\Users\kagat\OneDrive\Desktop\BackUp\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\bin\Debug\net8.0\IceCreame_MVC.exe
+C:\Users\kagat\OneDrive\Desktop\BackUp\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\bin\Debug\net8.0\IceCreame_MVC.deps.json
+C:\Users\kagat\OneDrive\Desktop\BackUp\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\bin\Debug\net8.0\IceCreame_MVC.runtimeconfig.json
+C:\Users\kagat\OneDrive\Desktop\BackUp\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\bin\Debug\net8.0\IceCreame_MVC.dll
+C:\Users\kagat\OneDrive\Desktop\BackUp\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\bin\Debug\net8.0\IceCreame_MVC.pdb
+C:\Users\kagat\OneDrive\Desktop\BackUp\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\kagat\OneDrive\Desktop\BackUp\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\kagat\OneDrive\Desktop\BackUp\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\kagat\OneDrive\Desktop\BackUp\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\kagat\OneDrive\Desktop\BackUp\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\bin\Debug\net8.0\Newtonsoft.Json.dll
+C:\Users\kagat\OneDrive\Desktop\BackUp\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\kagat\OneDrive\Desktop\BackUp\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.csproj.AssemblyReference.cache
+C:\Users\kagat\OneDrive\Desktop\BackUp\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\kagat\OneDrive\Desktop\BackUp\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kagat\OneDrive\Desktop\BackUp\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.AssemblyInfoInputs.cache
+C:\Users\kagat\OneDrive\Desktop\BackUp\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.AssemblyInfo.cs
+C:\Users\kagat\OneDrive\Desktop\BackUp\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.csproj.CoreCompileInputs.cache
+C:\Users\kagat\OneDrive\Desktop\BackUp\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\kagat\OneDrive\Desktop\BackUp\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.RazorAssemblyInfo.cache
+C:\Users\kagat\OneDrive\Desktop\BackUp\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.RazorAssemblyInfo.cs
+C:\Users\kagat\OneDrive\Desktop\BackUp\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\kagat\OneDrive\Desktop\BackUp\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\kagat\OneDrive\Desktop\BackUp\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\kagat\OneDrive\Desktop\BackUp\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\kagat\OneDrive\Desktop\BackUp\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\obj\Debug\net8.0\scopedcss\bundle\IceCreame_MVC.styles.css
+C:\Users\kagat\OneDrive\Desktop\BackUp\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\obj\Debug\net8.0\scopedcss\projectbundle\IceCreame_MVC.bundle.scp.css
+C:\Users\kagat\OneDrive\Desktop\BackUp\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\kagat\OneDrive\Desktop\BackUp\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\kagat\OneDrive\Desktop\BackUp\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\kagat\OneDrive\Desktop\BackUp\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\kagat\OneDrive\Desktop\BackUp\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\obj\Debug\net8.0\IceCream.0CF7E7EE.Up2Date
+C:\Users\kagat\OneDrive\Desktop\BackUp\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.dll
+C:\Users\kagat\OneDrive\Desktop\BackUp\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\obj\Debug\net8.0\refint\IceCreame_MVC.dll
+C:\Users\kagat\OneDrive\Desktop\BackUp\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.pdb
+C:\Users\kagat\OneDrive\Desktop\BackUp\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.genruntimeconfig.cache
+C:\Users\kagat\OneDrive\Desktop\BackUp\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\obj\Debug\net8.0\ref\IceCreame_MVC.dll
+C:\Users\kagat\OneDrive\Desktop\BackUp\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\kagat\OneDrive\Desktop\.NET Project\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\kagat\OneDrive\Desktop\.NET Project\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\bin\Debug\net8.0\appsettings.json
+C:\Users\kagat\OneDrive\Desktop\.NET Project\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\bin\Debug\net8.0\IceCreame_MVC.staticwebassets.runtime.json
+C:\Users\kagat\OneDrive\Desktop\.NET Project\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\bin\Debug\net8.0\IceCreame_MVC.staticwebassets.endpoints.json
+C:\Users\kagat\OneDrive\Desktop\.NET Project\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\bin\Debug\net8.0\IceCreame_MVC.exe
+C:\Users\kagat\OneDrive\Desktop\.NET Project\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\bin\Debug\net8.0\IceCreame_MVC.deps.json
+C:\Users\kagat\OneDrive\Desktop\.NET Project\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\bin\Debug\net8.0\IceCreame_MVC.runtimeconfig.json
+C:\Users\kagat\OneDrive\Desktop\.NET Project\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\bin\Debug\net8.0\IceCreame_MVC.dll
+C:\Users\kagat\OneDrive\Desktop\.NET Project\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\bin\Debug\net8.0\IceCreame_MVC.pdb
+C:\Users\kagat\OneDrive\Desktop\.NET Project\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\kagat\OneDrive\Desktop\.NET Project\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\kagat\OneDrive\Desktop\.NET Project\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\kagat\OneDrive\Desktop\.NET Project\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\kagat\OneDrive\Desktop\.NET Project\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\bin\Debug\net8.0\Newtonsoft.Json.dll
+C:\Users\kagat\OneDrive\Desktop\.NET Project\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\kagat\OneDrive\Desktop\.NET Project\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.csproj.AssemblyReference.cache
+C:\Users\kagat\OneDrive\Desktop\.NET Project\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\kagat\OneDrive\Desktop\.NET Project\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kagat\OneDrive\Desktop\.NET Project\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.AssemblyInfoInputs.cache
+C:\Users\kagat\OneDrive\Desktop\.NET Project\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.AssemblyInfo.cs
+C:\Users\kagat\OneDrive\Desktop\.NET Project\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.csproj.CoreCompileInputs.cache
+C:\Users\kagat\OneDrive\Desktop\.NET Project\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\kagat\OneDrive\Desktop\.NET Project\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.RazorAssemblyInfo.cache
+C:\Users\kagat\OneDrive\Desktop\.NET Project\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.RazorAssemblyInfo.cs
+C:\Users\kagat\OneDrive\Desktop\.NET Project\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\kagat\OneDrive\Desktop\.NET Project\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\kagat\OneDrive\Desktop\.NET Project\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\kagat\OneDrive\Desktop\.NET Project\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\kagat\OneDrive\Desktop\.NET Project\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\obj\Debug\net8.0\scopedcss\bundle\IceCreame_MVC.styles.css
+C:\Users\kagat\OneDrive\Desktop\.NET Project\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\obj\Debug\net8.0\scopedcss\projectbundle\IceCreame_MVC.bundle.scp.css
+C:\Users\kagat\OneDrive\Desktop\.NET Project\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\kagat\OneDrive\Desktop\.NET Project\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\kagat\OneDrive\Desktop\.NET Project\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\kagat\OneDrive\Desktop\.NET Project\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\kagat\OneDrive\Desktop\.NET Project\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\obj\Debug\net8.0\IceCream.0CF7E7EE.Up2Date
+C:\Users\kagat\OneDrive\Desktop\.NET Project\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.dll
+C:\Users\kagat\OneDrive\Desktop\.NET Project\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\obj\Debug\net8.0\refint\IceCreame_MVC.dll
+C:\Users\kagat\OneDrive\Desktop\.NET Project\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.pdb
+C:\Users\kagat\OneDrive\Desktop\.NET Project\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.genruntimeconfig.cache
+C:\Users\kagat\OneDrive\Desktop\.NET Project\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\obj\Debug\net8.0\ref\IceCreame_MVC.dll
+C:\Users\kagat\OneDrive\Desktop\.NET Project\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\kagat\OneDrive\Desktop\SEM 5\.NET Project\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\kagat\OneDrive\Desktop\SEM 5\.NET Project\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\bin\Debug\net8.0\appsettings.json
+C:\Users\kagat\OneDrive\Desktop\SEM 5\.NET Project\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\bin\Debug\net8.0\IceCreame_MVC.staticwebassets.endpoints.json
+C:\Users\kagat\OneDrive\Desktop\SEM 5\.NET Project\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\bin\Debug\net8.0\IceCreame_MVC.staticwebassets.runtime.json
+C:\Users\kagat\OneDrive\Desktop\SEM 5\.NET Project\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\bin\Debug\net8.0\IceCreame_MVC.exe
+C:\Users\kagat\OneDrive\Desktop\SEM 5\.NET Project\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\bin\Debug\net8.0\IceCreame_MVC.deps.json
+C:\Users\kagat\OneDrive\Desktop\SEM 5\.NET Project\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\bin\Debug\net8.0\IceCreame_MVC.runtimeconfig.json
+C:\Users\kagat\OneDrive\Desktop\SEM 5\.NET Project\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\bin\Debug\net8.0\IceCreame_MVC.dll
+C:\Users\kagat\OneDrive\Desktop\SEM 5\.NET Project\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\bin\Debug\net8.0\IceCreame_MVC.pdb
+C:\Users\kagat\OneDrive\Desktop\SEM 5\.NET Project\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\kagat\OneDrive\Desktop\SEM 5\.NET Project\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\kagat\OneDrive\Desktop\SEM 5\.NET Project\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\kagat\OneDrive\Desktop\SEM 5\.NET Project\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\kagat\OneDrive\Desktop\SEM 5\.NET Project\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\bin\Debug\net8.0\Newtonsoft.Json.dll
+C:\Users\kagat\OneDrive\Desktop\SEM 5\.NET Project\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\kagat\OneDrive\Desktop\SEM 5\.NET Project\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.csproj.AssemblyReference.cache
+C:\Users\kagat\OneDrive\Desktop\SEM 5\.NET Project\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\kagat\OneDrive\Desktop\SEM 5\.NET Project\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kagat\OneDrive\Desktop\SEM 5\.NET Project\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.AssemblyInfoInputs.cache
+C:\Users\kagat\OneDrive\Desktop\SEM 5\.NET Project\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.AssemblyInfo.cs
+C:\Users\kagat\OneDrive\Desktop\SEM 5\.NET Project\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.csproj.CoreCompileInputs.cache
+C:\Users\kagat\OneDrive\Desktop\SEM 5\.NET Project\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\kagat\OneDrive\Desktop\SEM 5\.NET Project\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.RazorAssemblyInfo.cache
+C:\Users\kagat\OneDrive\Desktop\SEM 5\.NET Project\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.RazorAssemblyInfo.cs
+C:\Users\kagat\OneDrive\Desktop\SEM 5\.NET Project\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\kagat\OneDrive\Desktop\SEM 5\.NET Project\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\kagat\OneDrive\Desktop\SEM 5\.NET Project\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\kagat\OneDrive\Desktop\SEM 5\.NET Project\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\kagat\OneDrive\Desktop\SEM 5\.NET Project\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\obj\Debug\net8.0\scopedcss\bundle\IceCreame_MVC.styles.css
+C:\Users\kagat\OneDrive\Desktop\SEM 5\.NET Project\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\obj\Debug\net8.0\scopedcss\projectbundle\IceCreame_MVC.bundle.scp.css
+C:\Users\kagat\OneDrive\Desktop\SEM 5\.NET Project\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\kagat\OneDrive\Desktop\SEM 5\.NET Project\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\kagat\OneDrive\Desktop\SEM 5\.NET Project\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\kagat\OneDrive\Desktop\SEM 5\.NET Project\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\kagat\OneDrive\Desktop\SEM 5\.NET Project\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\kagat\OneDrive\Desktop\SEM 5\.NET Project\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\obj\Debug\net8.0\IceCream.0CF7E7EE.Up2Date
+C:\Users\kagat\OneDrive\Desktop\SEM 5\.NET Project\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.dll
+C:\Users\kagat\OneDrive\Desktop\SEM 5\.NET Project\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\obj\Debug\net8.0\refint\IceCreame_MVC.dll
+C:\Users\kagat\OneDrive\Desktop\SEM 5\.NET Project\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.pdb
+C:\Users\kagat\OneDrive\Desktop\SEM 5\.NET Project\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\obj\Debug\net8.0\IceCreame_MVC.genruntimeconfig.cache
+C:\Users\kagat\OneDrive\Desktop\SEM 5\.NET Project\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\IceCreame_MVC\obj\Debug\net8.0\ref\IceCreame_MVC.dll

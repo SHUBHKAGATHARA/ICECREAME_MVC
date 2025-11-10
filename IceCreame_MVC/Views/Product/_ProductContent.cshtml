@@ -1,0 +1,153 @@
+@model IEnumerable<IceCreame_MVC.Models.ProductModel>
+@using System.Security.Claims
+
+@{
+    var userRole = User.FindFirstValue(ClaimTypes.Role) ?? "";
+    var currentPage = ViewBag.CurrentPage ?? 1;
+    var totalPages = ViewBag.TotalPages ?? 1;
+    var pageSize = ViewBag.PageSize ?? 8;
+    var totalCount = ViewBag.TotalCount ?? 0;
+    
+    // Static images for products without images
+    var staticImages = new List<string>
+    {
+        "/images/products/ice-cream-1.jpg",
+        "/images/products/ice-cream-2.jpg",
+        "/images/products/ice-cream-3.jpg",
+        "/images/products/ice-cream-4.jpg",
+        "/images/products/ice-cream-5.jpg"
+    };
+    
+    // Helper function to generate consistent colors from strings
+    string GetColorFromString(string input)
+    {
+        if (string.IsNullOrEmpty(input)) return "#6c757d";
+        
+        // Simple hash function
+        int hash = 0;
+        foreach (char c in input)
+        {
+            hash = (hash * 31) + c;
+        }
+        
+        // Generate pastel colors
+        var r = 150 + (hash & 0xFF) % 60;
+        var g = 150 + ((hash >> 8) & 0xFF) % 60;
+        var b = 150 + ((hash >> 16) & 0xFF) % 60;
+        
+        return $"#{r:X2}{g:X2}{b:X2}";
+    }
+}
+
+@if (Model != null && Model.Any())
+{
+    <div id="product-list" class="row g-4">
+        @foreach (var product in Model)
+        {
+            bool isInStock = (product.ProductId % 3 != 0);
+            double rating = 3.5 + (product.ProductId % 3) * 0.5;
+            string productColor = GetColorFromString(product.BrandName ?? string.Empty);
+            var colorVal = System.Drawing.ColorTranslator.FromHtml(productColor ?? "#6c757d");
+            var lighterColor = System.Drawing.Color.FromArgb(colorVal.A, (int)(colorVal.R * 0.7 + 255 * 0.3), (int)(colorVal.G * 0.7 + 255 * 0.3), (int)(colorVal.B * 0.7 + 255 * 0.3));
+            string lighterColorHex = System.Drawing.ColorTranslator.ToHtml(lighterColor);
+            string productColorRgb = $"{colorVal.R}, {colorVal.G}, {colorVal.B}";
+
+            // --- Smart Image Rendering Logic ---
+            string imageUrl;
+            if (!string.IsNullOrEmpty(product.ProductImage))
+            {
+                // Use the specific product image if it exists
+                // Adjust the URL to point to the API server where images are stored
+                imageUrl = "https://localhost:7106" + product.ProductImage;
+            }
+            else
+            {
+                // Fallback to a static placeholder image if no specific image is set
+                imageUrl = staticImages[product.ProductId % staticImages.Count];
+            }
+
+            <div class="col-12 col-sm-6 col-lg-4 col-xl-3 product-item"
+                 data-name="@product.ProductName" data-brand="@product.BrandName" data-price="@product.Price">
+                <div class="card product-card h-100 shadow-sm" style="--product-color: @productColor; --product-color-rgb: @productColorRgb; --product-color-light: @lighterColorHex;">
+                    <div class="product-img-wrapper rounded-top overflow-hidden">
+
+                        @if (userRole == "Admin" || userRole == "Shopkeeper")
+                        {
+                            <div class="card-admin-actions">
+                                <a asp-action="AddEdit" asp-route-id="@product.ProductId" class="btn btn-sm btn-light bg-opacity-75" title="Edit">
+                                    <i class="bi bi-pencil-fill"></i>
+                                </a>
+                                <button type="button" class="btn btn-sm btn-danger bg-opacity-75 delete-btn"
+                                        data-bs-toggle="modal" data-bs-target="#deleteConfirmModal"
+                                        data-product-name="@product.ProductName"
+                                        data-delete-url="@Url.Action("Delete", new { id = product.ProductId })" title="Delete">
+                                    <i class="bi bi-trash-fill"></i>
+                                </button>
+                            </div>
+                        }
+
+                        <img src="@imageUrl" class="product-img img-fluid" alt="@product.ProductName">
+                        <span class="badge position-absolute top-0 start-0 m-2 @(isInStock ? "bg-success-subtle text-success-emphasis" : "bg-danger-subtle text-danger-emphasis")">
+                            @(isInStock ? "In Stock" : "Out of Stock")
+                        </span>
+                    </div>
+                    <div class="card-body d-flex flex-column p-3">
+                        <p class="brand-text mb-1">@product.BrandName</p>
+                        <h5 class="card-title">@product.ProductName</h5>
+                        <div class="star-rating my-2">
+                            @for (int i = 1; i <= 5; i++)
+                            {
+                                <i class="bi @(i <= rating ? "bi-star-fill" : "bi-star")"></i>
+                            }
+                        </div>
+                        <p class="card-text small flex-grow-1">@product.Description</p>
+                    </div>
+                    <div class="card-footer pt-0 pb-3 px-3 bg-transparent">
+                        <div class="d-flex justify-content-between align-items-center">
+                            <p class="price-tag h5 mb-0">₹@product.Price?.ToString("0.00")</p>
+                            <div>
+                                <a href="@Url.Action("AddEdit", "Cart", new { productId = product.ProductId })" class="btn fw-bold btn-add-to-cart" title="Add to Cart"><i class="bi bi-basket2-fill"></i></a>
+                                <a href="@Url.Action("MoveToWishList", "WishList", new { productId = product.ProductId })" class="btn fw-bold btn-add-to-wishlist ms-2" title="Wishlist"><i class="bi bi-bookmark-heart-fill"></i></a>
+                                <a href="@Url.Action("OrderFromProduct", "Product", new { productId = product.ProductId })" class="btn fw-bold btn-buy-now ms-2" title="Buy Now"><i class="bi bi-lightning-fill"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        }
+    </div>
+
+    @if (totalPages > 1)
+    {
+        <div class="pagination-container mt-4">
+            <nav aria-label="Page navigation">
+                <ul class="pagination justify-content-center">
+                    <li class="page-item @(currentPage == 1 ? "disabled" : "")">
+                        <a class="page-link pagination-link" href="javascript:void(0)" data-page="@(currentPage - 1)" aria-label="Previous">
+                            <span aria-hidden="true">&laquo;</span>
+                        </a>
+                    </li>
+
+                    @for (int i = 1; i <= totalPages; i++)
+                    {
+                        <li class="page-item @(i == currentPage ? "active" : "")">
+                            <a class="page-link pagination-link" href="javascript:void(0)" data-page="@i">@i</a>
+                        </li>
+                    }
+
+                    <li class="page-item @(currentPage == totalPages ? "disabled" : "")">
+                        <a class="page-link pagination-link" href="javascript:void(0)" data-page="@(currentPage + 1)" aria-label="Next">
+                            <span aria-hidden="true">&raquo;</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    }
+}
+else
+{
+    <div class="alert alert-info text-center my-5">
+        <i class="bi bi-info-circle me-2"></i> No products found matching your criteria.
+    </div>
+}
